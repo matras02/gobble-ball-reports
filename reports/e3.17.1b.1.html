@@ -1,0 +1,34 @@
+<!doctype html>
+<!-- gobble-ball-public-reports:v1 -->
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Визуальная правка периметральной изгороди · Шар-Обжора</title>
+<style>body{font:1rem/1.6 system-ui,sans-serif;max-width:52rem;margin:2rem auto;padding:0 1rem}img{max-width:100%;height:auto}figure{margin:1rem 0}li{margin:.4rem 0}</style></head>
+<body><main>
+<nav><a href="../index.html">История отчётов</a> · <a href="../latest.html">Последний отчёт</a></nav>
+<article><h1>E3.17.1B.1 · Визуальная правка периметральной изгороди</h1>
+<p><strong>Публикация</strong> · <time datetime="2026-12-14T14:35:53.981Z">14 дек. 2026 г., 19:35:53</time> (Екатеринбург)</p>
+<p><strong>Статус приёмки</strong> · Сборка готова к визуальной оценке владельцем.</p>
+<section><h2>Итоги этапа</h2><p>Гранёная крона убирает горизонтальные полосы. Стыки прямых секций и четыре угловые кроны образуют непрерывный силуэт.</p>
+<p>В записи Roll the World на 03:18, 03:22, 03:25 и 03:31 видны низкий профиль, входы и прямые углы. Кадры сняты осенью, поэтому в игре использована зелёная палитра парка.</p>
+<p>Парк занимает 64 × 64 м. Габарит изгороди 62,14 × 62,14 м, высота 0,60 м, толщина 0,64 м, четыре входа шириной 1,90 м. Все 251 секция сохраняют исходные позиции, коллайдеры, правила поглощения и записи сохранений.</p>
+<p>Изгородь содержит 23 108 треугольников против 12 048 в предыдущей версии. Сохранены 52 пула экземпляров. Среднее число вызовов отрисовки сцены отличается максимум на 0,25 за кадр.</p></section>
+<section><h2>Результаты тестов</h2><ul><li>Пройдены 116 из 116 тестов Node.js, 20 из 20 браузерных сценариев и 24 заезда через входы. Пробы коллайдеров подтвердили непрерывность сторон и углов и свободные входы.</li>
+<li>Проверены единственная белая обводка ближайшей доступной секции, независимое поглощение, удаление модели, столкновения и тени, а также восстановление секции.</li>
+<li>В четырёх сопоставимых прогонах на RTX 3070 получено 176–180 FPS против 164–180 FPS в E3.17.1B. Минимум 120 FPS достигнут. План и сборка прошли проверку, оригинальный HTML совпал побайтно.</li></ul></section>
+<section><h2>Известные ограничения и вопросы</h2><ul><li>В записи верх референса ровнее, а листва имеет осенний цвет. В Gobble Ball верх слегка гранёный, использована зелёная палитра.</li>
+<li>Скошенные плечи кроны местами отходят от контура прежнего коллайдера. Сенсорное управление проверено в эмуляции, производительность замерена на настольном компьютере.</li></ul></section>
+<section><h2>Снимки</h2><figure><a href="../screenshots/e9dff78ce24daa921aefcac9d875fe63d7d6cb9b82a581a0c7d0d07546f2e4da.png"><img src="../screenshots/e9dff78ce24daa921aefcac9d875fe63d7d6cb9b82a581a0c7d0d07546f2e4da.png" alt="Парк строго сверху. Во всех парах слева E3.17.1B, справа E3.17.1B.1. Камера совпадает."></a><figcaption>Парк строго сверху. Во всех парах слева E3.17.1B, справа E3.17.1B.1. Камера совпадает.</figcaption></figure>
+<figure><a href="../screenshots/52ebf351eb8986817274a641bb3e118a07fce3b00336910be7b1a421e150e374.png"><img src="../screenshots/52ebf351eb8986817274a641bb3e118a07fce3b00336910be7b1a421e150e374.png" alt="Изгородь изнутри парка."></a><figcaption>Изгородь изнутри парка.</figcaption></figure>
+<figure><a href="../screenshots/4e43c06f245d608b179b179cf43361bb7217a4aab77882939f9103dd2e556f61.png"><img src="../screenshots/4e43c06f245d608b179b179cf43361bb7217a4aab77882939f9103dd2e556f61.png" alt="Изгородь снаружи."></a><figcaption>Изгородь снаружи.</figcaption></figure>
+<figure><a href="../screenshots/e11bd6a92b9b5beba2affd6d448ed56e221350faf05dc1da97543d2620fe76f6.png"><img src="../screenshots/e11bd6a92b9b5beba2affd6d448ed56e221350faf05dc1da97543d2620fe76f6.png" alt="Торцевые стыки соседних секций крупным планом."></a><figcaption>Торцевые стыки соседних секций крупным планом.</figcaption></figure>
+<figure><a href="../screenshots/238a5859a37f6579b3b3363a1d5ffe977acfb7164f3280cf5edd253b39ab5751.png"><img src="../screenshots/238a5859a37f6579b3b3363a1d5ffe977acfb7164f3280cf5edd253b39ab5751.png" alt="Соединение секций в юго-западном углу."></a><figcaption>Соединение секций в юго-западном углу.</figcaption></figure>
+<figure><a href="../screenshots/86877e11febc3064e767495844c2b0c3c26205072daec0cf2ce9558b3b7a30b4.png"><img src="../screenshots/86877e11febc3064e767495844c2b0c3c26205072daec0cf2ce9558b3b7a30b4.png" alt="Южный вход на оси дорожки."></a><figcaption>Южный вход на оси дорожки.</figcaption></figure>
+<figure><a href="../screenshots/7620c2cf9ef523eb8c0ade81d84a7705bf4928e0d54bbb4c46955461df747daa.png"><img src="../screenshots/7620c2cf9ef523eb8c0ade81d84a7705bf4928e0d54bbb4c46955461df747daa.png" alt="Ближайшая доступная секция выделена перед поглощением."></a><figcaption>Ближайшая доступная секция выделена перед поглощением.</figcaption></figure>
+<figure><a href="../screenshots/b18c0d97c28dc2459bf55679437b27d0dc0231e5e5ec32bb33e68af4228546a5.png"><img src="../screenshots/b18c0d97c28dc2459bf55679437b27d0dc0231e5e5ec32bb33e68af4228546a5.png" alt="Та же позиция камеры после поглощения секции."></a><figcaption>Та же позиция камеры после поглощения секции.</figcaption></figure>
+<figure><a href="../screenshots/11ab282009d902f133a15e58d62c9ff51f09035515691cdff4dab74b46b6c71f.png"><img src="../screenshots/11ab282009d902f133a15e58d62c9ff51f09035515691cdff4dab74b46b6c71f.png" alt="Roll the World, 03:18. Низкий прямой участок вдоль улицы."></a><figcaption>Roll the World, 03:18. Низкий прямой участок вдоль улицы.</figcaption></figure>
+<figure><a href="../screenshots/9b9cf487ff58737925ed12b45c1dc9b79488f32e46b69a759cdb2ba60c14bf0f.png"><img src="../screenshots/9b9cf487ff58737925ed12b45c1dc9b79488f32e46b69a759cdb2ba60c14bf0f.png" alt="Roll the World, 03:22. Проход на оси дорожки."></a><figcaption>Roll the World, 03:22. Проход на оси дорожки.</figcaption></figure>
+<figure><a href="../screenshots/44f2e323a2bd252764e98abc9ed5a7de07316e1daf2c8975c91c3a105c1cd09f.png"><img src="../screenshots/44f2e323a2bd252764e98abc9ed5a7de07316e1daf2c8975c91c3a105c1cd09f.png" alt="Roll the World, 03:25. Прямой угол."></a><figcaption>Roll the World, 03:25. Прямой угол.</figcaption></figure>
+<figure><a href="../screenshots/92f08d3810ea1593e58ac0d2691321889e4b67ada2d16ca15806f68930406160.png"><img src="../screenshots/92f08d3810ea1593e58ac0d2691321889e4b67ada2d16ca15806f68930406160.png" alt="Roll the World, 03:31. Общий силуэт вдоль деревьев."></a><figcaption>Roll the World, 03:31. Общий силуэт вдоль деревьев.</figcaption></figure></section>
+</article>
+</main></body></html>
