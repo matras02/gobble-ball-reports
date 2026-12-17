@@ -1,0 +1,448 @@
+{
+  "note": "Публичная выборка проверенного журнала первой сдачи. Локальные пути, служебные ID и ненужные поля опущены. Версию привязывает SHA-256 исходного OPEN.html. Опубликованных моделей, исходников и архива нет.",
+  "sourceFormat": "Редактируемая сцена Blender и независимое повторное открытие",
+  "sourceSha256": "39f163ae1de69fcf093dcce8cabc8e07eac9506d7ead67d60ed3bda6e8e876c0",
+  "viewerSha256": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+  "blender": "5.3.0",
+  "sourceArchiveFile": {
+    "name": "Pereliv.blend",
+    "sha256": "b8681b740ae6587b89de7409b35f60c618d18434ce9213e819893b0fb6ccd9da",
+    "bytes": 66141327
+  },
+  "sceneList": [
+    {
+      "name": "01 · Двор мерных чаш",
+      "objects": 4579
+    },
+    {
+      "name": "02 · Витрина по номерам",
+      "objects": 327
+    },
+    {
+      "name": "03 · Модели в натуральную величину",
+      "objects": 262
+    }
+  ],
+  "storedTextureImages": 12,
+  "totals": {
+    "sceneCount": 3,
+    "editableMeshObjects": 525,
+    "meshDatablocks": 266,
+    "uniqueTriangles": 2024976,
+    "materials": 267,
+    "textureImages": 12,
+    "packedImages": 12,
+    "namedCatalogMatches": 65,
+    "catalogModels": 65
+  },
+  "placementComparison": {
+    "expected": 4560,
+    "actual": 4560,
+    "uniqueActualIds": 4560,
+    "maxComponentError": 9.53627750988062e-07,
+    "missing": [],
+    "wrongKey": [],
+    "extra": [],
+    "transformMismatches": []
+  },
+  "originalBefore": {
+    "size": 66141327,
+    "sha256": "b8681b740ae6587b89de7409b35f60c618d18434ce9213e819893b0fb6ccd9da"
+  },
+  "originalAfter": {
+    "size": 66141327,
+    "sha256": "b8681b740ae6587b89de7409b35f60c618d18434ce9213e819893b0fb6ccd9da"
+  },
+  "rowsByModel": {
+    "droplet": {
+      "pieces": 5,
+      "match_m": 0.0,
+      "triangles": 25232,
+      "placed": 1
+    },
+    "glaze-bead": {
+      "pieces": 3,
+      "match_m": 3.2014213502407074e-10,
+      "triangles": 1124,
+      "placed": 6
+    },
+    "test-chip": {
+      "pieces": 2,
+      "match_m": 9.313225746154785e-10,
+      "triangles": 338,
+      "placed": 8
+    },
+    "spring-arch": {
+      "pieces": 5,
+      "match_m": 2.384185791015625e-07,
+      "triangles": 4328,
+      "placed": 1
+    },
+    "water-post": {
+      "pieces": 3,
+      "match_m": 0.0,
+      "triangles": 2000,
+      "placed": 5
+    },
+    "lantern": {
+      "pieces": 5,
+      "match_m": 7.252674549818039e-08,
+      "triangles": 1556,
+      "placed": 9
+    },
+    "field-stone": {
+      "pieces": 1,
+      "match_m": 5.960464477539063e-08,
+      "triangles": 60,
+      "placed": 62
+    },
+    "wattle": {
+      "pieces": 2,
+      "match_m": 1.1920928955078125e-07,
+      "triangles": 2040,
+      "placed": 13
+    },
+    "atelier": {
+      "pieces": 20,
+      "match_m": 4.76837158203125e-07,
+      "triangles": 288626,
+      "placed": 1
+    },
+    "lift-wheel": {
+      "pieces": 10,
+      "match_m": 1.1920928955078125e-07,
+      "triangles": 41452,
+      "placed": 1
+    },
+    "feed": {
+      "pieces": 12,
+      "match_m": 1.1920928955078125e-07,
+      "triangles": 7416,
+      "placed": 1
+    },
+    "arch-bridge": {
+      "pieces": 5,
+      "match_m": 2.384185791015625e-07,
+      "triangles": 13460,
+      "placed": 2
+    },
+    "waygate": {
+      "pieces": 11,
+      "match_m": 2.384185791015625e-07,
+      "triangles": 12324,
+      "placed": 3
+    },
+    "kiln": {
+      "pieces": 10,
+      "match_m": 0.0,
+      "triangles": 37508,
+      "placed": 1
+    },
+    "water-balance": {
+      "pieces": 15,
+      "match_m": 1.1920928955078125e-07,
+      "triangles": 55626,
+      "placed": 1
+    },
+    "measure-bowl": {
+      "pieces": 2,
+      "match_m": 7.450580596923828e-09,
+      "triangles": 12136,
+      "placed": 3
+    },
+    "pitcher": {
+      "pieces": 3,
+      "match_m": 7.450580596923828e-09,
+      "triangles": 17016,
+      "placed": 4
+    },
+    "clay-cup": {
+      "pieces": 2,
+      "match_m": 3.725290298461914e-09,
+      "triangles": 3208,
+      "placed": 5
+    },
+    "caliper": {
+      "pieces": 3,
+      "match_m": 1.4901161193847656e-08,
+      "triangles": 3326,
+      "placed": 1
+    },
+    "brush": {
+      "pieces": 4,
+      "match_m": 9.313225746154785e-10,
+      "triangles": 5374,
+      "placed": 2
+    },
+    "spool": {
+      "pieces": 2,
+      "match_m": 0.0,
+      "triangles": 5948,
+      "placed": 1
+    },
+    "cork": {
+      "pieces": 2,
+      "match_m": 9.313225746154785e-10,
+      "triangles": 1880,
+      "placed": 2
+    },
+    "hand-stamp": {
+      "pieces": 3,
+      "match_m": 3.725290298461914e-09,
+      "triangles": 3582,
+      "placed": 1
+    },
+    "sieve": {
+      "pieces": 3,
+      "match_m": 0.0,
+      "triangles": 49790,
+      "placed": 2
+    },
+    "basket": {
+      "pieces": 3,
+      "match_m": 2.9802322387695312e-08,
+      "triangles": 133132,
+      "placed": 2
+    },
+    "crate": {
+      "pieces": 4,
+      "match_m": 1.1920930909070648e-10,
+      "triangles": 14498,
+      "placed": 7
+    },
+    "bench": {
+      "pieces": 1,
+      "match_m": 2.9802322387695312e-08,
+      "triangles": 9932,
+      "placed": 2
+    },
+    "stool": {
+      "pieces": 1,
+      "match_m": 1.4901161193847656e-08,
+      "triangles": 4264,
+      "placed": 3
+    },
+    "barrow": {
+      "pieces": 7,
+      "match_m": 5.960464477539063e-08,
+      "triangles": 43944,
+      "placed": 2
+    },
+    "potter-wheel": {
+      "pieces": 5,
+      "match_m": 8.642673243741683e-10,
+      "triangles": 20774,
+      "placed": 1
+    },
+    "dry-rack": {
+      "pieces": 6,
+      "match_m": 2.0861623539758511e-10,
+      "triangles": 71744,
+      "placed": 2
+    },
+    "shade": {
+      "pieces": 3,
+      "match_m": 5.364420019304816e-10,
+      "triangles": 57860,
+      "placed": 1
+    },
+    "way-sign": {
+      "pieces": 5,
+      "match_m": 0.0,
+      "triangles": 1712,
+      "placed": 3
+    },
+    "gauge-cloth": {
+      "pieces": 1,
+      "match_m": 2.9802322387695312e-08,
+      "triangles": 23364,
+      "placed": 1
+    },
+    "firewood": {
+      "pieces": 3,
+      "match_m": 2.9802322387695312e-08,
+      "triangles": 12476,
+      "placed": 2
+    },
+    "planter": {
+      "pieces": 4,
+      "match_m": 4.1723252630632146e-10,
+      "triangles": 3456,
+      "placed": 4
+    },
+    "dryer": {
+      "pieces": 5,
+      "match_m": 0.0,
+      "triangles": 6148,
+      "placed": 1
+    },
+    "apricot-tree": {
+      "pieces": 4,
+      "match_m": 2.384185791015625e-07,
+      "triangles": 99258,
+      "placed": 12
+    },
+    "young-apricot": {
+      "pieces": 4,
+      "match_m": 0.0,
+      "triangles": 30886,
+      "placed": 6
+    },
+    "alder": {
+      "pieces": 2,
+      "match_m": 2.384185791015625e-07,
+      "triangles": 261052,
+      "placed": 12
+    },
+    "cypress": {
+      "pieces": 2,
+      "match_m": 1.1920928955078125e-07,
+      "triangles": 150086,
+      "placed": 14
+    },
+    "hazel": {
+      "pieces": 2,
+      "match_m": 1.1920928955078125e-07,
+      "triangles": 30736,
+      "placed": 21
+    },
+    "currant": {
+      "pieces": 3,
+      "match_m": 5.960464477539063e-08,
+      "triangles": 16002,
+      "placed": 7
+    },
+    "iris": {
+      "pieces": 3,
+      "match_m": 2.9802322387695312e-08,
+      "triangles": 6180,
+      "placed": 42
+    },
+    "rush": {
+      "pieces": 2,
+      "match_m": 2.9802322387695312e-08,
+      "triangles": 3204,
+      "placed": 148
+    },
+    "fern": {
+      "pieces": 2,
+      "match_m": 0.0,
+      "triangles": 5632,
+      "placed": 36
+    },
+    "sage": {
+      "pieces": 3,
+      "match_m": 2.9802322387695312e-08,
+      "triangles": 5992,
+      "placed": 23
+    },
+    "marigold": {
+      "pieces": 3,
+      "match_m": 1.4901161193847656e-08,
+      "triangles": 7980,
+      "placed": 58
+    },
+    "grass": {
+      "pieces": 1,
+      "match_m": 1.4901161193847656e-08,
+      "triangles": 238,
+      "placed": 3212
+    },
+    "wildflower": {
+      "pieces": 3,
+      "match_m": 1.4901161193847656e-08,
+      "triangles": 3184,
+      "placed": 28
+    },
+    "clover": {
+      "pieces": 3,
+      "match_m": 7.450580596923828e-09,
+      "triangles": 3326,
+      "placed": 49
+    },
+    "moss-rock": {
+      "pieces": 3,
+      "match_m": 5.960464477539063e-08,
+      "triangles": 8034,
+      "placed": 62
+    },
+    "pebble": {
+      "pieces": 1,
+      "match_m": 1.862645149230957e-09,
+      "triangles": 700,
+      "placed": 180
+    },
+    "apricot": {
+      "pieces": 3,
+      "match_m": 3.725290298461914e-09,
+      "triangles": 976,
+      "placed": 82
+    },
+    "split-fruit": {
+      "pieces": 3,
+      "match_m": 0.0,
+      "triangles": 2232,
+      "placed": 6
+    },
+    "stone-pit": {
+      "pieces": 1,
+      "match_m": 0.0,
+      "triangles": 1080,
+      "placed": 29
+    },
+    "currant-berry": {
+      "pieces": 2,
+      "match_m": 4.656612873077393e-10,
+      "triangles": 540,
+      "placed": 90
+    },
+    "windleaf": {
+      "pieces": 2,
+      "match_m": 0.0,
+      "triangles": 722,
+      "placed": 133
+    },
+    "twist": {
+      "pieces": 2,
+      "match_m": 3.725290298461914e-09,
+      "triangles": 656,
+      "placed": 82
+    },
+    "snail": {
+      "pieces": 2,
+      "match_m": 3.725290298461914e-09,
+      "triangles": 11356,
+      "placed": 8
+    },
+    "bee": {
+      "pieces": 4,
+      "match_m": 0.0,
+      "triangles": 3046,
+      "placed": 12
+    },
+    "juniper-bank": {
+      "pieces": 3,
+      "match_m": 5.960464477539063e-08,
+      "triangles": 31180,
+      "placed": 25
+    },
+    "broom-flowers": {
+      "pieces": 3,
+      "match_m": 5.960464477539063e-08,
+      "triangles": 34460,
+      "placed": 13
+    },
+    "wagtail": {
+      "pieces": 4,
+      "match_m": 7.450580596923828e-09,
+      "triangles": 8162,
+      "placed": 2
+    },
+    "fruit-gallery": {
+      "pieces": 8,
+      "match_m": 5.960464477539063e-08,
+      "triangles": 145260,
+      "placed": 1
+    }
+  }
+}

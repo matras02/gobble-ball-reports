@@ -1,0 +1,278 @@
+{
+  "pages": 42,
+  "file": "Pereliv-Atlas.pdf",
+  "bytes": 26060412,
+  "sha256": "b1c16dfa28a1af19da99c5f502700d0ee443a94ec433810265ac5a43ebd86f5e",
+  "namedDestinations": 13,
+  "linksCount": 57,
+  "pagesChanged": [
+    3,
+    42
+  ],
+  "rasterDpi": 80,
+  "checks": [
+    {
+      "sheet": 1,
+      "cyrillicCount": 402,
+      "links": 4,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 2,
+      "cyrillicCount": 941,
+      "links": 13,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 3,
+      "cyrillicCount": 1229,
+      "links": 1,
+      "pixelDifferenceBox": [
+        129,
+        161,
+        570,
+        175
+      ]
+    },
+    {
+      "sheet": 4,
+      "cyrillicCount": 1393,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 5,
+      "cyrillicCount": 1881,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 6,
+      "cyrillicCount": 1346,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 7,
+      "cyrillicCount": 1722,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 8,
+      "cyrillicCount": 1607,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 9,
+      "cyrillicCount": 2072,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 10,
+      "cyrillicCount": 1278,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 11,
+      "cyrillicCount": 1713,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 12,
+      "cyrillicCount": 776,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 13,
+      "cyrillicCount": 1156,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 14,
+      "cyrillicCount": 965,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 15,
+      "cyrillicCount": 205,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 16,
+      "cyrillicCount": 211,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 17,
+      "cyrillicCount": 199,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 18,
+      "cyrillicCount": 196,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 19,
+      "cyrillicCount": 208,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 20,
+      "cyrillicCount": 226,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 21,
+      "cyrillicCount": 242,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 22,
+      "cyrillicCount": 281,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 23,
+      "cyrillicCount": 274,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 24,
+      "cyrillicCount": 918,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 25,
+      "cyrillicCount": 884,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 26,
+      "cyrillicCount": 850,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 27,
+      "cyrillicCount": 1017,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 28,
+      "cyrillicCount": 806,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 29,
+      "cyrillicCount": 805,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 30,
+      "cyrillicCount": 1038,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 31,
+      "cyrillicCount": 747,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 32,
+      "cyrillicCount": 761,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 33,
+      "cyrillicCount": 698,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 34,
+      "cyrillicCount": 601,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 35,
+      "cyrillicCount": 995,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 36,
+      "cyrillicCount": 1150,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 37,
+      "cyrillicCount": 1315,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 38,
+      "cyrillicCount": 1344,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 39,
+      "cyrillicCount": 1073,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 40,
+      "cyrillicCount": 1659,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 41,
+      "cyrillicCount": 1011,
+      "links": 1,
+      "pixelDifferenceBox": null
+    },
+    {
+      "sheet": 42,
+      "cyrillicCount": 774,
+      "links": 1,
+      "pixelDifferenceBox": [
+        149,
+        425,
+        470,
+        438
+      ]
+    }
+  ],
+  "note": "Публичная производная копия: два локальных пути заменены обозначением папки, служебные PDF-метаданные очищены. 40 страниц совпали пиксель в пиксель; на двух листах отличия находятся только в соответствующих текстовых строках. 57 внутренних переходов сохранены."
+}

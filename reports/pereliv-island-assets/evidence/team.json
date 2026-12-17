@@ -1,0 +1,64 @@
+{
+  "note": "Выбор обеих настроек и факт шести прежних запусков документированы. В этом этапе не добавлено ни одного агента: ведущий, ember и dune возобновили те же роли. Субагенты не менялись. Источник выполнения Dot, задачи Codex/Work не запускались. Отдельная тарификация и серверная сверка назначения модели недоступны; не утверждается независимая проверка биллинга. Ultra отдельно не включался: он альтернатива Persistent в том же селекторе.",
+  "sourceSha256": "7d0dfdd370a404302ef075ce2b7996e93bc31b7801de5a556cdb780167aba9b4",
+  "earlierLaunches": [
+    {
+      "role": "Ведущий",
+      "input": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "persistent"
+      },
+      "initialRunConfirmed": true
+    },
+    {
+      "role": "azur",
+      "input": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "persistent"
+      },
+      "initialRunConfirmed": true
+    },
+    {
+      "role": "brass",
+      "input": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "persistent"
+      },
+      "initialRunConfirmed": true
+    },
+    {
+      "role": "crane",
+      "input": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "persistent"
+      },
+      "initialRunConfirmed": true
+    },
+    {
+      "role": "dune",
+      "input": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "persistent"
+      },
+      "initialRunConfirmed": true
+    },
+    {
+      "role": "ember",
+      "input": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "persistent"
+      },
+      "initialRunConfirmed": true
+    }
+  ],
+  "currentlyActive": [
+    "Ведущий",
+    "ember",
+    "dune"
+  ],
+  "otherPriorRolesStandby": [
+    "azur",
+    "brass",
+    "crane"
+  ]
+}

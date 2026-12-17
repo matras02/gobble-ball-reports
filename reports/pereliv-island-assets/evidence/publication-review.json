@@ -1,0 +1,42 @@
+{
+  "accepted": true,
+  "status": "partial",
+  "scope": "Приняты материалы отчёта, вошедшие в проверенный комплект. Задание целиком не принято: демонстрация 3–5 минут ещё не записана.",
+  "reviewer": "dune",
+  "summary": "Проверены 49 подлинных кадров 1920 × 1080, четыре исходных векторных листа и 65 карточек моделей. Очищенный атлас после скачивания совпал побайтно с принятой копией: 42 листа и 57 внутренних переходов. Просмотрщик не изменён: проверен запуск без сети и строгий верхний вид.",
+  "checks": {
+    "filesBeforeReviewLink": 220,
+    "screenshots": 49,
+    "earlierScreenshots": 33,
+    "newScreenshots": 16,
+    "originalVectorSheets": 4,
+    "cataloguedModels": 65,
+    "scenePlacements": 4560,
+    "pdfPages": 42,
+    "pdfInternalLinks": 57,
+    "pdfDownloadParts": 57,
+    "pagesWithDirectTextAlternative": 42,
+    "matchingOriginalEntries": 811,
+    "originalManifestHashes": 810,
+    "confirmedLaunchRecords": 6
+  },
+  "corrections": [
+    "Уточнены две подписи западного мостика по координатам камеры.",
+    "Западный и северо-восточный выходы показаны отдельными кадрами без перекрывающей листвы.",
+    "На листах 3 и 42 публичного PDF удалены личные пути; 40 остальных листов совпали при независимом растровом сравнении."
+  ],
+  "limits": [
+    "В 3D создан только Двор мерных чаш; остальной остров показан на схемах.",
+    "Программный WebGL подтверждает открытие и работу камер, но не служит новым замером FPS.",
+    "Проверка комплекта до размещения не подтверждает доступность опубликованной версии; после развёртывания нужна отдельная проверка GitHub Pages.",
+    "Пробные кадры не считаются видео. Видеоприёмка остаётся открытой."
+  ],
+  "sha256": {
+    "checkedManifestBeforeReviewLink": "54adedbb0e90d10149e7ef8e5e3e2eb94fd5cb3d13b396b57a4f0fe17bbf4949",
+    "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+    "masterplan": "16bdb1d9e2e6853a9c5ed1c45dba8c27ce525173b4c2e1d1b06758711b9c31fb",
+    "assembledPublicAtlas": "b1c16dfa28a1af19da99c5f502700d0ee443a94ec433810265ac5a43ebd86f5e",
+    "atlasPartsManifest": "08e48fae55459b6d760b4f3bfa02f6344b4876aeb301f78099c7fd3c0203a156",
+    "catalogue": "3124096c78c622fa27852259d55b08544926fb9dfe26789c8ecbdbd5c933428c"
+  }
+}

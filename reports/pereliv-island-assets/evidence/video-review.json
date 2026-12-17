@@ -1,0 +1,42 @@
+{
+  "accepted": true,
+  "reviewer": "dune",
+  "sha256": "df2596381d2eca76c03d15a6227d47a174c02ca2521fd6795fa0ecf142204e66",
+  "viewerSha256": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+  "summary": "Принята демонстрация длительностью 3:42,167. Это запись работы исходного просмотрщика: орбита, верхний вид, свободный полёт, наземный проход, два мостика и три выхода, сад, край макета и полное вращение камеры вокруг Капли. В видео проверены движение воды, вращение колеса и полёт шмеля. Отдельно проверены воспроизведение и пять перемоток.",
+  "verified": {
+    "durationSeconds": 222.166667,
+    "bytes": 23324877,
+    "resolution": [1280, 720],
+    "container": "MP4",
+    "codec": "H.264 / yuv420p",
+    "fastStart": true,
+    "outputFramesPerSecond": 24,
+    "decodedFrames": 5332,
+    "chaptersReviewed": 18,
+    "motionSamplesThroughoutClip": 889,
+    "nearBlackMotionSamples": 0,
+    "framesReviewedAtOriginalResolution": 45,
+    "privacyFlagsInMetadataAndSampledFrames": 0,
+    "browserSeekChecks": 5
+  },
+  "checkpointsSeconds": {
+    "strictTop": 21.186,
+    "freeFlight": 34.525,
+    "ground": 47.863,
+    "waterWheel": 85.496,
+    "bee": 130.343,
+    "beeClearlyVisibleByCrate": 134.2,
+    "westExit": 139.375,
+    "southExit": 148.485,
+    "northeastExit": 157.602,
+    "terrainEdge": 166.724,
+    "initialBallPosition": 181.736,
+    "heroOrbit": 187.748
+  },
+  "limits": [
+    "Запись без звука, показывает осмотр макета, а не движение игрового шара.",
+    "24 кадра в секунду относятся к файлу MP4; это не замер производительности RTX 3070.",
+    "В проверенных кадрах нет рабочего стола и видимых личных данных. Проверка публикации на GitHub Pages проводится отдельно."
+  ]
+}

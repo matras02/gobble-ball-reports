@@ -1,0 +1,728 @@
+{
+  "note": "Живая неизменённая сцена, файл открыт без сети. PNG — прямой кадр WebGL Chromium после штатного frame(); на время статического захвата остановлена очередь повторных rAF, состояние сцены и модель не изменены. WebP — перекодирование того же PNG, quality=92. Не FPS-тест.",
+  "browser": "151.0.7922.34",
+  "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "figures": [
+    {
+      "file": "photos/new-iso-se.webp",
+      "key": "new-iso-se",
+      "group": "overview",
+      "title": "Полный ортографический вид с юго-востока",
+      "caption": "Одна шкала всех четырёх изометрий: 62 м по вертикали, наклон 35,264°. Видна физическая граница макета.",
+      "source": "Отдельный повторный захват в Chromium, 17 декабря",
+      "time": "2026-12-17T09:00:34.894196+00:00",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "camera": {
+        "type": "OrthographicCamera",
+        "eye": [
+          60,
+          61.85,
+          60.00000000000001
+        ],
+        "target": [
+          0,
+          1.85,
+          0
+        ],
+        "zoom": 1,
+        "fov": null,
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.5773502691896256,
+          -0.5773502691896257,
+          -0.5773502691896258
+        ]
+      },
+      "preset": null,
+      "browser": "151.0.7922.34",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "fileProof": {
+        "originalSha256": "68975506ef592d43fa77db540ec7401e35e706d411508781294b47a1bda3c086",
+        "sha256": "2e4c3f7ec94f0668986410cb20d450aeeab03c438a1ba261351112dd7d306dc7",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 219062
+      }
+    },
+    {
+      "file": "photos/new-iso-sw.webp",
+      "key": "new-iso-sw",
+      "group": "overview",
+      "title": "Полный ортографический вид с юго-запада",
+      "caption": "Одна шкала всех четырёх изометрий: 62 м по вертикали, наклон 35,264°. Видна физическая граница макета.",
+      "source": "Отдельный повторный захват в Chromium, 17 декабря",
+      "time": "2026-12-17T09:03:14.653134+00:00",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "camera": {
+        "type": "OrthographicCamera",
+        "eye": [
+          -60,
+          61.85,
+          60.00000000000001
+        ],
+        "target": [
+          0,
+          1.85,
+          0
+        ],
+        "zoom": 1,
+        "fov": null,
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          0.5773502691896256,
+          -0.5773502691896257,
+          -0.5773502691896258
+        ]
+      },
+      "preset": null,
+      "browser": "151.0.7922.34",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "fileProof": {
+        "originalSha256": "306192980011e1508cf2b59f52c95e49a728237dfe5311cfe87d48422c2adef3",
+        "sha256": "c9b45591c601f8fff7b4ed9df63363ddaea6e02c08e6d1e7ff81a24b3d302e47",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 211770
+      }
+    },
+    {
+      "file": "photos/new-iso-nw.webp",
+      "key": "new-iso-nw",
+      "group": "overview",
+      "title": "Полный ортографический вид с северо-запада",
+      "caption": "Одна шкала всех четырёх изометрий: 62 м по вертикали, наклон 35,264°. Видна физическая граница макета.",
+      "source": "Отдельный повторный захват в Chromium, 17 декабря",
+      "time": "2026-12-17T09:04:17.105095+00:00",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "camera": {
+        "type": "OrthographicCamera",
+        "eye": [
+          -60.00000000000001,
+          61.85,
+          -60
+        ],
+        "target": [
+          0,
+          1.85,
+          0
+        ],
+        "zoom": 1,
+        "fov": null,
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          0.577350269189626,
+          -0.5773502691896258,
+          0.5773502691896256
+        ]
+      },
+      "preset": null,
+      "browser": "151.0.7922.34",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "fileProof": {
+        "originalSha256": "b8f2e3829c338cd90b16ae065864952b9e6e6ee4214057f77a74aa861fe8b594",
+        "sha256": "cf036d94e725b1a939b563eaec4b7c60319665094dcb79182e2b15f31bd5cd63",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 178066
+      }
+    },
+    {
+      "file": "photos/new-iso-ne.webp",
+      "key": "new-iso-ne",
+      "group": "overview",
+      "title": "Полный ортографический вид с северо-востока",
+      "caption": "Одна шкала всех четырёх изометрий: 62 м по вертикали, наклон 35,264°. Видна физическая граница макета.",
+      "source": "Отдельный повторный захват в Chromium, 17 декабря",
+      "time": "2026-12-17T09:05:14.871450+00:00",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "camera": {
+        "type": "OrthographicCamera",
+        "eye": [
+          60.00000000000001,
+          61.85,
+          -60
+        ],
+        "target": [
+          0,
+          1.85,
+          0
+        ],
+        "zoom": 1,
+        "fov": null,
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.577350269189626,
+          -0.5773502691896258,
+          0.5773502691896256
+        ]
+      },
+      "preset": null,
+      "browser": "151.0.7922.34",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "fileProof": {
+        "originalSha256": "49a1c66a94f3f55dbc6204efec25f3a9e1773f5270fc53bb7c5f6c980faf65b7",
+        "sha256": "f26a25f1f049285a135dcc5b505f103fbd87979ed913713bbe19373ead72535e",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 182126
+      }
+    },
+    {
+      "file": "photos/new-top-orthographic.webp",
+      "key": "new-top-orthographic",
+      "group": "overview",
+      "title": "Строго сверху, север наверху",
+      "caption": "Штатная ортографическая камера без наклона.",
+      "source": "Отдельный повторный захват в Chromium, 17 декабря",
+      "time": "2026-12-17T09:05:56.490187+00:00",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "camera": {
+        "type": "OrthographicCamera",
+        "eye": [
+          0,
+          78,
+          -0.2
+        ],
+        "target": [
+          0,
+          0,
+          -0.2
+        ],
+        "zoom": 1,
+        "fov": null,
+        "up": [
+          0,
+          0,
+          -1
+        ],
+        "direction": [
+          -0.0,
+          -1,
+          -2.220446049250313e-16
+        ]
+      },
+      "preset": "top",
+      "browser": "151.0.7922.34",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "fileProof": {
+        "originalSha256": "3014685545bbe524964619e698d2eb01ab253244b6b5459b8d673fb945995b03",
+        "sha256": "a32352659ffe6d380b395483fbfd806817a6c59887802d4a43151eb408064366",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 342554
+      }
+    },
+    {
+      "file": "photos/new-start-wide.webp",
+      "key": "new-start-wide",
+      "group": "first",
+      "title": "Место старта у пробы глазури",
+      "caption": "Калибровочная ткань, первые предметы и рабочее окружение.",
+      "source": "Отдельный повторный захват в Chromium, 17 декабря",
+      "time": "2026-12-17T09:06:18.801458+00:00",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          -3.545019183005096,
+          0.9598949997198593,
+          9.506934523540854
+        ],
+        "target": [
+          -4.545019183005095,
+          0.10489499971985818,
+          7.756934523540852
+        ],
+        "zoom": 1,
+        "fov": 53,
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.456743632613872,
+          -0.39051580588486123,
+          -0.7993013570742775
+        ]
+      },
+      "preset": null,
+      "browser": "151.0.7922.34",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "fileProof": {
+        "originalSha256": "00ce454b66d8e8c2073352028521d7be90110b3a2f97293d6daee0db2c043010",
+        "sha256": "514fe5105ba9795324374d780ed4be9130634ece60f4430cb94e9f0c476fe343",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 299722
+      }
+    },
+    {
+      "file": "photos/new-exit-west-clear.webp",
+      "key": "new-exit-west-clear",
+      "group": "routes",
+      "title": "Западный выход · к Верхнему мосту",
+      "caption": "Камера выровнена по касательной к дороге, чтобы показать ворота полностью. Сквозь проём виден фактический конец построенного участка; растительность не скрывалась и не менялась.",
+      "source": "Отдельный повторный захват в Chromium, 17 декабря",
+      "time": "2026-12-17T09:13:19.781976+00:00",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          -17.441784912237388,
+          2.9841887218994256,
+          1.8310282371147744
+        ],
+        "target": [
+          -24.83886492327139,
+          1.5441887218994286,
+          2.4137865983487754
+        ],
+        "zoom": 1,
+        "fov": 53,
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.9786518114084048,
+          -0.19051552860398321,
+          0.07710035919367143
+        ]
+      },
+      "preset": null,
+      "browser": "151.0.7922.34",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "fileProof": {
+        "originalSha256": "ca0cf3635adf7db7f26ecc4d408e03d82e21dca78e8270dc22ed0242c3cc2dc4",
+        "sha256": "8cc8ef68c06890c97fa4475b6d7c4e4ef4e30d04f1a3004e4e78522a9bcb2691",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 272732
+      }
+    },
+    {
+      "file": "photos/new-exit-south.webp",
+      "key": "new-exit-south",
+      "group": "routes",
+      "title": "Южный выход · спуск к рынку",
+      "caption": "Ворота и окончание видимой тропы; будущая территория не построена.",
+      "source": "Отдельный повторный захват в Chromium, 17 декабря",
+      "time": "2026-12-17T09:06:47.856866+00:00",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          -0.030107386963730498,
+          2.5299137772814397,
+          12.802183121894576
+        ],
+        "target": [
+          4.934277843698192,
+          0.47991377728144147,
+          19.970682217352827
+        ],
+        "zoom": 1,
+        "fov": 49,
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          0.5542217258674514,
+          -0.22886107448127788,
+          0.8002880026364125
+        ]
+      },
+      "preset": null,
+      "browser": "151.0.7922.34",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "fileProof": {
+        "originalSha256": "7f527bc16691f1f0aaac0c6dd11cf93a0131a727a20bb29f3b26526c8dc66595",
+        "sha256": "a35a3839e0895f179c79941424b6ea9c9cc55f318fe51abdc7adae31a9887ce0",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 256768
+      }
+    },
+    {
+      "file": "photos/new-exit-ne-clear.webp",
+      "key": "new-exit-ne-clear",
+      "group": "routes",
+      "title": "Северо-восточный выход · садовая дорога",
+      "caption": "Камера выровнена по касательной к дороге, чтобы показать ворота полностью. Сквозь проём виден фактический конец построенного участка; растительность не скрывалась и не менялась.",
+      "source": "Отдельный повторный захват в Chromium, 17 декабря",
+      "time": "2026-12-17T09:13:31.833217+00:00",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          14.909101494774282,
+          4.210092528470514,
+          -8.96518176803025
+        ],
+        "target": [
+          19.298171527982284,
+          2.7700925284705127,
+          -14.947862124032252
+        ],
+        "zoom": 1,
+        "fov": 53,
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          0.5806847204494674,
+          -0.1905155286018664,
+          -0.7915232711664739
+        ]
+      },
+      "preset": null,
+      "browser": "151.0.7922.34",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "fileProof": {
+        "originalSha256": "cc78576744f15c7a2744c20398284817c5edbdf512a26ad6132669ed7010ad1e",
+        "sha256": "c599d0f1d3f8b3f095ab12c15c78fbdb1c5f12a71088c0c18c980fa4fd5c9441",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 357124
+      }
+    },
+    {
+      "file": "photos/new-bridge-west.webp",
+      "key": "new-bridge-west",
+      "group": "routes",
+      "title": "Западный мост у мастерской",
+      "caption": "Видны настил, опоры и подходы над отводом.",
+      "source": "Отдельный повторный захват в Chromium, 17 декабря",
+      "time": "2026-12-17T09:07:33.253799+00:00",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          0.7000000000000006,
+          2.500000000000001,
+          3.8000000000000016
+        ],
+        "target": [
+          -3.4,
+          0.42,
+          -1.62
+        ],
+        "zoom": 1,
+        "fov": 49,
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.5768768821614889,
+          -0.2926594914380237,
+          -0.7626030978817729
+        ]
+      },
+      "preset": null,
+      "browser": "151.0.7922.34",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "fileProof": {
+        "originalSha256": "772160c5b5b7ea023019f7f548b5c24153aa2797fa5b5b2f8b9ef079187e22ae",
+        "sha256": "97b1a9b3f06dfcd629c5aafbfa3f566c3829ebd4cef0e93084334098f48837af",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 398038
+      }
+    },
+    {
+      "file": "photos/new-bridge-orchard.webp",
+      "key": "new-bridge-orchard",
+      "group": "routes",
+      "title": "Восточный мост к плодовой полке",
+      "caption": "Второй мост и вода на изгибе русла.",
+      "source": "Отдельный повторный захват в Chromium, 17 декабря",
+      "time": "2026-12-17T09:08:08.618950+00:00",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          14.699999999999996,
+          2.86,
+          -1.029999999999998
+        ],
+        "target": [
+          9.45,
+          0.31,
+          3.18
+        ],
+        "zoom": 1,
+        "fov": 47,
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.7295249029408941,
+          -0.3543406671427202,
+          0.5850094935964126
+        ]
+      },
+      "preset": null,
+      "browser": "151.0.7922.34",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "fileProof": {
+        "originalSha256": "25ebce4c1df9c31d421849700d24d3341222afd06d8606b5d236c4a167f54b1a",
+        "sha256": "15ac5c63b0ff31f9e45f1900d483307ebd01a840613c9279c21a0a8d257eb541",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 505334
+      }
+    },
+    {
+      "file": "photos/new-start-eye.webp",
+      "key": "new-start-eye",
+      "group": "first",
+      "title": "Взгляд из стартовой точки Капли",
+      "caption": "Камера на тех же X/Z, на 7 мм выше верха шара, чтобы не смотреть изнутри модели; это ракурс просмотра, а не игровой режим.",
+      "source": "Отдельный повторный захват в Chromium, 17 декабря",
+      "time": "2026-12-17T09:10:45.885624+00:00",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          -4.545019183005095,
+          0.08296999943971634,
+          7.876934523540853
+        ],
+        "target": [
+          -4.805019183005095,
+          0.12096999943971634,
+          7.016934523540852
+        ],
+        "zoom": 1,
+        "fov": 63,
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.28913100361941585,
+          0.04225760822129928,
+          -0.9563563965872998
+        ]
+      },
+      "preset": null,
+      "browser": "151.0.7922.34",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "fileProof": {
+        "originalSha256": "732a838427ce5e7a27ef49f3b915f990fcb1f5bdc8d4dae745027305a7426dc6",
+        "sha256": "9d76e236fdca328c55c05576704daffb6946df983556c5d5ff5a78596298b893",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 425966
+      }
+    },
+    {
+      "file": "photos/new-drop-front.webp",
+      "key": "new-drop-front",
+      "group": "ball",
+      "title": "Капля спереди",
+      "caption": "Оригинальная модель на стартовой ткани, без перемещения модели или правок сцены.",
+      "source": "Отдельный повторный захват в Chromium, 17 декабря",
+      "time": "2026-12-17T09:11:11.504271+00:00",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          -4.497784731187486,
+          0.07189499971985813,
+          8.038157681187295
+        ],
+        "target": [
+          -4.545019183005095,
+          0.039894999719858174,
+          7.876934523540852
+        ],
+        "zoom": 1,
+        "fov": 43,
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.2761918076444172,
+          -0.1871121078899952,
+          -0.9427126521220939
+        ]
+      },
+      "preset": null,
+      "browser": "151.0.7922.34",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "fileProof": {
+        "originalSha256": "c6c1f738f47d61016c9fdfa77ed4b9a927f8b94836e701e1aba63dba953c85a1",
+        "sha256": "adaea6c4599228ab73d7ec3d75ccd7bb38db1597677d9812716cf6c688689e54",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 368786
+      }
+    },
+    {
+      "file": "photos/new-drop-right.webp",
+      "key": "new-drop-right",
+      "group": "ball",
+      "title": "Капля справа",
+      "caption": "Оригинальная модель на стартовой ткани, без перемещения модели или правок сцены.",
+      "source": "Отдельный повторный захват в Chromium, 17 декабря",
+      "time": "2026-12-17T09:11:29.464427+00:00",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          -4.383796025358652,
+          0.07189499971985824,
+          7.829700071723242
+        ],
+        "target": [
+          -4.545019183005095,
+          0.039894999719858174,
+          7.876934523540852
+        ],
+        "zoom": 1,
+        "fov": 43,
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.9427126521220939,
+          -0.18711210788999577,
+          0.2761918076444172
+        ]
+      },
+      "preset": null,
+      "browser": "151.0.7922.34",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "fileProof": {
+        "originalSha256": "69a3d6a5d746ab3ea5bb3af9a32f58e5a8d33b3a393568ce2be4dd248bd3b39f",
+        "sha256": "dca9acbab72b19db3555689836deeca198d4a921b09bfc4efe37cbbb45153472",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 366770
+      }
+    },
+    {
+      "file": "photos/new-drop-back.webp",
+      "key": "new-drop-back",
+      "group": "ball",
+      "title": "Капля сзади",
+      "caption": "Оригинальная модель на стартовой ткани, без перемещения модели или правок сцены.",
+      "source": "Отдельный повторный захват в Chromium, 17 декабря",
+      "time": "2026-12-17T09:11:42.345238+00:00",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          -4.592253634822706,
+          0.07189499971985822,
+          7.71571136589441
+        ],
+        "target": [
+          -4.545019183005095,
+          0.039894999719858174,
+          7.876934523540852
+        ],
+        "zoom": 1,
+        "fov": 43,
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          0.27619180764442325,
+          -0.1871121078899963,
+          0.9427126521220919
+        ]
+      },
+      "preset": null,
+      "browser": "151.0.7922.34",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "fileProof": {
+        "originalSha256": "a8ab58653195a0dca89113f03057dd36750f0ecf154a78d5dc247f560a7d9710",
+        "sha256": "c3001955c96130f42c2320ea464d87fdb55c939f3c1435e891b1b0e911c09754",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 254180
+      }
+    },
+    {
+      "file": "photos/new-drop-left.webp",
+      "key": "new-drop-left",
+      "group": "ball",
+      "title": "Капля слева",
+      "caption": "Оригинальная модель на стартовой ткани, без перемещения модели или правок сцены.",
+      "source": "Отдельный повторный захват в Chromium, 17 декабря",
+      "time": "2026-12-17T09:12:15.589812+00:00",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          -4.706242340651539,
+          0.0718949997198591,
+          7.924168975358463
+        ],
+        "target": [
+          -4.545019183005095,
+          0.039894999719858174,
+          7.876934523540852
+        ],
+        "zoom": 1,
+        "fov": 43,
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          0.9427126521220902,
+          -0.18711210789000013,
+          -0.27619180764442625
+        ]
+      },
+      "preset": null,
+      "browser": "151.0.7922.34",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "fileProof": {
+        "originalSha256": "6547d932aafacc1c1b63fb6d7c7b025dc77c0cda81a89bac2142e85f8e99414b",
+        "sha256": "ff5f1f643ce2b3040f329dbe43b581c8190bbeba2d209ede265d7d8b3df3fbaf",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 387784
+      }
+    }
+  ]
+}

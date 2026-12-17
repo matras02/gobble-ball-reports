@@ -1,0 +1,5728 @@
+{
+  "note": "Публичная выборка проверенного журнала первой сдачи. Локальные пути, служебные ID и ненужные поля опущены. Версию привязывает SHA-256 исходного OPEN.html. Опубликованных моделей, исходников и архива нет.",
+  "sourceFormat": "Технический Khronos glTF Validator и повторный импорт",
+  "sourceSha256": "b31ae5b7e0f31ce8eefb709be3dbfb3b22b0d6c42d23ae7c379a5d80ad9cfefc",
+  "viewerSha256": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+  "assetCount": 65,
+  "terrain": {
+    "title": "Срез двора и вода",
+    "meshes": [
+      "Садовая полка",
+      "Открытый разрез террасы",
+      "Нижняя грань макета",
+      "Живое русло",
+      "Зеркало в желобе",
+      "Падение воды на ковши",
+      "Обратная струя из ковшей"
+    ],
+    "dimensions": [
+      60.55419921875,
+      10.494972944259644,
+      49.30256271362305
+    ],
+    "reimportError": 0,
+    "bytes": 4504540,
+    "sha256": "42ee5e4e29ed04aa3987c12d141750bf66aa40abaa3c0bdedad7e8c6d7034f6c"
+  },
+  "models": [
+    {
+      "key": "droplet",
+      "bytes": 857588,
+      "sha256": "f09a87f07608e4ec288444c48b4d30600a89acee498d6002e1e7e68b675e636b",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:41.322Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 0,
+          "numHints": 0,
+          "messages": [],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 849208
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 5,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 5,
+          "totalVertexCount": 14610,
+          "totalTriangleCount": 25232,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "glaze-bead",
+      "bytes": 102444,
+      "sha256": "bcaa5f4c019dee9ae9bc5d703481505f9d61c8e6220b74e82d3c4959ba4a2213",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:41.421Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 0,
+          "numHints": 0,
+          "messages": [],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 97080
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 3,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 3,
+          "totalVertexCount": 760,
+          "totalTriangleCount": 1124,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "test-chip",
+      "bytes": 79140,
+      "sha256": "61d05c8e662071bd50400cf0dfcca781b44c3de4b0afd42a0a282ec528638030",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:41.503Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 0,
+          "numHints": 0,
+          "messages": [],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 75204
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 2,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 2,
+          "totalVertexCount": 370,
+          "totalTriangleCount": 338,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "spring-arch",
+      "bytes": 687620,
+      "sha256": "7b42c09a3d8b4a0f2b0c9f6ff00ead9f6860cbf48e03049aeea2670ec381bc8c",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:41.657Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/3"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 679064
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/3",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 5,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 5,
+          "totalVertexCount": 11178,
+          "totalTriangleCount": 4328,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "water-post",
+      "bytes": 291272,
+      "sha256": "e616043f8e09737564a99d5d16e894fc52aed34477ad718952df80ca6779a742",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:41.759Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/0"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 285948
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 3,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 3,
+          "totalVertexCount": 3318,
+          "totalTriangleCount": 2000,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "lantern",
+      "bytes": 245652,
+      "sha256": "d79ddff64f3f1ed1e7829888176f54cf57bedbf0c3ebea3cdc26dc6edd861e89",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:41.862Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/1"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "extensionsUsed": [
+            "KHR_materials_emissive_strength"
+          ],
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 236660
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/3",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/4",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 5,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 5,
+          "totalVertexCount": 1192,
+          "totalTriangleCount": 1556,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "field-stone",
+      "bytes": 45652,
+      "sha256": "8c054b35d3381fb696e2ae191a62b6ae5aafa8cec00829587e08a86718fd11c0",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:41.941Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 0,
+          "numHints": 0,
+          "messages": [],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 43508
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 1,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 1,
+          "totalVertexCount": 180,
+          "totalTriangleCount": 60,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "wattle",
+      "bytes": 229216,
+      "sha256": "cd11f73b4399208cc4a9298906e3d6602c3dd94d2133bc1664d6f009deb8d347",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:42.040Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 2,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/0"
+            },
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/1"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 225392
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 2,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 2,
+          "totalVertexCount": 1609,
+          "totalTriangleCount": 2040,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "atelier",
+      "bytes": 18746728,
+      "sha256": "cd4f6a821f7bd19563ef7d9f912edf5ad73f7a692ad376441dc4b0ecce50d367",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:43.803Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 2,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/2"
+            },
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/7"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 18714060
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/3",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/4",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/5",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/6",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/7",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 20,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 20,
+          "totalVertexCount": 357720,
+          "totalTriangleCount": 288626,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "lift-wheel",
+      "bytes": 3237872,
+      "sha256": "3bd012ef442c1e32320b772965bdcb367f48e918b3575a59f7f7787af4d8ee77",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:44.199Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/1"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 3221640
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/3",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 10,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 10,
+          "totalVertexCount": 63998,
+          "totalTriangleCount": 41452,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "feed",
+      "bytes": 1020536,
+      "sha256": "0eca15791984955e311d75ac681a8aafad8ee216bb8bdd4df58ab6d15c3ff155",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:44.381Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/1"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 1000580
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/3",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/4",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 12,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 12,
+          "totalVertexCount": 17360,
+          "totalTriangleCount": 7416,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "arch-bridge",
+      "bytes": 1738048,
+      "sha256": "bfe4f14bfe1b8283fa80bb8d112693d9c4372eebcd546ae9e8367674663b2e26",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:44.562Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/1"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 1729224
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/3",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 5,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 5,
+          "totalVertexCount": 33800,
+          "totalTriangleCount": 13460,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "waygate",
+      "bytes": 1138856,
+      "sha256": "2e7743d343429881dde023a3cd1f24aedd085791d69d8fe5c9b4fb96e3e55e72",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:44.712Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/1"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 1120756
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/3",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/4",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 11,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 11,
+          "totalVertexCount": 19422,
+          "totalTriangleCount": 12324,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "kiln",
+      "bytes": 1956016,
+      "sha256": "ee0c1568846677036428229fd8340130b69cb26fb5f3b56587604dfc0c3e36fa",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:44.922Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 0,
+          "numHints": 0,
+          "messages": [],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 1939604
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/3",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 10,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 10,
+          "totalVertexCount": 36213,
+          "totalTriangleCount": 37508,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "water-balance",
+      "bytes": 2817600,
+      "sha256": "33db3d78f9b4f1f91e9d890369eb888f2a491f8ee4c7b257d1dd6e613230fdac",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:45.217Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/2"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 2793628
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/3",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/4",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 15,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 15,
+          "totalVertexCount": 51537,
+          "totalTriangleCount": 55626,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "measure-bowl",
+      "bytes": 983600,
+      "sha256": "b32c4066c2a3c092d5420b5ef360e491801a266af2e50cf769fe09996607f242",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:45.379Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 0,
+          "numHints": 0,
+          "messages": [],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 979836
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 2,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 2,
+          "totalVertexCount": 19321,
+          "totalTriangleCount": 12136,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "pitcher",
+      "bytes": 1309580,
+      "sha256": "9c91c5c3215fc8367c3fa4828ec5debbc62a73a09e1bb478c5abe8f5a63a2d5a",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:45.562Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 0,
+          "numHints": 0,
+          "messages": [],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 1304224
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 3,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 3,
+          "totalVertexCount": 26028,
+          "totalTriangleCount": 17016,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "clay-cup",
+      "bytes": 326512,
+      "sha256": "e2b879e3c702670b3c42d6c7352c196d9fcbf696918000fb0f87a9f261ad9b9b",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:45.624Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 0,
+          "numHints": 0,
+          "messages": [],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 322720
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 2,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 2,
+          "totalVertexCount": 5604,
+          "totalTriangleCount": 3208,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "caliper",
+      "bytes": 416232,
+      "sha256": "115e86f6745281169e456a58f24cf3941cd792b2a81f1513593475417a946e3a",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:45.742Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/0"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 411004
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 3,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 3,
+          "totalVertexCount": 6612,
+          "totalTriangleCount": 3326,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "brush",
+      "bytes": 448372,
+      "sha256": "95acd194076b61fe49682bf6f42aa8c1b7eb0694d57b8a80876bfe6dd354b432",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:45.809Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 2,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/0"
+            },
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/2"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 441152
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/3",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 4,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 4,
+          "totalVertexCount": 4817,
+          "totalTriangleCount": 5374,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "spool",
+      "bytes": 704620,
+      "sha256": "4e8eee5dd9a98d4edfb463cf7127f50277b0ae26b7e8bfb5d9788afe9cdea7e3",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:45.941Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 2,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/0"
+            },
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/1"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 700788
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 2,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 2,
+          "totalVertexCount": 11889,
+          "totalTriangleCount": 5948,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "cork",
+      "bytes": 108324,
+      "sha256": "7e3fd98acbc3a1cc2810d5ebf188c8c630de58b4620db45ddfdd8bfdb95ef3fd",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:46.033Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 0,
+          "numHints": 0,
+          "messages": [],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 104740
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 2,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 2,
+          "totalVertexCount": 1420,
+          "totalTriangleCount": 1880,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "hand-stamp",
+      "bytes": 308900,
+      "sha256": "7ef8b93e82ab96107bf3f0b234bc653726fbc9dd9860ac85361aafd4cc68dad1",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:46.152Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/1"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 303556
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 3,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 3,
+          "totalVertexCount": 4135,
+          "totalTriangleCount": 3582,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "sieve",
+      "bytes": 1875428,
+      "sha256": "e13c732786f1d0e35e548f21cce43198df2853f2a6d8f5859a88468027b2a9c9",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:46.368Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 2,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/0"
+            },
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/1"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 1869908
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 3,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 3,
+          "totalVertexCount": 31821,
+          "totalTriangleCount": 49790,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "basket",
+      "bytes": 4416556,
+      "sha256": "56dd650389fd866f188610e2c0c48a583f33b189eda504a67f2442675b7a88b6",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:46.919Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/0"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 4410964
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 3,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 3,
+          "totalVertexCount": 79121,
+          "totalTriangleCount": 133132,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "crate",
+      "bytes": 1907320,
+      "sha256": "e3b73262605e3301fb4a0aedc67e8ba5e6da809e091d222efafc24e747f9d177",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:47.183Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 2,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/0"
+            },
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/2"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 1900200
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 4,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 4,
+          "totalVertexCount": 37322,
+          "totalTriangleCount": 14498,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "bench",
+      "bytes": 1344824,
+      "sha256": "5622bc3bd793b4d39b8028ac172085e5571f0c33b9274e0a7c9acabf1192a19b",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:47.326Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/0"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 1342764
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 1,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 1,
+          "totalVertexCount": 27548,
+          "totalTriangleCount": 9932,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "stool",
+      "bytes": 519104,
+      "sha256": "80155b56967b23d98af62a37f31afe50c835dbdff474f806fd9d4d3f2497f3ec",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:47.403Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/0"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 517064
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 1,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 1,
+          "totalVertexCount": 9555,
+          "totalTriangleCount": 4264,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "barrow",
+      "bytes": 3217244,
+      "sha256": "704b5f332b00ad309b7a30bffc110dc86b2883e9c4b8060ebecc128bb1f1bb49",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:47.759Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 2,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/0"
+            },
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/4"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 3205260
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/3",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/4",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 7,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 7,
+          "totalVertexCount": 61674,
+          "totalTriangleCount": 43944,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "potter-wheel",
+      "bytes": 1702216,
+      "sha256": "98ceb96233253f571e8d70d2216de239ee96a5f7c2f82968c2b59cc39720c9a6",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:48.002Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/0"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 1693576
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 5,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 5,
+          "totalVertexCount": 32678,
+          "totalTriangleCount": 20774,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "dry-rack",
+      "bytes": 5384056,
+      "sha256": "60c598eef1ae71d8028ab36b89d6b53ed0713317f68cd4b3515ce6ef1d5a63e1",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:48.519Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 2,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/0"
+            },
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/3"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 5373444
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/3",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/4",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 6,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 6,
+          "totalVertexCount": 107160,
+          "totalTriangleCount": 71744,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "shade",
+      "bytes": 2176020,
+      "sha256": "3252f37733a1f560e9ea39dfd92eae97b8f1d434bbcd1f14f0eac8b824e72daa",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:48.841Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 2,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/0"
+            },
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/1"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 2170648
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 3,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 3,
+          "totalVertexCount": 38216,
+          "totalTriangleCount": 57860,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "way-sign",
+      "bytes": 234808,
+      "sha256": "dbdd489d9f9cd109ac7c9863329b24609e26fef73b66e85da53239df95c682fb",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:48.948Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/1"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 226072
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/3",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 5,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 5,
+          "totalVertexCount": 1336,
+          "totalTriangleCount": 1712,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "gauge-cloth",
+      "bytes": 861796,
+      "sha256": "f8c877b0d97b987ce16672666f23785bc6a944d8900eb2448f1c04b9799ee075",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:49.149Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/0"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 859712
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 1,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 1,
+          "totalVertexCount": 14741,
+          "totalTriangleCount": 23364,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "firewood",
+      "bytes": 946248,
+      "sha256": "3867daf00f8c12b274164ad889efe39dade74ab9f5ab91c3b7cf24733c1fdfba",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:49.337Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 2,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/0"
+            },
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/2"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 940812
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 3,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 3,
+          "totalVertexCount": 15785,
+          "totalTriangleCount": 12476,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "planter",
+      "bytes": 357720,
+      "sha256": "afea76a242b179a120fcd72e2f272682f7e4ec68e002ce0082b2f4192d691c2a",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:49.412Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 0,
+          "numHints": 0,
+          "messages": [],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 350816
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 4,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 4,
+          "totalVertexCount": 5342,
+          "totalTriangleCount": 3456,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "dryer",
+      "bytes": 614816,
+      "sha256": "020c83a8b712489e8bbd0e0b2b79bde5d9af9ecce0250a4a6cdcc1c3307fe6da",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:49.601Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 2,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/0"
+            },
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/3"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 606092
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/3",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 5,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 5,
+          "totalVertexCount": 8345,
+          "totalTriangleCount": 6148,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "apricot-tree",
+      "bytes": 4282820,
+      "sha256": "7723d3eb2693a9c5fe821aeeafc67359be187837f484aa9cca900764cb36a16c",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:50.139Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/0"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 4275440
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/3",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 4,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 4,
+          "totalVertexCount": 80055,
+          "totalTriangleCount": 99258,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "young-apricot",
+      "bytes": 1430652,
+      "sha256": "27fa7d68fe87c6146fc3432217fe7c0408dfe87ce78fd1aeb322263a292b5f1d",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:50.314Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/0"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 1423296
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/3",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 4,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 4,
+          "totalVertexCount": 24557,
+          "totalTriangleCount": 30886,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "alder",
+      "bytes": 11020680,
+      "sha256": "a31200928923087e148cee2a14cc3a96ce4a5b0dfe2f88c826f629bcbaf2c19a",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:51.239Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/0"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 11016832
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 2,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 2,
+          "totalVertexCount": 187134,
+          "totalTriangleCount": 261052,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "cypress",
+      "bytes": 6922844,
+      "sha256": "15d5848b3570127efe70588063486811b692efe2712cd1160566a8f0a955d02e",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:51.853Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/0"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 6918980
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 2,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 2,
+          "totalVertexCount": 117266,
+          "totalTriangleCount": 150086,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "hazel",
+      "bytes": 1494056,
+      "sha256": "428417e78ade4857cc0edce533dd512f32c7e5690e5d73f3e365ae707021e478",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:52.043Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/0"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 1490280
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 2,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 2,
+          "totalVertexCount": 27364,
+          "totalTriangleCount": 30736,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "currant",
+      "bytes": 798848,
+      "sha256": "a4961e2799f171a1e826141955616d229f8fbd03e0190aa1113166db234f7ba9",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:52.163Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/0"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 793200
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 3,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 3,
+          "totalVertexCount": 12866,
+          "totalTriangleCount": 16002,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "iris",
+      "bytes": 337332,
+      "sha256": "c1ece1650483cd8d755291180a033069c7c0a0441c097fb4e86b067384cf060a",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:52.238Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/2"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 331768
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 3,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 3,
+          "totalVertexCount": 3783,
+          "totalTriangleCount": 6180,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "rush",
+      "bytes": 214548,
+      "sha256": "2d75f8e625c1e39bc6d6facc61babe2c1e105ca0c88356480f5c3b5c9545ab2a",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:52.301Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/1"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 210744
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 2,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 2,
+          "totalVertexCount": 2038,
+          "totalTriangleCount": 3204,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "fern",
+      "bytes": 312404,
+      "sha256": "3740d5c77c2ccd8f72ad95efbd119577e5579948a8db7208de159a1c7260da01",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:52.368Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/1"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 308560
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 2,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 2,
+          "totalVertexCount": 3930,
+          "totalTriangleCount": 5632,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "sage",
+      "bytes": 419796,
+      "sha256": "c7382321efb7adc4d9632333c92a6c8a673672f8c4532fea770346553da77b3e",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:52.447Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/2"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 414284
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 3,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 3,
+          "totalVertexCount": 5684,
+          "totalTriangleCount": 5992,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "marigold",
+      "bytes": 481300,
+      "sha256": "5b31c0fe2843cf567c65c98e49e2aec146706f040df4aec8fe92353356b1cf76",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:52.578Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/1"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 475756
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 3,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 3,
+          "totalVertexCount": 6810,
+          "totalTriangleCount": 7980,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "grass",
+      "bytes": 43560,
+      "sha256": "c799d5e83329ff094953c946ba1051eb93bd46b23d95cee12b19b0aeedb1e2d7",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:52.618Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 0,
+          "numHints": 0,
+          "messages": [],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 41484
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 1,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 1,
+          "totalVertexCount": 216,
+          "totalTriangleCount": 238,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "wildflower",
+      "bytes": 249256,
+      "sha256": "b6bffaaa5b056af7296be7d1bdecfeef7e7a9147ac2978483f722acf6e09611a",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:52.679Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/2"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 243612
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 3,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 3,
+          "totalVertexCount": 2188,
+          "totalTriangleCount": 3184,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "clover",
+      "bytes": 267444,
+      "sha256": "da7fb4b8d5866345320eac5005ee84cca537c6154e270aec318a3be8aada29e3",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:52.744Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/1"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 261888
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 3,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 3,
+          "totalVertexCount": 2584,
+          "totalTriangleCount": 3326,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "moss-rock",
+      "bytes": 446524,
+      "sha256": "51e009864747cca537bcc9508118b51197836c0f43c6376b675913a08b22860a",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:52.872Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 0,
+          "numHints": 0,
+          "messages": [],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 440936
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 3,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 3,
+          "totalVertexCount": 6831,
+          "totalTriangleCount": 8034,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "pebble",
+      "bytes": 57556,
+      "sha256": "7d8c6294c51b17be522f796d7ebf29f7ca3bfe8afc6a984bfd730b7f5f9a0861",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:52.911Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 0,
+          "numHints": 0,
+          "messages": [],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 55532
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 1,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 1,
+          "totalVertexCount": 366,
+          "totalTriangleCount": 700,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "apricot",
+      "bytes": 165744,
+      "sha256": "fbfdff8263b89bb7cce2a46d7ef9b44df3f496b6deea46412d4a016c9033be42",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:53.011Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/1"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 160216
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 3,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 3,
+          "totalVertexCount": 529,
+          "totalTriangleCount": 976,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "split-fruit",
+      "bytes": 199932,
+      "sha256": "8adf18ad84af61583037a9648004638c5ebc338d043a53a940b114fc516ed9ea",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:53.073Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/2"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 194300
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 3,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 3,
+          "totalVertexCount": 1227,
+          "totalTriangleCount": 2232,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "stone-pit",
+      "bytes": 104484,
+      "sha256": "da0dc6526a3b25b26aedbee0d2b443d2dda53b0e7e64267ae52d3fecaebdad63",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:53.122Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/0"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 102416
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 1,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 1,
+          "totalVertexCount": 560,
+          "totalTriangleCount": 1080,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "currant-berry",
+      "bytes": 121332,
+      "sha256": "0cc6c8e1610f7454364e2b3d9364fa8b29c680e5e401489f9f3130c7246d160f",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:53.163Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/1"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 117500
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 2,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 2,
+          "totalVertexCount": 312,
+          "totalTriangleCount": 540,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "windleaf",
+      "bytes": 131700,
+      "sha256": "3c169db7ce72a646d151aa16892e531000fc444abe5fefa19ccd37f58050ffc6",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:53.215Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/1"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 127872
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 2,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 2,
+          "totalVertexCount": 493,
+          "totalTriangleCount": 722,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "twist",
+      "bytes": 123188,
+      "sha256": "ad450153c83ae6b5e87862a6da1639c65e900260b9878e254fb473d762467dbb",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:53.254Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/0"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 119396
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 2,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 2,
+          "totalVertexCount": 404,
+          "totalTriangleCount": 656,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "snail",
+      "bytes": 381168,
+      "sha256": "d1577736327c0aac68cd6e7f9f31cf09d9606c8802738edb55e0963ad71304e4",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:53.372Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 0,
+          "numHints": 0,
+          "messages": [],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 377356
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 2,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 2,
+          "totalVertexCount": 5839,
+          "totalTriangleCount": 11356,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "bee",
+      "bytes": 229148,
+      "sha256": "e3fa0cd2205cd731de3e93bdf41e57ccadc415a133f576a671e716010122c589",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:53.441Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/1"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 222044
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 4,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 4,
+          "totalVertexCount": 1822,
+          "totalTriangleCount": 3046,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "juniper-bank",
+      "bytes": 1372960,
+      "sha256": "54faf7e9d9a566c64ae76d6fb23b47d9c8d7f6533df57b09d65dfed9a407ddb7",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:53.614Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/0"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 1367300
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 3,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 3,
+          "totalVertexCount": 23844,
+          "totalTriangleCount": 31180,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "broom-flowers",
+      "bytes": 1797156,
+      "sha256": "1fc54968f44331327e9182599fb9d2aa1d04954724d0331f5be6d2f6365ba3de",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:53.806Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/0"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 1791572
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 3,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 3,
+          "totalVertexCount": 33104,
+          "totalTriangleCount": 34460,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "wagtail",
+      "bytes": 414488,
+      "sha256": "ecadf822788d345aeaeb0bf935a611fbd79c7a3c85d929227d9951c71d1e2701",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:53.886Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 1,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/3"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 407196
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/3",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 4,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 4,
+          "totalVertexCount": 4638,
+          "totalTriangleCount": 8162,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    },
+    {
+      "key": "fruit-gallery",
+      "bytes": 9024364,
+      "sha256": "7023de890a6243b37fcc7d8562cf661fd70b9b3d705070873eb6d4c75ed05d2b",
+      "errors": 0,
+      "warnings": 0,
+      "validator": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "validatedAt": "2026-12-16T20:31:54.787Z",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 2,
+          "numHints": 0,
+          "messages": [
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/1"
+            },
+            {
+              "code": "IMAGE_NPOT_DIMENSIONS",
+              "message": "Image has non-power-of-two dimensions: 192x192.",
+              "severity": 2,
+              "pointer": "/images/3"
+            }
+          ],
+          "truncated": false
+        },
+        "info": {
+          "version": "2.0",
+          "generator": "THREE.GLTFExporter r187",
+          "resources": [
+            {
+              "pointer": "/buffers/0",
+              "mimeType": "application/gltf-buffer",
+              "storage": "glb",
+              "byteLength": 9010088
+            },
+            {
+              "pointer": "/images/0",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/1",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/2",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/3",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 192,
+                "height": 192,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/4",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/5",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            },
+            {
+              "pointer": "/images/6",
+              "mimeType": "image/png",
+              "storage": "buffer-view",
+              "image": {
+                "width": 128,
+                "height": 128,
+                "format": "rgba",
+                "primaries": "srgb",
+                "transfer": "srgb",
+                "bits": 8
+              }
+            }
+          ],
+          "animationCount": 0,
+          "materialCount": 8,
+          "hasMorphTargets": false,
+          "hasSkins": false,
+          "hasTextures": true,
+          "hasDefaultScene": true,
+          "drawCallCount": 8,
+          "totalVertexCount": 168571,
+          "totalTriangleCount": 145260,
+          "maxUVs": 1,
+          "maxInfluences": 0,
+          "maxAttributes": 4
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "warnings": []
+}

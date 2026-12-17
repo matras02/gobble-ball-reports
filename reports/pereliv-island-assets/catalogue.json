@@ -1,0 +1,4500 @@
+{
+  "note": "Размеры исходной ненаклонённой формы, метры. Порядок X (ширина), Y (высота), Z (глубина). Число размещений не означает число вариантов; разные масштабы и цвета экземпляров не дублируют карточки. Текстуры извлечены из имен каналов базового цвета GLB; экспортируемые модели не входят в публичную выдачу.",
+  "records": 65,
+  "placed": 4560,
+  "texture_library": [
+    {
+      "key": "bark",
+      "name": "кора"
+    },
+    {
+      "key": "leaf",
+      "name": "лист"
+    },
+    {
+      "key": "wash",
+      "name": "матовая основа"
+    },
+    {
+      "key": "fruit",
+      "name": "кожица плода"
+    },
+    {
+      "key": "stone",
+      "name": "камень"
+    },
+    {
+      "key": "glaze",
+      "name": "глазурь"
+    },
+    {
+      "key": "clay",
+      "name": "глина"
+    },
+    {
+      "key": "wood",
+      "name": "дерево"
+    },
+    {
+      "key": "metal",
+      "name": "металл"
+    },
+    {
+      "key": "fabric",
+      "name": "ткань"
+    },
+    {
+      "key": "glass",
+      "name": "стекло"
+    },
+    {
+      "key": "soil",
+      "name": "земля"
+    }
+  ],
+  "models": [
+    {
+      "number": 1,
+      "key": "droplet",
+      "name": "Капля",
+      "scale": "герой",
+      "description": "Шар из бирюзовой глазури; ремесленное клеймо, глазки, инкрустированный волнистый пояс и маленький полюсный обод.",
+      "dimensions_m": [
+        0.07279200106859207,
+        0.07214999943971634,
+        0.07451311498880386
+      ],
+      "triangles": 25232,
+      "instances": 1,
+      "materials": [
+        "латунь",
+        "эмаль",
+        "глазурь"
+      ],
+      "material_keys": [
+        "brass-e9a43c",
+        "enamel-ff976e",
+        "enamel-fffbdf",
+        "glaze-112b38",
+        "glaze-135361",
+        "glaze-145454",
+        "glaze-83e1d3",
+        "glaze-ffbf43",
+        "glaze-ffffff"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "glaze-ffffff",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "brass-e9a43c",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "enamel-fffbdf",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "glaze-145454",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "glaze-112b38",
+          "baseColorTexture": "pereliv-glaze"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "glaze",
+          "name": "глазурь"
+        },
+        {
+          "key": "metal",
+          "name": "металл"
+        }
+      ],
+      "preview": "catalog/droplet.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "0001885d12a6cdacf52c4e4c05bb4145182e9de8c26adbdbe882b1ac64976696",
+        "sha256": "b2378dbf86862c29037c2c1b4d9546d41df3b7bd7a32e55bed8dc9b4e5301ca3",
+        "bytes": 35484
+      }
+    },
+    {
+      "number": 2,
+      "key": "glaze-bead",
+      "name": "Бусина для пробы глазури",
+      "scale": "крошка",
+      "description": "Отверстие для шнура, открытая глина на срезе и пять белых штампов на выпуклой кромке.",
+      "dimensions_m": [
+        0.018300000578165054,
+        0.007990000449353829,
+        0.018300000578165054
+      ],
+      "triangles": 1124,
+      "instances": 6,
+      "materials": [
+        "глина",
+        "эмаль",
+        "глазурь"
+      ],
+      "material_keys": [
+        "clay-de7b43",
+        "enamel-fffbdf",
+        "glaze-1d9396"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "glaze-1d9396",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "clay-de7b43",
+          "baseColorTexture": "pereliv-clay"
+        },
+        {
+          "name": "enamel-fffbdf",
+          "baseColorTexture": "pereliv-glaze"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "clay",
+          "name": "глина"
+        },
+        {
+          "key": "glaze",
+          "name": "глазурь"
+        }
+      ],
+      "preview": "catalog/glaze-bead.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "e2243d0760d20fd47286efb2c90bce1207a1f26c8fd87ff7efda1729e2374abf",
+        "sha256": "c39f4ed5966442f15a69724068d371862437bf02d5d18b1c2d849e26ec8d1500",
+        "bytes": 25054
+      }
+    },
+    {
+      "number": 3,
+      "key": "test-chip",
+      "name": "Черепок с водной росписью",
+      "scale": "крошка",
+      "description": "Светлая лицевая глазурь, тёмный обожжённый срез и рельефная синяя линия.",
+      "dimensions_m": [
+        0.029896187596023083,
+        0.004179965262766927,
+        0.026857702992856503
+      ],
+      "triangles": 338,
+      "instances": 8,
+      "materials": [
+        "глина",
+        "глазурь"
+      ],
+      "material_keys": [
+        "clay-be663c",
+        "glaze-1e797c",
+        "glaze-f5e1b4"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "clay-be663c",
+          "baseColorTexture": "pereliv-clay"
+        },
+        {
+          "name": "glaze-f5e1b4",
+          "baseColorTexture": "pereliv-glaze"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "clay",
+          "name": "глина"
+        },
+        {
+          "key": "glaze",
+          "name": "глазурь"
+        }
+      ],
+      "preview": "catalog/test-chip.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "a0acd1f40b4a76e1b77d396348174edbfbb903f257b73423a6999f5fb7269dfc",
+        "sha256": "667fc37acc507c8b69603486ed9fe669c13cdd0ec39ae9d6beb44a4a20c2a8bb",
+        "bytes": 19464
+      }
+    },
+    {
+      "number": 4,
+      "key": "spring-arch",
+      "name": "Родниковый створ",
+      "scale": "крупный",
+      "description": "Радиальный свод из одиннадцати клиньев, бронзовая решётка и крытый глазурью подвод к колесу.",
+      "dimensions_m": [
+        2.4159998893737793,
+        5.682830572128296,
+        2.8268754482269287
+      ],
+      "triangles": 4328,
+      "instances": 1,
+      "materials": [
+        "латунь",
+        "эмаль",
+        "глазурь",
+        "камень",
+        "дерево"
+      ],
+      "material_keys": [
+        "brass-bc7938",
+        "enamel-ffdfaa",
+        "glaze-1d7880",
+        "stone-163536",
+        "stone-a59277",
+        "stone-b39a79",
+        "stone-b4a07f",
+        "stone-c4a783",
+        "stone-d5bd98",
+        "stone-d7bd93",
+        "wood-603d2e",
+        "wood-a66235"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "stone-b39a79",
+          "baseColorTexture": "pereliv-stone"
+        },
+        {
+          "name": "glaze-1d7880",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "brass-bc7938",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "wood-603d2e",
+          "baseColorTexture": "pereliv-wood"
+        },
+        {
+          "name": "enamel-ffdfaa",
+          "baseColorTexture": "pereliv-glaze"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "glaze",
+          "name": "глазурь"
+        },
+        {
+          "key": "metal",
+          "name": "металл"
+        },
+        {
+          "key": "stone",
+          "name": "камень"
+        },
+        {
+          "key": "wood",
+          "name": "дерево"
+        }
+      ],
+      "preview": "catalog/spring-arch.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "dfe1e5348eea6edaac3eab73833f63d9acbc83ab4258dd77618cc11a7fcf5347",
+        "sha256": "4056052306595f4ea10ad0675525ea110e12aa3c64cee45ba9590c474da08f19",
+        "bytes": 23538
+      }
+    },
+    {
+      "number": 5,
+      "key": "water-post",
+      "name": "Водомерная вешка",
+      "scale": "средний",
+      "description": "Мерные полоски, глазурованный знак двух струй и точёное основание.",
+      "dimensions_m": [
+        0.46000000834465027,
+        1.6579999923706055,
+        0.3799999952316284
+      ],
+      "triangles": 2000,
+      "instances": 5,
+      "materials": [
+        "глина",
+        "глазурь",
+        "дерево"
+      ],
+      "material_keys": [
+        "clay-f7dfb3",
+        "glaze-185663",
+        "glaze-cb6d37",
+        "wood-84502a"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "wood-84502a",
+          "baseColorTexture": "pereliv-wood"
+        },
+        {
+          "name": "clay-f7dfb3",
+          "baseColorTexture": "pereliv-clay"
+        },
+        {
+          "name": "glaze-185663",
+          "baseColorTexture": "pereliv-glaze"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "clay",
+          "name": "глина"
+        },
+        {
+          "key": "glaze",
+          "name": "глазурь"
+        },
+        {
+          "key": "wood",
+          "name": "дерево"
+        }
+      ],
+      "preview": "catalog/water-post.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "086e790f262bb45a4baee52e23b140de8845ffb98bc95a9e0ed5674684a346e0",
+        "sha256": "08d77d223e31430e893523860bfd8d8ceb064413cffc5cb19b86e37096db6604",
+        "bytes": 17612
+      }
+    },
+    {
+      "number": 6,
+      "key": "lantern",
+      "name": "Садовый фонарь",
+      "scale": "средний",
+      "description": "Гнутый кронштейн, молочная восьмигранная линза и поливной козырёк.",
+      "dimensions_m": [
+        0.38600000739097595,
+        2.015433238935657,
+        0.7280000001192093
+      ],
+      "triangles": 1556,
+      "instances": 9,
+      "materials": [
+        "глина",
+        "стекло",
+        "глазурь",
+        "металл",
+        "дерево"
+      ],
+      "material_keys": [
+        "clay-bb6235",
+        "glass-ffd998",
+        "glaze-185663",
+        "metal-4f4940",
+        "wood-603d2e"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "clay-bb6235",
+          "baseColorTexture": "pereliv-clay"
+        },
+        {
+          "name": "wood-603d2e",
+          "baseColorTexture": "pereliv-wood"
+        },
+        {
+          "name": "metal-4f4940",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "glass-ffd998",
+          "baseColorTexture": "pereliv-glass"
+        },
+        {
+          "name": "glaze-185663",
+          "baseColorTexture": "pereliv-glaze"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "clay",
+          "name": "глина"
+        },
+        {
+          "key": "glass",
+          "name": "стекло"
+        },
+        {
+          "key": "glaze",
+          "name": "глазурь"
+        },
+        {
+          "key": "metal",
+          "name": "металл"
+        },
+        {
+          "key": "wood",
+          "name": "дерево"
+        }
+      ],
+      "preview": "catalog/lantern.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "ce0d5cf67586d5d2d6500585ebcfe966e25f06947d86b173e8386144c8c36d20",
+        "sha256": "3027883a9e09e5ce3f1187fcc9bd2cb94275b6178ac2789d3914f6fcf82fb9f6",
+        "bytes": 11348
+      }
+    },
+    {
+      "number": 7,
+      "key": "field-stone",
+      "name": "Камень подпорной стенки",
+      "scale": "средний",
+      "description": "Отёсан вручную по ломаному контуру, со сколами и неравномерным верхом.",
+      "dimensions_m": [
+        1.0382129549980164,
+        0.3353367442629331,
+        0.4403515160083771
+      ],
+      "triangles": 60,
+      "instances": 62,
+      "materials": [
+        "камень"
+      ],
+      "material_keys": [
+        "stone-ad9875"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "stone-ad9875",
+          "baseColorTexture": "pereliv-stone"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "stone",
+          "name": "камень"
+        }
+      ],
+      "preview": "catalog/field-stone.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "bec07e2fd100d4d5a28552d262b30b4fc24dc8a13cc1ddb1a78acccd4e5fb3eb",
+        "sha256": "c23695c87f593603c165196f1ab13a9c2cb0175e1b64b184d488cc0f1546dea8",
+        "bytes": 16282
+      }
+    },
+    {
+      "number": 8,
+      "key": "wattle",
+      "name": "Орешниковый плетень",
+      "scale": "средний",
+      "description": "Семь переплетённых прутьев на разновысоких стойках с тёплыми торцами.",
+      "dimensions_m": [
+        2.2985910177230835,
+        0.7982489678543061,
+        0.21598795801401138
+      ],
+      "triangles": 2040,
+      "instances": 13,
+      "materials": [
+        "кора",
+        "дерево"
+      ],
+      "material_keys": [
+        "bark-ae7143",
+        "wood-87603a",
+        "wood-dba45e"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "wood-87603a",
+          "baseColorTexture": "pereliv-wood"
+        },
+        {
+          "name": "bark-ae7143",
+          "baseColorTexture": "pereliv-bark"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "bark",
+          "name": "кора"
+        },
+        {
+          "key": "wood",
+          "name": "дерево"
+        }
+      ],
+      "preview": "catalog/wattle.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "a0acc9ca7c5f59be3bd054052bfd33e1c614e860e7a9c38f2d253175ac7b7d5f",
+        "sha256": "63243b17237efd1e54ce943649aec36aa54f4c3e6d891617993ce9dc545ba152",
+        "bytes": 29200
+      }
+    },
+    {
+      "number": 9,
+      "key": "atelier",
+      "name": "Мастерская мерных чаш",
+      "scale": "ландшафт",
+      "description": "Открытые рабочие арки, видимая сушка, ступенчатые свесы и бронзовое гнездо оси на восточной стене.",
+      "dimensions_m": [
+        11.212110996246338,
+        9.892548562169075,
+        10.315781116485596
+      ],
+      "triangles": 288626,
+      "instances": 1,
+      "materials": [
+        "латунь",
+        "глина",
+        "ткань",
+        "стекло",
+        "глазурь",
+        "матовое покрытие",
+        "металл",
+        "камень",
+        "дерево"
+      ],
+      "material_keys": [
+        "brass-a97441",
+        "brass-be7650",
+        "clay-8a483b",
+        "clay-98614f",
+        "clay-aa654d",
+        "clay-ad7454",
+        "clay-b7694b",
+        "clay-b77856",
+        "clay-bf7857",
+        "clay-c18760",
+        "clay-d4a069",
+        "fabric-777758",
+        "fabric-a85e49",
+        "fabric-caa774",
+        "glass-62958d",
+        "glass-9aa88f",
+        "glaze-245a60",
+        "glaze-275c60",
+        "glaze-347477",
+        "glaze-377473",
+        "glaze-3c8080",
+        "glaze-46887e",
+        "glaze-4e8d8a",
+        "glaze-55918a",
+        "glaze-e7c384",
+        "matte-ebd4a9",
+        "metal-413a34",
+        "metal-504643",
+        "metal-52736a",
+        "metal-c58d50",
+        "stone-665d51",
+        "stone-9e9584",
+        "stone-a49a87",
+        "stone-b68f7a",
+        "stone-b6a48a",
+        "stone-b8a992",
+        "stone-c0ab8b",
+        "stone-c5b69d",
+        "stone-d7ba92",
+        "stone-e2c18f",
+        "stone-f3dfb9",
+        "wood-352821",
+        "wood-365f58",
+        "wood-493027",
+        "wood-614231",
+        "wood-674630",
+        "wood-754e32",
+        "wood-835937",
+        "wood-8a603e",
+        "wood-986542",
+        "wood-a1744a"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "stone-d7ba92",
+          "baseColorTexture": "pereliv-stone"
+        },
+        {
+          "name": "matte-ebd4a9",
+          "baseColorTexture": "pereliv-wash"
+        },
+        {
+          "name": "wood-493027",
+          "baseColorTexture": "pereliv-wood"
+        },
+        {
+          "name": "glass-62958d",
+          "baseColorTexture": "pereliv-glass"
+        },
+        {
+          "name": "glass-9aa88f",
+          "baseColorTexture": "pereliv-glass"
+        },
+        {
+          "name": "metal-413a34",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "brass-a97441",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "glaze-e7c384",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "glaze-46887e",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "clay-8a483b",
+          "baseColorTexture": "pereliv-clay"
+        },
+        {
+          "name": "glaze-3c8080",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "glaze-55918a",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "glaze-347477",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "glaze-275c60",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "brass-be7650",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "glaze-245a60",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "metal-c58d50",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "metal-504643",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "metal-52736a",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "fabric-777758",
+          "baseColorTexture": "pereliv-fabric"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "clay",
+          "name": "глина"
+        },
+        {
+          "key": "fabric",
+          "name": "ткань"
+        },
+        {
+          "key": "glass",
+          "name": "стекло"
+        },
+        {
+          "key": "glaze",
+          "name": "глазурь"
+        },
+        {
+          "key": "metal",
+          "name": "металл"
+        },
+        {
+          "key": "stone",
+          "name": "камень"
+        },
+        {
+          "key": "wash",
+          "name": "матовая основа"
+        },
+        {
+          "key": "wood",
+          "name": "дерево"
+        }
+      ],
+      "preview": "catalog/atelier.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "ffd34fd012434256be2365e3a05f0d24ce91bf08d0ea1d5a7e010a2408cbc3d6",
+        "sha256": "b0420d3b9468e3266fb8823d13348fd970e306cdc6965a688167b0e358b45e0c",
+        "bytes": 95326
+      }
+    },
+    {
+      "number": 10,
+      "key": "lift-wheel",
+      "name": "Ковшовое колесо",
+      "scale": "крупный",
+      "description": "Двойные дубовые обода и 19 гнутых ковшей; нулевой pivot в центре вращения и ось вдоль X.",
+      "dimensions_m": [
+        2.8700000047683716,
+        4.400000095367432,
+        4.400000095367432
+      ],
+      "triangles": 41452,
+      "instances": 1,
+      "materials": [
+        "латунь",
+        "глина",
+        "глазурь",
+        "металл",
+        "дерево"
+      ],
+      "material_keys": [
+        "brass-a97441",
+        "brass-be7650",
+        "clay-8a483b",
+        "glaze-245a60",
+        "glaze-3c8080",
+        "metal-413a34",
+        "metal-504643",
+        "metal-52736a",
+        "metal-c58d50",
+        "wood-365f58",
+        "wood-614231",
+        "wood-674630",
+        "wood-785232",
+        "wood-835937",
+        "wood-8a603e",
+        "wood-986542",
+        "wood-a1744a"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "metal-504643",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "wood-986542",
+          "baseColorTexture": "pereliv-wood"
+        },
+        {
+          "name": "metal-413a34",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "brass-a97441",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "metal-52736a",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "metal-c58d50",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "brass-be7650",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "glaze-245a60",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "glaze-3c8080",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "clay-8a483b",
+          "baseColorTexture": "pereliv-clay"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "clay",
+          "name": "глина"
+        },
+        {
+          "key": "glaze",
+          "name": "глазурь"
+        },
+        {
+          "key": "metal",
+          "name": "металл"
+        },
+        {
+          "key": "wood",
+          "name": "дерево"
+        }
+      ],
+      "preview": "catalog/lift-wheel.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "74f15cf4ada1edbbed34fcee4217ac5bf2b34aa7affddb958cdd9a119485a196",
+        "sha256": "c006786a626aa429676feba8c2c747f3bd16ab7fd409dacb06f7a20207749eb0",
+        "bytes": 82462
+      }
+    },
+    {
+      "number": 11,
+      "key": "feed",
+      "name": "Подающий лоток и выносная опора",
+      "scale": "ландшафт",
+      "description": "Пустой глазурованный канал с неподвижной наружной опорой; вода и вращение добавляются сценой.",
+      "dimensions_m": [
+        1.878499984741211,
+        5.386731743812561,
+        5.800000071525574
+      ],
+      "triangles": 7416,
+      "instances": 1,
+      "materials": [
+        "латунь",
+        "глина",
+        "глазурь",
+        "металл",
+        "камень",
+        "дерево"
+      ],
+      "material_keys": [
+        "brass-a97441",
+        "brass-be7650",
+        "clay-b7694b",
+        "glaze-275c60",
+        "glaze-347477",
+        "glaze-377473",
+        "glaze-3c8080",
+        "glaze-46887e",
+        "glaze-4e8d8a",
+        "glaze-55918a",
+        "metal-52736a",
+        "metal-c58d50",
+        "stone-9e9584",
+        "stone-a49a87",
+        "stone-b68f7a",
+        "stone-b6a48a",
+        "stone-b8a992",
+        "stone-c0ab8b",
+        "wood-365f58",
+        "wood-493027",
+        "wood-754e32",
+        "wood-785232",
+        "wood-835937",
+        "wood-8a603e",
+        "wood-986542",
+        "wood-a1744a"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "stone-a49a87",
+          "baseColorTexture": "pereliv-stone"
+        },
+        {
+          "name": "wood-493027",
+          "baseColorTexture": "pereliv-wood"
+        },
+        {
+          "name": "brass-a97441",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "metal-c58d50",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "glaze-3c8080",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "clay-b7694b",
+          "baseColorTexture": "pereliv-clay"
+        },
+        {
+          "name": "glaze-377473",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "glaze-46887e",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "glaze-55918a",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "glaze-275c60",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "metal-52736a",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "brass-be7650",
+          "baseColorTexture": "pereliv-metal"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "clay",
+          "name": "глина"
+        },
+        {
+          "key": "glaze",
+          "name": "глазурь"
+        },
+        {
+          "key": "metal",
+          "name": "металл"
+        },
+        {
+          "key": "stone",
+          "name": "камень"
+        },
+        {
+          "key": "wood",
+          "name": "дерево"
+        }
+      ],
+      "preview": "catalog/feed.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "d614c5d9175bc3e885a0a0e983f2c5fee59d6273ed2099c94536c29b68dd857d",
+        "sha256": "1ad9463877f705c0f63553499ffc16b09716d94b9cc0a98f09c058257842f0c0",
+        "bytes": 40898
+      }
+    },
+    {
+      "number": 12,
+      "key": "arch-bridge",
+      "name": "Каменный горбатый мост",
+      "scale": "крупный",
+      "description": "Сквозной каменный свод, пологая мостовая по X и два открытых деревянных ограждения.",
+      "dimensions_m": [
+        5.800500154495239,
+        2.2079880237579346,
+        3.109999895095825
+      ],
+      "triangles": 13460,
+      "instances": 2,
+      "materials": [
+        "глазурь",
+        "металл",
+        "камень",
+        "дерево"
+      ],
+      "material_keys": [
+        "glaze-275c60",
+        "glaze-377473",
+        "metal-c58d50",
+        "stone-9e9584",
+        "stone-a49a87",
+        "stone-b68f7a",
+        "stone-b6a48a",
+        "stone-b8a992",
+        "stone-c0ab8b",
+        "stone-c5b69d",
+        "stone-e2c18f",
+        "stone-f3dfb9",
+        "wood-365f58",
+        "wood-754e32"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "stone-a49a87",
+          "baseColorTexture": "pereliv-stone"
+        },
+        {
+          "name": "wood-365f58",
+          "baseColorTexture": "pereliv-wood"
+        },
+        {
+          "name": "glaze-377473",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "metal-c58d50",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "glaze-275c60",
+          "baseColorTexture": "pereliv-glaze"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "glaze",
+          "name": "глазурь"
+        },
+        {
+          "key": "metal",
+          "name": "металл"
+        },
+        {
+          "key": "stone",
+          "name": "камень"
+        },
+        {
+          "key": "wood",
+          "name": "дерево"
+        }
+      ],
+      "preview": "catalog/arch-bridge.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "6bcdf023624af2f85b1bec539a7e57ec0206d9a656f104c4cf914b7c806a1381",
+        "sha256": "57bccda0f595193426bfe5d27bdb2007620ee51b42aaf2b8080ad42e6155844d",
+        "bytes": 37654
+      }
+    },
+    {
+      "number": 13,
+      "key": "waygate",
+      "name": "Садовые ворота-навес",
+      "scale": "крупный",
+      "description": "Две отдельные опоры без полотна, керамические вставки и мелкая двускатная черепица.",
+      "dimensions_m": [
+        4.357041597366333,
+        4.194096087574959,
+        0.9891612827777863
+      ],
+      "triangles": 12324,
+      "instances": 3,
+      "materials": [
+        "глина",
+        "глазурь",
+        "металл",
+        "камень",
+        "дерево"
+      ],
+      "material_keys": [
+        "clay-8a483b",
+        "clay-b7694b",
+        "glaze-245a60",
+        "glaze-275c60",
+        "glaze-347477",
+        "glaze-377473",
+        "glaze-3c8080",
+        "glaze-46887e",
+        "glaze-4e8d8a",
+        "glaze-55918a",
+        "glaze-e7c384",
+        "metal-c58d50",
+        "stone-a49a87",
+        "stone-c0ab8b",
+        "stone-f3dfb9",
+        "wood-352821",
+        "wood-365f58",
+        "wood-493027",
+        "wood-754e32",
+        "wood-a1744a"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "stone-a49a87",
+          "baseColorTexture": "pereliv-stone"
+        },
+        {
+          "name": "wood-493027",
+          "baseColorTexture": "pereliv-wood"
+        },
+        {
+          "name": "glaze-e7c384",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "glaze-245a60",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "metal-c58d50",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "glaze-46887e",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "clay-8a483b",
+          "baseColorTexture": "pereliv-clay"
+        },
+        {
+          "name": "glaze-3c8080",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "glaze-55918a",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "glaze-377473",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "glaze-275c60",
+          "baseColorTexture": "pereliv-glaze"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "clay",
+          "name": "глина"
+        },
+        {
+          "key": "glaze",
+          "name": "глазурь"
+        },
+        {
+          "key": "metal",
+          "name": "металл"
+        },
+        {
+          "key": "stone",
+          "name": "камень"
+        },
+        {
+          "key": "wood",
+          "name": "дерево"
+        }
+      ],
+      "preview": "catalog/waygate.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "10689f8e8c7ca01b40e1ca26e522567deba337dd5c17830372f15c59a5c5033c",
+        "sha256": "a49ef93f0cc20bed91f0455dea8c4af0f4568eddccfe3ce26c15a9968b3ddb49",
+        "bytes": 37958
+      }
+    },
+    {
+      "number": 14,
+      "key": "kiln",
+      "name": "Дворовая гончарная печь",
+      "scale": "крупный",
+      "description": "Открытое огнеупорное устье, кольцевая кирпичная оболочка и отдельный медный дымник.",
+      "dimensions_m": [
+        2.880000114440918,
+        3.8989999294281006,
+        2.880000114440918
+      ],
+      "triangles": 37508,
+      "instances": 1,
+      "materials": [
+        "латунь",
+        "глина",
+        "глазурь",
+        "металл",
+        "камень"
+      ],
+      "material_keys": [
+        "brass-be7650",
+        "clay-3f3430",
+        "clay-8a483b",
+        "clay-98614f",
+        "clay-aa654d",
+        "clay-ad7454",
+        "clay-b77856",
+        "clay-bf7857",
+        "clay-c18760",
+        "clay-d4a069",
+        "glaze-245a60",
+        "glaze-377473",
+        "glaze-46887e",
+        "metal-413a34",
+        "metal-504643",
+        "metal-52736a",
+        "metal-c58d50",
+        "stone-2e2724",
+        "stone-a49a87"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "stone-a49a87",
+          "baseColorTexture": "pereliv-stone"
+        },
+        {
+          "name": "clay-d4a069",
+          "baseColorTexture": "pereliv-clay"
+        },
+        {
+          "name": "metal-504643",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "glaze-46887e",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "glaze-245a60",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "metal-413a34",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "metal-52736a",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "brass-be7650",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "metal-c58d50",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "glaze-377473",
+          "baseColorTexture": "pereliv-glaze"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "clay",
+          "name": "глина"
+        },
+        {
+          "key": "glaze",
+          "name": "глазурь"
+        },
+        {
+          "key": "metal",
+          "name": "металл"
+        },
+        {
+          "key": "stone",
+          "name": "камень"
+        }
+      ],
+      "preview": "catalog/kiln.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "4a8ed4d90fdb782d12293c50327e2821ec19c0aeec81cfa8a62aac8579716ef2",
+        "sha256": "1f5004dc1f4b0abc709c71dfe887c51e810558f25f5bcaadac8c93a87545b4ce",
+        "bytes": 42574
+      }
+    },
+    {
+      "number": 15,
+      "key": "water-balance",
+      "name": "Весы воды",
+      "scale": "крупный",
+      "description": "Проверочная установка ремесленника: глазурованные чаши двух форм, латунная дуга с делениями, отдельные звенья и ручной спуск.",
+      "dimensions_m": [
+        3.5779250860214233,
+        4.015009882450104,
+        1.6220014095306396
+      ],
+      "triangles": 55626,
+      "instances": 1,
+      "materials": [
+        "латунь",
+        "глина",
+        "глазурь",
+        "металл",
+        "камень",
+        "дерево"
+      ],
+      "material_keys": [
+        "brass-a97441",
+        "brass-be7650",
+        "brass-ca9351",
+        "clay-b7694b",
+        "clay-b77856",
+        "glaze-205b60",
+        "glaze-477d78",
+        "glaze-90aa82",
+        "glaze-a85e47",
+        "glaze-e7c384",
+        "glaze-efe3ba",
+        "metal-493e35",
+        "metal-504643",
+        "metal-52736a",
+        "metal-c58d50",
+        "stone-665d51",
+        "stone-9e9584",
+        "stone-a49a87",
+        "stone-b68f7a",
+        "stone-b6a48a",
+        "stone-b8a992",
+        "stone-c0ab8b",
+        "stone-c5b69d",
+        "stone-f3dfb9",
+        "wood-493027",
+        "wood-754e32",
+        "wood-a1744a"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "stone-a49a87",
+          "baseColorTexture": "pereliv-stone"
+        },
+        {
+          "name": "brass-a97441",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "metal-c58d50",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "wood-493027",
+          "baseColorTexture": "pereliv-wood"
+        },
+        {
+          "name": "metal-504643",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "brass-be7650",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "metal-52736a",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "brass-ca9351",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "glaze-e7c384",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "glaze-efe3ba",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "metal-493e35",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "glaze-477d78",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "glaze-205b60",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "clay-b77856",
+          "baseColorTexture": "pereliv-clay"
+        },
+        {
+          "name": "glaze-90aa82",
+          "baseColorTexture": "pereliv-glaze"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "clay",
+          "name": "глина"
+        },
+        {
+          "key": "glaze",
+          "name": "глазурь"
+        },
+        {
+          "key": "metal",
+          "name": "металл"
+        },
+        {
+          "key": "stone",
+          "name": "камень"
+        },
+        {
+          "key": "wood",
+          "name": "дерево"
+        }
+      ],
+      "preview": "catalog/water-balance.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "85d124344d3a154f9b32b64cb5efd28cac0908019730afab5815d87fe27576b3",
+        "sha256": "0044e5c7c83cfc0cacfb2407246ef7dd31315a730358993fe70599dd48ec8d67",
+        "bytes": 61322
+      }
+    },
+    {
+      "number": 16,
+      "key": "measure-bowl",
+      "name": "Мерная чаша",
+      "scale": "малый",
+      "description": "Полость, четыре внутренних шкалы, объёмная ручка и матовая неглазурованная ножка.",
+      "dimensions_m": [
+        0.30887796729803085,
+        0.10345996916294098,
+        0.2416730299592018
+      ],
+      "triangles": 12136,
+      "instances": 3,
+      "materials": [
+        "глина",
+        "глазурь"
+      ],
+      "material_keys": [
+        "clay-9a5c43",
+        "clay-bd744e",
+        "clay-c49365",
+        "glaze-295a58",
+        "glaze-397d76",
+        "glaze-589188",
+        "glaze-b77a39",
+        "glaze-e4c99d"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "clay-c49365",
+          "baseColorTexture": "pereliv-clay"
+        },
+        {
+          "name": "glaze-b77a39",
+          "baseColorTexture": "pereliv-glaze"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "clay",
+          "name": "глина"
+        },
+        {
+          "key": "glaze",
+          "name": "глазурь"
+        }
+      ],
+      "preview": "catalog/measure-bowl.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "da9260c626b2d00ec03f1d68d0bdc828d9ac597f12220a3fa37973c923faeff0",
+        "sha256": "103b862326ff97bd98ef4518963065ef3bc2c7a8b3d6baf889ead426c3083f64",
+        "bytes": 29454
+      }
+    },
+    {
+      "number": 17,
+      "key": "pitcher",
+      "name": "Кувшин с лозой",
+      "scale": "средний",
+      "description": "Вытянутый носик из стенки кувшина, приподнятая ручка и собственная роспись.",
+      "dimensions_m": [
+        0.25023525208234787,
+        0.3992787003517151,
+        0.3056856691837311
+      ],
+      "triangles": 17016,
+      "instances": 4,
+      "materials": [
+        "глина",
+        "эмаль",
+        "глазурь"
+      ],
+      "material_keys": [
+        "clay-bd744e",
+        "enamel-35615a",
+        "glaze-295a58",
+        "glaze-397d76",
+        "glaze-589188",
+        "glaze-dba054",
+        "glaze-e4c99d",
+        "glaze-f3dcad"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "clay-bd744e",
+          "baseColorTexture": "pereliv-clay"
+        },
+        {
+          "name": "glaze-dba054",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "enamel-35615a",
+          "baseColorTexture": "pereliv-glaze"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "clay",
+          "name": "глина"
+        },
+        {
+          "key": "glaze",
+          "name": "глазурь"
+        }
+      ],
+      "preview": "catalog/pitcher.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "30a21c9d34799cd94c67dd0f0b95cc500678c1783e17e204bbb7fcc72856dc37",
+        "sha256": "fc49da3fde672ddc1d8450b12c601cca9557d2760ea5ceef8360aaffb3996f15",
+        "bytes": 27586
+      }
+    },
+    {
+      "number": 18,
+      "key": "clay-cup",
+      "name": "Чашечка для пробы",
+      "scale": "малый",
+      "description": "Подрезанное донышко, тёплая обожжённая кромка и неглубокие пальцевые следы.",
+      "dimensions_m": [
+        0.09590906277298927,
+        0.06374799460172653,
+        0.09596613422036171
+      ],
+      "triangles": 3208,
+      "instances": 5,
+      "materials": [
+        "глина",
+        "глазурь"
+      ],
+      "material_keys": [
+        "clay-c49365",
+        "glaze-aa5e49",
+        "glaze-b77a39",
+        "glaze-f3dcad"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "clay-c49365",
+          "baseColorTexture": "pereliv-clay"
+        },
+        {
+          "name": "glaze-aa5e49",
+          "baseColorTexture": "pereliv-glaze"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "clay",
+          "name": "глина"
+        },
+        {
+          "key": "glaze",
+          "name": "глазурь"
+        }
+      ],
+      "preview": "catalog/clay-cup.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "0379fd226a7208f8b63b4176ea77e9ef6cf29020f8c6427a7c117f5381c5c744",
+        "sha256": "a608b2aedd53412feb1a75604b8cd37d81a70a31406b4404f0e3e2ee372e05aa",
+        "bytes": 26894
+      }
+    },
+    {
+      "number": 19,
+      "key": "caliper",
+      "name": "Раздвижной калибр",
+      "scale": "малый",
+      "description": "Деревянная шина, два разных упора, медная обойма и медные деления.",
+      "dimensions_m": [
+        0.31199999153614044,
+        0.03189999982714653,
+        0.1192589495331049
+      ],
+      "triangles": 3326,
+      "instances": 1,
+      "materials": [
+        "латунь",
+        "металл",
+        "дерево"
+      ],
+      "material_keys": [
+        "brass-a06242",
+        "brass-b48b54",
+        "metal-49453d",
+        "metal-66774e",
+        "wood-4e4033",
+        "wood-6f5840",
+        "wood-926f48",
+        "wood-ae8b59"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "wood-926f48",
+          "baseColorTexture": "pereliv-wood"
+        },
+        {
+          "name": "brass-a06242",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "metal-66774e",
+          "baseColorTexture": "pereliv-metal"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "metal",
+          "name": "металл"
+        },
+        {
+          "key": "wood",
+          "name": "дерево"
+        }
+      ],
+      "preview": "catalog/caliper.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "40c880874ac1fe395730c0f7cc243225e4c0ad43901535af32f4ad36dd6c9e29",
+        "sha256": "cbda6f53440fef74f0f0a2236020f18e65274e7acff3de374efc1f0dad28fd1d",
+        "bytes": 16606
+      }
+    },
+    {
+      "number": 20,
+      "key": "brush",
+      "name": "Кисть глазуровщика",
+      "scale": "малый",
+      "description": "Собранный пучок с отдельными волокнами, медная обойма и капля бирюзовой глазури.",
+      "dimensions_m": [
+        0.22709469497203827,
+        0.021283462643623352,
+        0.02802893426269293
+      ],
+      "triangles": 5374,
+      "instances": 2,
+      "materials": [
+        "латунь",
+        "ткань",
+        "глазурь",
+        "дерево"
+      ],
+      "material_keys": [
+        "brass-a06242",
+        "brass-b48b54",
+        "fabric-5e9086",
+        "fabric-aaa18a",
+        "fabric-d8c6a5",
+        "glaze-397d76",
+        "glaze-589188",
+        "wood-926f48"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "wood-926f48",
+          "baseColorTexture": "pereliv-wood"
+        },
+        {
+          "name": "brass-a06242",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "fabric-aaa18a",
+          "baseColorTexture": "pereliv-fabric"
+        },
+        {
+          "name": "glaze-397d76",
+          "baseColorTexture": "pereliv-glaze"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "fabric",
+          "name": "ткань"
+        },
+        {
+          "key": "glaze",
+          "name": "глазурь"
+        },
+        {
+          "key": "metal",
+          "name": "металл"
+        },
+        {
+          "key": "wood",
+          "name": "дерево"
+        }
+      ],
+      "preview": "catalog/brush.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "b57a791fcc4341810e1c737bf26c0575f6bedba1dfad1f9b0f163d29c8d784e0",
+        "sha256": "2516125543be9c8e5f264f099c9e6b30ad722a77d9245c056ca4bc27a86656a4",
+        "bytes": 10992
+      }
+    },
+    {
+      "number": 21,
+      "key": "spool",
+      "name": "Катушка мерной нити",
+      "scale": "малый",
+      "description": "Сквозная ось, одна непрерывная намотанная нить и свисающий конец.",
+      "dimensions_m": [
+        0.06857024133205414,
+        0.07100000232458115,
+        0.06706517189741135
+      ],
+      "triangles": 5948,
+      "instances": 1,
+      "materials": [
+        "ткань",
+        "дерево"
+      ],
+      "material_keys": [
+        "fabric-5e9086",
+        "wood-4e4033",
+        "wood-926f48",
+        "wood-c3905f"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "wood-4e4033",
+          "baseColorTexture": "pereliv-wood"
+        },
+        {
+          "name": "fabric-5e9086",
+          "baseColorTexture": "pereliv-fabric"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "fabric",
+          "name": "ткань"
+        },
+        {
+          "key": "wood",
+          "name": "дерево"
+        }
+      ],
+      "preview": "catalog/spool.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "430f9a37aa0614e8624e9b7db7a29ff59b9c35400e0e711978338c9d8ae1810d",
+        "sha256": "17b37496dd6bec33b4be5c06acc9648c44611b1a856b55bac0d85d8751130ef2",
+        "bytes": 29182
+      }
+    },
+    {
+      "number": 22,
+      "key": "cork",
+      "name": "Корковая пробка",
+      "scale": "крошка",
+      "description": "Сжатый конус с небольшими неоднородностями и открытыми ячейками на срезе.",
+      "dimensions_m": [
+        0.028695828281342983,
+        0.03279981017112732,
+        0.028591101989150047
+      ],
+      "triangles": 1880,
+      "instances": 2,
+      "materials": [
+        "глина"
+      ],
+      "material_keys": [
+        "clay-9a5c43",
+        "clay-c39c66"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "clay-c39c66",
+          "baseColorTexture": "pereliv-clay"
+        },
+        {
+          "name": "clay-9a5c43",
+          "baseColorTexture": "pereliv-clay"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "clay",
+          "name": "глина"
+        }
+      ],
+      "preview": "catalog/cork.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "8d97b70d2c9a2cb73c729c2229834eb9e9355267afe4e1fedc6bfe6d13be95fa",
+        "sha256": "a946804b8d5f89ea38af471148a7e260be4d7ee1bd40c7892ee76b9555365447",
+        "bytes": 20020
+      }
+    },
+    {
+      "number": 23,
+      "key": "hand-stamp",
+      "name": "Фигурная печать",
+      "scale": "малый",
+      "description": "Широкая подошва со знаком трёх волн, бронзовые точки и выемки под пальцы.",
+      "dimensions_m": [
+        0.07644401118159294,
+        0.0754999965429306,
+        0.07587938010692596
+      ],
+      "triangles": 3582,
+      "instances": 1,
+      "materials": [
+        "латунь",
+        "металл",
+        "дерево"
+      ],
+      "material_keys": [
+        "brass-a06242",
+        "brass-b48b54",
+        "metal-66774e",
+        "wood-4e4033",
+        "wood-926f48"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "metal-66774e",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "wood-4e4033",
+          "baseColorTexture": "pereliv-wood"
+        },
+        {
+          "name": "brass-a06242",
+          "baseColorTexture": "pereliv-metal"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "metal",
+          "name": "металл"
+        },
+        {
+          "key": "wood",
+          "name": "дерево"
+        }
+      ],
+      "preview": "catalog/hand-stamp.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "71587738bd59b68dcc01d02c2673692f70186b802ec186b3d280c1d8a5b5476c",
+        "sha256": "176519eef71a92a99d146c431135274cdf518e9c137cc25175d5c49b3f198690",
+        "bytes": 20630
+      }
+    },
+    {
+      "number": 24,
+      "key": "sieve",
+      "name": "Сито для глины",
+      "scale": "средний",
+      "description": "Сквозное переплетение, обвязанный деревянный обод и гнутая дуга.",
+      "dimensions_m": [
+        0.5179778933525085,
+        0.1624724417924881,
+        0.44703400135040283
+      ],
+      "triangles": 49790,
+      "instances": 2,
+      "materials": [
+        "латунь",
+        "ткань",
+        "дерево"
+      ],
+      "material_keys": [
+        "brass-b48b54",
+        "fabric-af9869",
+        "wood-4e4033",
+        "wood-765741",
+        "wood-89724e",
+        "wood-926f48",
+        "wood-ae8b59",
+        "wood-af8450",
+        "wood-ba9c64",
+        "wood-d3aa72"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "wood-926f48",
+          "baseColorTexture": "pereliv-wood"
+        },
+        {
+          "name": "fabric-af9869",
+          "baseColorTexture": "pereliv-fabric"
+        },
+        {
+          "name": "brass-b48b54",
+          "baseColorTexture": "pereliv-metal"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "fabric",
+          "name": "ткань"
+        },
+        {
+          "key": "metal",
+          "name": "металл"
+        },
+        {
+          "key": "wood",
+          "name": "дерево"
+        }
+      ],
+      "preview": "catalog/sieve.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "2f5db6ac61b0c79d28346b6f33ffacb2e2bcd726a244f8b3635a843e4ab170a9",
+        "sha256": "512f596cb8952f5c9386d34fa939329efdb8ffc3126b52a3e359f9b200ee5422",
+        "bytes": 55252
+      }
+    },
+    {
+      "number": 25,
+      "key": "basket",
+      "name": "Корзина с абрикосами",
+      "scale": "средний",
+      "description": "Стойки с проходом прута над и под соседним, витая дужка и плоды с бороздкой.",
+      "dimensions_m": [
+        0.5181138217449188,
+        0.5171365141868591,
+        0.4739235043525696
+      ],
+      "triangles": 133132,
+      "instances": 2,
+      "materials": [
+        "кожица плода",
+        "лист",
+        "дерево"
+      ],
+      "material_keys": [
+        "fruit-ffffff",
+        "leaf-6a8451",
+        "wood-745137",
+        "wood-89724e",
+        "wood-af8450",
+        "wood-ba9c64",
+        "wood-d3aa72"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "wood-89724e",
+          "baseColorTexture": "pereliv-wood"
+        },
+        {
+          "name": "fruit-ffffff",
+          "baseColorTexture": "pereliv-fruit"
+        },
+        {
+          "name": "leaf-6a8451",
+          "baseColorTexture": "pereliv-leaf"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "fruit",
+          "name": "кожица плода"
+        },
+        {
+          "key": "leaf",
+          "name": "лист"
+        },
+        {
+          "key": "wood",
+          "name": "дерево"
+        }
+      ],
+      "preview": "catalog/basket.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "4814afd722b69a1350bd845c72ce318cea195a4346d19a67afefd756176b9361",
+        "sha256": "64273992a26ea74590055f1900f1531984e8937023c47cca6a39c8f6251238d5",
+        "bytes": 85724
+      }
+    },
+    {
+      "number": 26,
+      "key": "crate",
+      "name": "Клёпаный транспортный ящик",
+      "scale": "средний",
+      "description": "Сквозные ручки, угловые накладки, открытые доски и льняная прокладка.",
+      "dimensions_m": [
+        0.7051200270652771,
+        0.3199999927282333,
+        0.5114279985427856
+      ],
+      "triangles": 14498,
+      "instances": 7,
+      "materials": [
+        "латунь",
+        "ткань",
+        "металл",
+        "дерево"
+      ],
+      "material_keys": [
+        "brass-a06242",
+        "brass-b48b54",
+        "fabric-ceba92",
+        "metal-66774e",
+        "wood-4e4033",
+        "wood-6f5840",
+        "wood-897456",
+        "wood-926f48",
+        "wood-ae8b59",
+        "wood-d3aa72"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "wood-926f48",
+          "baseColorTexture": "pereliv-wood"
+        },
+        {
+          "name": "brass-b48b54",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "metal-66774e",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "fabric-ceba92",
+          "baseColorTexture": "pereliv-fabric"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "fabric",
+          "name": "ткань"
+        },
+        {
+          "key": "metal",
+          "name": "металл"
+        },
+        {
+          "key": "wood",
+          "name": "дерево"
+        }
+      ],
+      "preview": "catalog/crate.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "c0c19af014367e1ca6bbc6f38dacf0741d1287273f940772aea67c1badb91afb",
+        "sha256": "1efc370d2a487a71225520f9a0f68df59afbc98e5a62fa659ebfbd9be4b2d004",
+        "bytes": 33402
+      }
+    },
+    {
+      "number": 27,
+      "key": "bench",
+      "name": "Переносная рабочая лавка",
+      "scale": "крупный",
+      "description": "Ровный верх на 0,62 м: три пригнанные доски, шиповые козлы и распорка.",
+      "dimensions_m": [
+        1.5499999523162842,
+        0.6200000054687261,
+        0.5603622496128082
+      ],
+      "triangles": 9932,
+      "instances": 2,
+      "materials": [
+        "дерево"
+      ],
+      "material_keys": [
+        "wood-4e4033",
+        "wood-6f5840",
+        "wood-897456",
+        "wood-926f48",
+        "wood-c3905f"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "wood-926f48",
+          "baseColorTexture": "pereliv-wood"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "wood",
+          "name": "дерево"
+        }
+      ],
+      "preview": "catalog/bench.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "6eebe205828851eb9f5d26fefce4956ac21e96081a4e3c48de22ea8272ac8b2d",
+        "sha256": "27086f29c06f697d15be6f8c2ec18569531a6ba734dd786c5cf92a3851a6b68f",
+        "bytes": 26024
+      }
+    },
+    {
+      "number": 28,
+      "key": "stool",
+      "name": "Трёхногий табурет",
+      "scale": "средний",
+      "description": "Чуть вогнутое обкатанное сиденье, три разнесённые ноги и замкнутая распорка.",
+      "dimensions_m": [
+        0.3934049606323242,
+        0.43050822615623474,
+        0.38147662580013275
+      ],
+      "triangles": 4264,
+      "instances": 3,
+      "materials": [
+        "дерево"
+      ],
+      "material_keys": [
+        "wood-4e4033",
+        "wood-6f5840",
+        "wood-926f48",
+        "wood-ae8b59",
+        "wood-c3905f"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "wood-4e4033",
+          "baseColorTexture": "pereliv-wood"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "wood",
+          "name": "дерево"
+        }
+      ],
+      "preview": "catalog/stool.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "6d5959cab8a87e2c2a6c5b5c2f7ff0d0a655159e05ddb085a7e526c3a6e6fc53",
+        "sha256": "c2c26b96121d1699bb9ce98f6cede202617cec7a294e732d281ea7b7132aa324",
+        "bytes": 23226
+      }
+    },
+    {
+      "number": 29,
+      "key": "barrow",
+      "name": "Ручная тележка",
+      "scale": "крупный",
+      "description": "Восемь резных спиц, ковка колеса, рёбра кузова, посуда и льняная защита.",
+      "dimensions_m": [
+        0.8946720957756042,
+        0.7699999809265137,
+        1.9035263657569885
+      ],
+      "triangles": 43944,
+      "instances": 2,
+      "materials": [
+        "латунь",
+        "глина",
+        "ткань",
+        "глазурь",
+        "металл",
+        "дерево"
+      ],
+      "material_keys": [
+        "brass-a06242",
+        "brass-b48b54",
+        "clay-bd744e",
+        "clay-c49365",
+        "fabric-6f9c91",
+        "fabric-af9869",
+        "fabric-cab394",
+        "glaze-295a58",
+        "glaze-397d76",
+        "glaze-589188",
+        "glaze-aa5e49",
+        "glaze-b77a39",
+        "glaze-e4c99d",
+        "glaze-f3dcad",
+        "metal-565959",
+        "metal-66774e",
+        "wood-4e4033",
+        "wood-6f5840",
+        "wood-897456",
+        "wood-926f48",
+        "wood-ae8b59",
+        "wood-c3905f"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "wood-926f48",
+          "baseColorTexture": "pereliv-wood"
+        },
+        {
+          "name": "metal-565959",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "brass-a06242",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "clay-bd744e",
+          "baseColorTexture": "pereliv-clay"
+        },
+        {
+          "name": "glaze-397d76",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "fabric-af9869",
+          "baseColorTexture": "pereliv-fabric"
+        },
+        {
+          "name": "fabric-cab394",
+          "baseColorTexture": "pereliv-fabric"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "clay",
+          "name": "глина"
+        },
+        {
+          "key": "fabric",
+          "name": "ткань"
+        },
+        {
+          "key": "glaze",
+          "name": "глазурь"
+        },
+        {
+          "key": "metal",
+          "name": "металл"
+        },
+        {
+          "key": "wood",
+          "name": "дерево"
+        }
+      ],
+      "preview": "catalog/barrow.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "addd386ee62b3c69e14bc29e6a437a4d0b134fd447b488e546f194bd47da7cbb",
+        "sha256": "715da50bbed6c5fc679b33efcc4db670ce8e55bc69d55a704a4ffa6e453f3331",
+        "bytes": 46242
+      }
+    },
+    {
+      "number": 30,
+      "key": "potter-wheel",
+      "name": "Ножной гончарный круг",
+      "scale": "крупный",
+      "description": "Видимый маховик с шатуном, педаль и незаконченный сосуд со следом вращения.",
+      "dimensions_m": [
+        0.8019999861717224,
+        0.9581246980726719,
+        0.8305692076683044
+      ],
+      "triangles": 20774,
+      "instances": 1,
+      "materials": [
+        "латунь",
+        "глина",
+        "металл",
+        "дерево"
+      ],
+      "material_keys": [
+        "brass-a06242",
+        "clay-9a5c43",
+        "clay-aa7358",
+        "clay-bd7958",
+        "clay-c48265",
+        "metal-565959",
+        "metal-66774e",
+        "wood-4e4033",
+        "wood-6f5840",
+        "wood-765741",
+        "wood-897456",
+        "wood-926f48",
+        "wood-ae8b59",
+        "wood-c3905f"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "wood-4e4033",
+          "baseColorTexture": "pereliv-wood"
+        },
+        {
+          "name": "metal-565959",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "clay-9a5c43",
+          "baseColorTexture": "pereliv-clay"
+        },
+        {
+          "name": "brass-a06242",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "clay-aa7358",
+          "baseColorTexture": "pereliv-clay"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "clay",
+          "name": "глина"
+        },
+        {
+          "key": "metal",
+          "name": "металл"
+        },
+        {
+          "key": "wood",
+          "name": "дерево"
+        }
+      ],
+      "preview": "catalog/potter-wheel.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "4cdb17fec3fd8cf50197b1effda6b1f96ebb97475b2218ef440bcc5b731f6899",
+        "sha256": "a779b18dae57826b49e7f82738c162a1ee67341eb031b0c73af00fe6bbe712d5",
+        "bytes": 42352
+      }
+    },
+    {
+      "number": 31,
+      "key": "dry-rack",
+      "name": "Сушильная рама",
+      "scale": "крупный",
+      "description": "Открытые полки с расписными блюдами и свисающая льняная ткань.",
+      "dimensions_m": [
+        1.4179999828338623,
+        1.6454999448955059,
+        0.5130000114440918
+      ],
+      "triangles": 71744,
+      "instances": 2,
+      "materials": [
+        "латунь",
+        "глина",
+        "ткань",
+        "глазурь",
+        "дерево"
+      ],
+      "material_keys": [
+        "brass-b48b54",
+        "clay-bd744e",
+        "clay-c49365",
+        "fabric-6f9c91",
+        "fabric-af9869",
+        "fabric-e4cfab",
+        "glaze-295a58",
+        "glaze-397d76",
+        "glaze-589188",
+        "glaze-aa5e49",
+        "glaze-b77a39",
+        "glaze-e4c99d",
+        "glaze-f3dcad",
+        "wood-4e4033",
+        "wood-6f5840",
+        "wood-897456",
+        "wood-926f48",
+        "wood-ae8b59",
+        "wood-c3905f"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "wood-4e4033",
+          "baseColorTexture": "pereliv-wood"
+        },
+        {
+          "name": "clay-c49365",
+          "baseColorTexture": "pereliv-clay"
+        },
+        {
+          "name": "glaze-397d76",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "fabric-e4cfab",
+          "baseColorTexture": "pereliv-fabric"
+        },
+        {
+          "name": "fabric-6f9c91",
+          "baseColorTexture": "pereliv-fabric"
+        },
+        {
+          "name": "brass-b48b54",
+          "baseColorTexture": "pereliv-metal"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "clay",
+          "name": "глина"
+        },
+        {
+          "key": "fabric",
+          "name": "ткань"
+        },
+        {
+          "key": "glaze",
+          "name": "глазурь"
+        },
+        {
+          "key": "metal",
+          "name": "металл"
+        },
+        {
+          "key": "wood",
+          "name": "дерево"
+        }
+      ],
+      "preview": "catalog/dry-rack.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "07041c8f611f8ce8c0fc870da59724a64a9831d94f936da148550b5247c179c8",
+        "sha256": "309905385ef9041015aacc3cd3ee16df8039d36294b6c0bef52ad7d0b383fab9",
+        "bytes": 63378
+      }
+    },
+    {
+      "number": 32,
+      "key": "shade",
+      "name": "Полосатый льняной навес",
+      "scale": "крупный",
+      "description": "Молочные и коралловые полосы, мягкие фестоны, обтачка, стойки и узлы.",
+      "dimensions_m": [
+        3.7950000762939453,
+        2.682837486803532,
+        2.7950000762939453
+      ],
+      "triangles": 57860,
+      "instances": 1,
+      "materials": [
+        "ткань",
+        "дерево"
+      ],
+      "material_keys": [
+        "fabric-9d8164",
+        "fabric-a96150",
+        "fabric-af9869",
+        "fabric-be7e67",
+        "fabric-d8c6a5",
+        "fabric-e9d9b8",
+        "wood-4e4033",
+        "wood-897456",
+        "wood-926f48",
+        "wood-c3905f"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "wood-897456",
+          "baseColorTexture": "pereliv-wood"
+        },
+        {
+          "name": "fabric-af9869",
+          "baseColorTexture": "pereliv-fabric"
+        },
+        {
+          "name": "fabric-e9d9b8",
+          "baseColorTexture": "pereliv-fabric"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "fabric",
+          "name": "ткань"
+        },
+        {
+          "key": "wood",
+          "name": "дерево"
+        }
+      ],
+      "preview": "catalog/shade.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "14427839d2875d1a0ef53cbc5ba3ebabd36de1c8085c1ada6622cc7fd6abe233",
+        "sha256": "fa3768436d22137acbbb72fef860d573b37eaa7bf09c54b4c87c2d77f05f2be4",
+        "bytes": 25566
+      }
+    },
+    {
+      "number": 33,
+      "key": "way-sign",
+      "name": "Керамический указатель",
+      "scale": "средний",
+      "description": "Фигурная стрела с двумя инкрустированными струями, медными шайбами и устойчивым обожжённым башмаком.",
+      "dimensions_m": [
+        0.9613086581230164,
+        1.7400000095367432,
+        0.3400000035762787
+      ],
+      "triangles": 1712,
+      "instances": 3,
+      "materials": [
+        "латунь",
+        "глина",
+        "эмаль",
+        "глазурь",
+        "дерево"
+      ],
+      "material_keys": [
+        "brass-995523",
+        "clay-b66035",
+        "enamel-ffdf9a",
+        "glaze-1c6165",
+        "wood-89572e"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "clay-b66035",
+          "baseColorTexture": "pereliv-clay"
+        },
+        {
+          "name": "wood-89572e",
+          "baseColorTexture": "pereliv-wood"
+        },
+        {
+          "name": "glaze-1c6165",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "enamel-ffdf9a",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "brass-995523",
+          "baseColorTexture": "pereliv-metal"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "clay",
+          "name": "глина"
+        },
+        {
+          "key": "glaze",
+          "name": "глазурь"
+        },
+        {
+          "key": "metal",
+          "name": "металл"
+        },
+        {
+          "key": "wood",
+          "name": "дерево"
+        }
+      ],
+      "preview": "catalog/way-sign.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "f75e2f9b43d2c17b6f074dca89444bc9c133304bdc413e147fe7fb262d01d574",
+        "sha256": "5655f98e79f25edffa604f3bdba00b9b6fe964825efec339d51833067236c51c",
+        "bytes": 17474
+      }
+    },
+    {
+      "number": 34,
+      "key": "gauge-cloth",
+      "name": "Полотно для сверки мерок",
+      "scale": "средний",
+      "description": "Складки по краю, бахрома, вышитые зарубки и три кольцевых оттиска образцов вокруг чистого рабочего поля.",
+      "dimensions_m": [
+        0.9152689278125763,
+        0.05280714685795829,
+        0.6232918500900269
+      ],
+      "triangles": 23364,
+      "instances": 1,
+      "materials": [
+        "ткань"
+      ],
+      "material_keys": [
+        "fabric-207880",
+        "fabric-cb6c3e",
+        "fabric-ebc899",
+        "fabric-fbebc5"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "fabric-fbebc5",
+          "baseColorTexture": "pereliv-fabric"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "fabric",
+          "name": "ткань"
+        }
+      ],
+      "preview": "catalog/gauge-cloth.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "752551b648f2d79bba72295d09aab1dc2e92238d78dee2d70805ed1dbc257f6c",
+        "sha256": "9f0be6f8c2196360fe27253d73e45f37f5c1dedee2b53146b8e8737d3fe59dfd",
+        "bytes": 21608
+      }
+    },
+    {
+      "number": 35,
+      "key": "firewood",
+      "name": "Клеть сушёных дров",
+      "scale": "крупный",
+      "description": "Поленья разной длины с корой, годичными кольцами и отдельными расколами, уложенные на дощатую решётку.",
+      "dimensions_m": [
+        1.8799999952316284,
+        1.0379999814033507,
+        0.8518796265125275
+      ],
+      "triangles": 12476,
+      "instances": 2,
+      "materials": [
+        "кора",
+        "латунь",
+        "дерево"
+      ],
+      "material_keys": [
+        "bark-674538",
+        "bark-785742",
+        "bark-895d42",
+        "bark-9a7051",
+        "brass-7b573a",
+        "wood-845333",
+        "wood-9b6b46",
+        "wood-a26b41",
+        "wood-d7aa69"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "wood-845333",
+          "baseColorTexture": "pereliv-wood"
+        },
+        {
+          "name": "brass-7b573a",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "bark-785742",
+          "baseColorTexture": "pereliv-bark"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "bark",
+          "name": "кора"
+        },
+        {
+          "key": "metal",
+          "name": "металл"
+        },
+        {
+          "key": "wood",
+          "name": "дерево"
+        }
+      ],
+      "preview": "catalog/firewood.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "2a030953993f48d3f2e95130ae7b54a2e548efbea49ec5d6fabb775bafaa3b2b",
+        "sha256": "e90e2ea5e4941eadde33f25b825675512fc7a885912e4b13811e576e00c4b047",
+        "bytes": 57812
+      }
+    },
+    {
+      "number": 36,
+      "key": "planter",
+      "name": "Поливной ящик для цветов",
+      "scale": "средний",
+      "description": "Обожжённый сужающийся корпус, опоры, волна ангоба, тёмный почвенный слой и глазурованная кромка.",
+      "dimensions_m": [
+        1.4179999828338623,
+        0.43599998992681505,
+        0.5360000133514404
+      ],
+      "triangles": 3456,
+      "instances": 4,
+      "materials": [
+        "глина",
+        "эмаль",
+        "глазурь",
+        "земля"
+      ],
+      "material_keys": [
+        "clay-bb6235",
+        "clay-e6914f",
+        "enamel-f5d6a5",
+        "glaze-20737a",
+        "soil-533c2a"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "clay-bb6235",
+          "baseColorTexture": "pereliv-clay"
+        },
+        {
+          "name": "glaze-20737a",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "enamel-f5d6a5",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "soil-533c2a",
+          "baseColorTexture": "pereliv-soil"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "clay",
+          "name": "глина"
+        },
+        {
+          "key": "glaze",
+          "name": "глазурь"
+        },
+        {
+          "key": "soil",
+          "name": "земля"
+        }
+      ],
+      "preview": "catalog/planter.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "caf191cc115a62460201b66d9c23610b884aded57782d853f60aeb3728957f5a",
+        "sha256": "66b39bdf73f2ee3f12a7557b461bebaf3ce679bb2ea55cb931d0df8ca6505f64",
+        "bytes": 31830
+      }
+    },
+    {
+      "number": 37,
+      "key": "dryer",
+      "name": "Сушилка для выкрасок",
+      "scale": "крупный",
+      "description": "Семь по-разному драпированных льняных проб на пропитанной верёвке с отдельными зажимами и съёмными опорами.",
+      "dimensions_m": [
+        5.025261402130127,
+        2.8429999351501465,
+        1.2050000429153442
+      ],
+      "triangles": 6148,
+      "instances": 1,
+      "materials": [
+        "латунь",
+        "глина",
+        "ткань",
+        "дерево"
+      ],
+      "material_keys": [
+        "brass-ad783e",
+        "clay-c0774a",
+        "fabric-237476",
+        "fabric-b84c35",
+        "fabric-d6b376",
+        "fabric-ebad54",
+        "fabric-f1d9a8",
+        "fabric-f4e3b8",
+        "wood-855937"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "wood-855937",
+          "baseColorTexture": "pereliv-wood"
+        },
+        {
+          "name": "clay-c0774a",
+          "baseColorTexture": "pereliv-clay"
+        },
+        {
+          "name": "brass-ad783e",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "fabric-d6b376",
+          "baseColorTexture": "pereliv-fabric"
+        },
+        {
+          "name": "fabric-f1d9a8",
+          "baseColorTexture": "pereliv-fabric"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "clay",
+          "name": "глина"
+        },
+        {
+          "key": "fabric",
+          "name": "ткань"
+        },
+        {
+          "key": "metal",
+          "name": "металл"
+        },
+        {
+          "key": "wood",
+          "name": "дерево"
+        }
+      ],
+      "preview": "catalog/dryer.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "9fe73ca949d3fd85774995838816bcfecbe0c555aed7d845628e272f721a5430",
+        "sha256": "1e4445a6484916176c947c5b415dfd4a9922176aec312c6755c9c228e327b562",
+        "bytes": 26660
+      }
+    },
+    {
+      "number": 38,
+      "key": "apricot-tree",
+      "name": "Взрослый абрикос",
+      "scale": "крупный",
+      "description": "Пять направлений роста, раскрытые развилки и плоды разной зрелости.",
+      "dimensions_m": [
+        4.910390615463257,
+        4.661021709442139,
+        4.366678953170776
+      ],
+      "triangles": 99258,
+      "instances": 12,
+      "materials": [
+        "кора",
+        "кожица плода",
+        "лист",
+        "матовое покрытие"
+      ],
+      "material_keys": [
+        "bark-ffffff",
+        "fruit-ffffff",
+        "leaf-ffffff",
+        "matte-ffffff"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "bark-ffffff",
+          "baseColorTexture": "pereliv-bark"
+        },
+        {
+          "name": "leaf-ffffff",
+          "baseColorTexture": "pereliv-leaf"
+        },
+        {
+          "name": "fruit-ffffff",
+          "baseColorTexture": "pereliv-fruit"
+        },
+        {
+          "name": "matte-ffffff",
+          "baseColorTexture": "pereliv-wash"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "bark",
+          "name": "кора"
+        },
+        {
+          "key": "fruit",
+          "name": "кожица плода"
+        },
+        {
+          "key": "leaf",
+          "name": "лист"
+        },
+        {
+          "key": "wash",
+          "name": "матовая основа"
+        }
+      ],
+      "preview": "catalog/apricot-tree.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "083cd060349a879d720865c219ec3bb2ea33e3f9e1c04201511045bba6b3b695",
+        "sha256": "bc2215874232504343ce2539e9c081a8e0d9be6efe5fe100c5d10de8221cf748",
+        "bytes": 88958
+      }
+    },
+    {
+      "number": 39,
+      "key": "young-apricot",
+      "name": "Молодой абрикос",
+      "scale": "крупный",
+      "description": "Длинный верхний побег, цвет молодых листьев и мало плодов.",
+      "dimensions_m": [
+        2.8671133518218994,
+        3.157797336578369,
+        2.1103017330169678
+      ],
+      "triangles": 30886,
+      "instances": 6,
+      "materials": [
+        "кора",
+        "кожица плода",
+        "лист",
+        "матовое покрытие"
+      ],
+      "material_keys": [
+        "bark-ffffff",
+        "fruit-ffffff",
+        "leaf-ffffff",
+        "matte-ffffff"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "bark-ffffff",
+          "baseColorTexture": "pereliv-bark"
+        },
+        {
+          "name": "leaf-ffffff",
+          "baseColorTexture": "pereliv-leaf"
+        },
+        {
+          "name": "fruit-ffffff",
+          "baseColorTexture": "pereliv-fruit"
+        },
+        {
+          "name": "matte-ffffff",
+          "baseColorTexture": "pereliv-wash"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "bark",
+          "name": "кора"
+        },
+        {
+          "key": "fruit",
+          "name": "кожица плода"
+        },
+        {
+          "key": "leaf",
+          "name": "лист"
+        },
+        {
+          "key": "wash",
+          "name": "матовая основа"
+        }
+      ],
+      "preview": "catalog/young-apricot.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "d53603ddc2d081e491da2f09fa33c52952c8a24636f09bd9c233512ef26cb9d7",
+        "sha256": "29eaf175bc3ffb93cad651da84923ad287eeff2cc26a304f9c9d93bc342bbfc7",
+        "bytes": 61316
+      }
+    },
+    {
+      "number": 40,
+      "key": "alder",
+      "name": "Ольха у ручья",
+      "scale": "ландшафт",
+      "description": "Три ствола с подмытыми корнями; прохладные кроны и сухие соплодия.",
+      "dimensions_m": [
+        4.824223279953003,
+        7.539519309997559,
+        4.8482208251953125
+      ],
+      "triangles": 261052,
+      "instances": 12,
+      "materials": [
+        "кора",
+        "лист"
+      ],
+      "material_keys": [
+        "bark-ffffff",
+        "leaf-ffffff"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "bark-ffffff",
+          "baseColorTexture": "pereliv-bark"
+        },
+        {
+          "name": "leaf-ffffff",
+          "baseColorTexture": "pereliv-leaf"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "bark",
+          "name": "кора"
+        },
+        {
+          "key": "leaf",
+          "name": "лист"
+        }
+      ],
+      "preview": "catalog/alder.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "75a6322dbc4c70a329f05e4091bc98511a703b956bd6e70b53c0af6a050e5a5b",
+        "sha256": "22dacb73480a59fb7f2d8d288e0cd95c0f80ffdd90c55c08282183725e50296c",
+        "bytes": 59368
+      }
+    },
+    {
+      "number": 41,
+      "key": "cypress",
+      "name": "Стройный кипарис",
+      "scale": "ландшафт",
+      "description": "Ствол просматривается между поднятыми веерами мелкой хвои.",
+      "dimensions_m": [
+        2.226371169090271,
+        9.056580543518066,
+        1.9962425827980042
+      ],
+      "triangles": 150086,
+      "instances": 14,
+      "materials": [
+        "кора",
+        "лист"
+      ],
+      "material_keys": [
+        "bark-ffffff",
+        "leaf-ffffff"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "bark-ffffff",
+          "baseColorTexture": "pereliv-bark"
+        },
+        {
+          "name": "leaf-ffffff",
+          "baseColorTexture": "pereliv-leaf"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "bark",
+          "name": "кора"
+        },
+        {
+          "key": "leaf",
+          "name": "лист"
+        }
+      ],
+      "preview": "catalog/cypress.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "34cc880359fa337fcd30c392e6a9c05e90e339e843be6a70f28593a9d43eabc6",
+        "sha256": "d0e72fd5da06b3c07637312450c16f9f82a16ea55749534603a318f748b60927",
+        "bytes": 31704
+      }
+    },
+    {
+      "number": 42,
+      "key": "hazel",
+      "name": "Орешник",
+      "scale": "средний",
+      "description": "Веер повисших побегов, широкие листья, орехи в зелёных чашках.",
+      "dimensions_m": [
+        2.9265867471694946,
+        1.6905813217163086,
+        2.751434326171875
+      ],
+      "triangles": 30736,
+      "instances": 21,
+      "materials": [
+        "кора",
+        "лист"
+      ],
+      "material_keys": [
+        "bark-ffffff",
+        "leaf-ffffff"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "bark-ffffff",
+          "baseColorTexture": "pereliv-bark"
+        },
+        {
+          "name": "leaf-ffffff",
+          "baseColorTexture": "pereliv-leaf"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "bark",
+          "name": "кора"
+        },
+        {
+          "key": "leaf",
+          "name": "лист"
+        }
+      ],
+      "preview": "catalog/hazel.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "772dc58fff56b485e0060cffe3b9698f2640b0c384894a841d0857fa7270db34",
+        "sha256": "1872cc7331a3ca36be9c10b519ee1e0b25b5d5a3fca992f97142aeb1c2ab015a",
+        "bytes": 64810
+      }
+    },
+    {
+      "number": 43,
+      "key": "currant",
+      "name": "Куст красной смородины",
+      "scale": "средний",
+      "description": "Гнутые побеги и отдельные красные ягоды в ниспадающих кистях.",
+      "dimensions_m": [
+        1.6066357493400574,
+        1.0345515012741089,
+        1.6245965957641602
+      ],
+      "triangles": 16002,
+      "instances": 7,
+      "materials": [
+        "кора",
+        "кожица плода",
+        "лист"
+      ],
+      "material_keys": [
+        "bark-ffffff",
+        "fruit-ffffff",
+        "leaf-ffffff"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "bark-ffffff",
+          "baseColorTexture": "pereliv-bark"
+        },
+        {
+          "name": "leaf-ffffff",
+          "baseColorTexture": "pereliv-leaf"
+        },
+        {
+          "name": "fruit-ffffff",
+          "baseColorTexture": "pereliv-fruit"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "bark",
+          "name": "кора"
+        },
+        {
+          "key": "fruit",
+          "name": "кожица плода"
+        },
+        {
+          "key": "leaf",
+          "name": "лист"
+        }
+      ],
+      "preview": "catalog/currant.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "85f036c099192293adb66c3107394fc4db0027bf7e625f25d784f7a45f5f5734",
+        "sha256": "61adf7d210be71cf03acf47e9887a354ac1c2c6375b6bcd7e673ba3348928bd0",
+        "bytes": 63572
+      }
+    },
+    {
+      "number": 44,
+      "key": "iris",
+      "name": "Голубые ирисы",
+      "scale": "малый",
+      "description": "Шесть объёмных лепестков в каждом цветке, сизые листья и охристые дорожки.",
+      "dimensions_m": [
+        0.47002358734607697,
+        0.7123465538024902,
+        0.5280496180057526
+      ],
+      "triangles": 6180,
+      "instances": 42,
+      "materials": [
+        "кора",
+        "лист",
+        "матовое покрытие"
+      ],
+      "material_keys": [
+        "bark-ffffff",
+        "leaf-ffffff",
+        "matte-ffffff"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "leaf-ffffff",
+          "baseColorTexture": "pereliv-leaf"
+        },
+        {
+          "name": "matte-ffffff",
+          "baseColorTexture": "pereliv-wash"
+        },
+        {
+          "name": "bark-ffffff",
+          "baseColorTexture": "pereliv-bark"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "bark",
+          "name": "кора"
+        },
+        {
+          "key": "leaf",
+          "name": "лист"
+        },
+        {
+          "key": "wash",
+          "name": "матовая основа"
+        }
+      ],
+      "preview": "catalog/iris.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "b6bcf0cee9cf724ed68d2d07e39c0bb56583999f3a6b4dc3717a6eece673fdf9",
+        "sha256": "a7b3195a39d6aeb66b8603c5da1eac417f191869c0622dc9467dd2c3df2a90ce",
+        "bytes": 35902
+      }
+    },
+    {
+      "number": 45,
+      "key": "rush",
+      "name": "Береговая осока",
+      "scale": "малый",
+      "description": "Складчатые листья и косые трёхгранные стебли с соплодиями.",
+      "dimensions_m": [
+        0.8123864233493805,
+        0.6871526837348938,
+        0.9515909850597382
+      ],
+      "triangles": 3204,
+      "instances": 148,
+      "materials": [
+        "кора",
+        "лист"
+      ],
+      "material_keys": [
+        "bark-ffffff",
+        "leaf-ffffff"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "leaf-ffffff",
+          "baseColorTexture": "pereliv-leaf"
+        },
+        {
+          "name": "bark-ffffff",
+          "baseColorTexture": "pereliv-bark"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "bark",
+          "name": "кора"
+        },
+        {
+          "key": "leaf",
+          "name": "лист"
+        }
+      ],
+      "preview": "catalog/rush.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "c007e5c2693314fea4ed1dd6f2dea0f16e6d56dd9aadf2c45f7dbaf10baea618",
+        "sha256": "db0fde7cac97a71d05e0e1ddb7a8e1989c0c8aae3448c42fbfcba3b55ad20683",
+        "bytes": 60732
+      }
+    },
+    {
+      "number": 46,
+      "key": "fern",
+      "name": "Раскрытый папоротник",
+      "scale": "малый",
+      "description": "Дважды читаемый ритм расчленённых дуг и закрученный молодой побег.",
+      "dimensions_m": [
+        1.3030949831008911,
+        0.6731603145599365,
+        1.2791779041290283
+      ],
+      "triangles": 5632,
+      "instances": 36,
+      "materials": [
+        "кора",
+        "лист"
+      ],
+      "material_keys": [
+        "bark-ffffff",
+        "leaf-ffffff"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "leaf-ffffff",
+          "baseColorTexture": "pereliv-leaf"
+        },
+        {
+          "name": "bark-ffffff",
+          "baseColorTexture": "pereliv-bark"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "bark",
+          "name": "кора"
+        },
+        {
+          "key": "leaf",
+          "name": "лист"
+        }
+      ],
+      "preview": "catalog/fern.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "319996b565892ec74005bafa5617e69a59619e1a1c622864331968817bed6b90",
+        "sha256": "837fb786ffd71ac32de820b78af6dc6dcf7909791566dfa3a500ce09e6ff2100",
+        "bytes": 42082
+      }
+    },
+    {
+      "number": 47,
+      "key": "sage",
+      "name": "Шалфей",
+      "scale": "малый",
+      "description": "Серебристые листья и дымчато-фиолетовые цветки мутовками.",
+      "dimensions_m": [
+        0.39243724942207336,
+        0.4608631134033203,
+        0.5767514407634735
+      ],
+      "triangles": 5992,
+      "instances": 23,
+      "materials": [
+        "кора",
+        "лист",
+        "матовое покрытие"
+      ],
+      "material_keys": [
+        "bark-ffffff",
+        "leaf-ffffff",
+        "matte-ffffff"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "leaf-ffffff",
+          "baseColorTexture": "pereliv-leaf"
+        },
+        {
+          "name": "matte-ffffff",
+          "baseColorTexture": "pereliv-wash"
+        },
+        {
+          "name": "bark-ffffff",
+          "baseColorTexture": "pereliv-bark"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "bark",
+          "name": "кора"
+        },
+        {
+          "key": "leaf",
+          "name": "лист"
+        },
+        {
+          "key": "wash",
+          "name": "матовая основа"
+        }
+      ],
+      "preview": "catalog/sage.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "951f0decc794011279ff1c3e7a0e2ab46f6fba0f2dcc51c978178a8d8bb689ef",
+        "sha256": "a8adba3ce347a422a8d6680bdf2abec736c57f1fc6c555d34b390be023c9d256",
+        "bytes": 52538
+      }
+    },
+    {
+      "number": 48,
+      "key": "marigold",
+      "name": "Бархатцы",
+      "scale": "малый",
+      "description": "Медово-золотые многорядные корзинки; листочки сложные и раздельные.",
+      "dimensions_m": [
+        0.34988853335380554,
+        0.3614770174026489,
+        0.3295331448316574
+      ],
+      "triangles": 7980,
+      "instances": 58,
+      "materials": [
+        "кора",
+        "лист",
+        "матовое покрытие"
+      ],
+      "material_keys": [
+        "bark-ffffff",
+        "leaf-ffffff",
+        "matte-ffffff"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "matte-ffffff",
+          "baseColorTexture": "pereliv-wash"
+        },
+        {
+          "name": "bark-ffffff",
+          "baseColorTexture": "pereliv-bark"
+        },
+        {
+          "name": "leaf-ffffff",
+          "baseColorTexture": "pereliv-leaf"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "bark",
+          "name": "кора"
+        },
+        {
+          "key": "leaf",
+          "name": "лист"
+        },
+        {
+          "key": "wash",
+          "name": "матовая основа"
+        }
+      ],
+      "preview": "catalog/marigold.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "b464efa5494a9372a9fa1ced43d95d5d2e823f5f62e009dbaa5f28edd4331af3",
+        "sha256": "16da37a024b2452e2a1662e29c3f7cdf9031b635c846f3bdfd665a0835136d94",
+        "bytes": 67078
+      }
+    },
+    {
+      "number": 49,
+      "key": "grass",
+      "name": "Тёплая куртина травы",
+      "scale": "крошка",
+      "description": "Складчатые пластинки изгибаются по ветру, солнечные сухие кончики.",
+      "dimensions_m": [
+        0.269706666469574,
+        0.21597334742546082,
+        0.27568764984607697
+      ],
+      "triangles": 238,
+      "instances": 3212,
+      "materials": [
+        "лист"
+      ],
+      "material_keys": [
+        "leaf-ffffff"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "leaf-ffffff",
+          "baseColorTexture": "pereliv-leaf"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "leaf",
+          "name": "лист"
+        }
+      ],
+      "preview": "catalog/grass.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "98b07012996cf4a9013fbc66f54829dbb56e972e40e96775eb4f8a0074bc3773",
+        "sha256": "237697b33cd4a83371affd64e8d6b8769837d7ee7f66dca5e43ea069cb9bb008",
+        "bytes": 34314
+      }
+    },
+    {
+      "number": 50,
+      "key": "wildflower",
+      "name": "Луговая цветущая куртина",
+      "scale": "малый",
+      "description": "Нежные сиреневые цветы разной высоты на тонких изогнутых ножках.",
+      "dimensions_m": [
+        0.3758423179388046,
+        0.18722973763942719,
+        0.2957523763179779
+      ],
+      "triangles": 3184,
+      "instances": 28,
+      "materials": [
+        "кора",
+        "лист",
+        "матовое покрытие"
+      ],
+      "material_keys": [
+        "bark-ffffff",
+        "leaf-ffffff",
+        "matte-ffffff"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "matte-ffffff",
+          "baseColorTexture": "pereliv-wash"
+        },
+        {
+          "name": "leaf-ffffff",
+          "baseColorTexture": "pereliv-leaf"
+        },
+        {
+          "name": "bark-ffffff",
+          "baseColorTexture": "pereliv-bark"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "bark",
+          "name": "кора"
+        },
+        {
+          "key": "leaf",
+          "name": "лист"
+        },
+        {
+          "key": "wash",
+          "name": "матовая основа"
+        }
+      ],
+      "preview": "catalog/wildflower.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "73b80174658fbdb444c8f71969c67abf9f0d26493d3e724e29fa8b9eb7a8ab64",
+        "sha256": "e8a415ae660c236ff7c99db514018fe17cb74fde738c5a86233e04a38c138736",
+        "bytes": 35588
+      }
+    },
+    {
+      "number": 51,
+      "key": "clover",
+      "name": "Трилистник",
+      "scale": "крошка",
+      "description": "Три доли со светлой отметкой и отдельная крошечная головка соцветия.",
+      "dimensions_m": [
+        0.22478238493204117,
+        0.1587563455104828,
+        0.26658016443252563
+      ],
+      "triangles": 3326,
+      "instances": 49,
+      "materials": [
+        "кора",
+        "лист",
+        "матовое покрытие"
+      ],
+      "material_keys": [
+        "bark-ffffff",
+        "leaf-ffffff",
+        "matte-ffffff"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "leaf-ffffff",
+          "baseColorTexture": "pereliv-leaf"
+        },
+        {
+          "name": "bark-ffffff",
+          "baseColorTexture": "pereliv-bark"
+        },
+        {
+          "name": "matte-ffffff",
+          "baseColorTexture": "pereliv-wash"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "bark",
+          "name": "кора"
+        },
+        {
+          "key": "leaf",
+          "name": "лист"
+        },
+        {
+          "key": "wash",
+          "name": "матовая основа"
+        }
+      ],
+      "preview": "catalog/clover.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "717d0acc931c16baf338e393ca4df54dc76e9e7bd3eae865c62c5408ed1284e1",
+        "sha256": "ed017231c33df61b62fd89695df0763e583d3e0989cf96680c8adc22cf6c37e0",
+        "bytes": 39070
+      }
+    },
+    {
+      "number": 52,
+      "key": "moss-rock",
+      "name": "Валун со мхом",
+      "scale": "средний",
+      "description": "Водой выточенные уступы, минеральные прожилки и живой мох.",
+      "dimensions_m": [
+        0.9630052447319031,
+        0.4364500045776367,
+        1.2386212944984436
+      ],
+      "triangles": 8034,
+      "instances": 62,
+      "materials": [
+        "лист",
+        "матовое покрытие",
+        "камень"
+      ],
+      "material_keys": [
+        "leaf-ffffff",
+        "matte-ffffff",
+        "stone-ffffff"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "stone-ffffff",
+          "baseColorTexture": "pereliv-stone"
+        },
+        {
+          "name": "matte-ffffff",
+          "baseColorTexture": "pereliv-wash"
+        },
+        {
+          "name": "leaf-ffffff",
+          "baseColorTexture": "pereliv-leaf"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "leaf",
+          "name": "лист"
+        },
+        {
+          "key": "stone",
+          "name": "камень"
+        },
+        {
+          "key": "wash",
+          "name": "матовая основа"
+        }
+      ],
+      "preview": "catalog/moss-rock.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "4cbdb756477c17152db2356fae68328a8d1472ab730d4fab67fd253512825735",
+        "sha256": "e13f297861e425aef7dab1bf911e98d5657766406a025cdaa729b94beab86355",
+        "bytes": 30764
+      }
+    },
+    {
+      "number": 53,
+      "key": "pebble",
+      "name": "Речной окатыш",
+      "scale": "крошка",
+      "description": "Сине-серый отполированный камешек с тёплой светлой прослойкой.",
+      "dimensions_m": [
+        0.05420381389558315,
+        0.02232999913394451,
+        0.07585244625806808
+      ],
+      "triangles": 700,
+      "instances": 180,
+      "materials": [
+        "камень"
+      ],
+      "material_keys": [
+        "stone-ffffff"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "stone-ffffff",
+          "baseColorTexture": "pereliv-stone"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "stone",
+          "name": "камень"
+        }
+      ],
+      "preview": "catalog/pebble.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "f9ad5fa08811a991c6344feb062c7b9e26bece8731aab01bbff5682958f3967c",
+        "sha256": "6a8c705fa6df3420ea97b101d77491906ac60e568a15f0dca000c7d8243713c6",
+        "bytes": 19196
+      }
+    },
+    {
+      "number": 54,
+      "key": "apricot",
+      "name": "Спелый абрикос",
+      "scale": "крошка",
+      "description": "Матовая кожица, солнечный румянец, бороздка и лист на черешке.",
+      "dimensions_m": [
+        0.06404037401080132,
+        0.057368047535419464,
+        0.05396772734820843
+      ],
+      "triangles": 976,
+      "instances": 82,
+      "materials": [
+        "кора",
+        "кожица плода",
+        "лист"
+      ],
+      "material_keys": [
+        "bark-ffffff",
+        "fruit-ffffff",
+        "leaf-ffffff"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "fruit-ffffff",
+          "baseColorTexture": "pereliv-fruit"
+        },
+        {
+          "name": "bark-ffffff",
+          "baseColorTexture": "pereliv-bark"
+        },
+        {
+          "name": "leaf-ffffff",
+          "baseColorTexture": "pereliv-leaf"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "bark",
+          "name": "кора"
+        },
+        {
+          "key": "fruit",
+          "name": "кожица плода"
+        },
+        {
+          "key": "leaf",
+          "name": "лист"
+        }
+      ],
+      "preview": "catalog/apricot.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "eb5ec9e8660c85408b500e2191fb181e203df300b9c4adb124c271ce40dcd9d5",
+        "sha256": "a0961fd286a8264e6203a69c2621e7856386d0d6f56fc9a8a4fa59b8974c7efa",
+        "bytes": 19966
+      }
+    },
+    {
+      "number": 55,
+      "key": "split-fruit",
+      "name": "Половинка абрикоса",
+      "scale": "крошка",
+      "description": "Настоящий срез с мякотью, углублением и ядром.",
+      "dimensions_m": [
+        0.05500553175806999,
+        0.028310760855674744,
+        0.04517489671707153
+      ],
+      "triangles": 2232,
+      "instances": 6,
+      "materials": [
+        "кора",
+        "кожица плода",
+        "матовое покрытие"
+      ],
+      "material_keys": [
+        "bark-ffffff",
+        "fruit-ffffff",
+        "matte-ffffff"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "fruit-ffffff",
+          "baseColorTexture": "pereliv-fruit"
+        },
+        {
+          "name": "matte-ffffff",
+          "baseColorTexture": "pereliv-wash"
+        },
+        {
+          "name": "bark-ffffff",
+          "baseColorTexture": "pereliv-bark"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "bark",
+          "name": "кора"
+        },
+        {
+          "key": "fruit",
+          "name": "кожица плода"
+        },
+        {
+          "key": "wash",
+          "name": "матовая основа"
+        }
+      ],
+      "preview": "catalog/split-fruit.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "45f2cd849d64a40d3f13065d26c1ead9121fc84720dad0125ccdab6f341a3186",
+        "sha256": "3eab2ee37067e3c04de5351c54311b81d0d710df2c9292f3e948a5abcac27ed9",
+        "bytes": 18982
+      }
+    },
+    {
+      "number": 56,
+      "key": "stone-pit",
+      "name": "Абрикосовая косточка",
+      "scale": "крошка",
+      "description": "Продольное ребро и пористые бороздки скорлупы.",
+      "dimensions_m": [
+        0.024231789633631706,
+        0.01676337607204914,
+        0.030725399032235146
+      ],
+      "triangles": 1080,
+      "instances": 29,
+      "materials": [
+        "кора"
+      ],
+      "material_keys": [
+        "bark-ffffff"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "bark-ffffff",
+          "baseColorTexture": "pereliv-bark"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "bark",
+          "name": "кора"
+        }
+      ],
+      "preview": "catalog/stone-pit.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "64e837fb3ddf9b34a606795359ef5b86cc808247b8cbeee95916f4682d997350",
+        "sha256": "fb4607ec3a3d3964115e18aa77f9770468a6a2fdd879ae2672610bffd2aea58c",
+        "bytes": 20716
+      }
+    },
+    {
+      "number": 57,
+      "key": "currant-berry",
+      "name": "Ягода красной смородины",
+      "scale": "крошка",
+      "description": "Отдельная ягода с черешком, гладкой кожицей и сухой чашечкой.",
+      "dimensions_m": [
+        0.011199121829122305,
+        0.015126772224903107,
+        0.010981503408402205
+      ],
+      "triangles": 540,
+      "instances": 90,
+      "materials": [
+        "кора",
+        "кожица плода"
+      ],
+      "material_keys": [
+        "bark-ffffff",
+        "fruit-ffffff"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "fruit-ffffff",
+          "baseColorTexture": "pereliv-fruit"
+        },
+        {
+          "name": "bark-ffffff",
+          "baseColorTexture": "pereliv-bark"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "bark",
+          "name": "кора"
+        },
+        {
+          "key": "fruit",
+          "name": "кожица плода"
+        }
+      ],
+      "preview": "catalog/currant-berry.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "dd709e87be4dcf619ad7eff15521d1792282186773b8f50eae800e7f55ed84cb",
+        "sha256": "9d36a5323865544f076cdbaad06bb0edfb1ee69f4f2c2a7d3e40a8c7aeef5afe",
+        "bytes": 18354
+      }
+    },
+    {
+      "number": 58,
+      "key": "windleaf",
+      "name": "Сухой скрученный лист",
+      "scale": "крошка",
+      "description": "Поднятая складка и отдельная продольная жилка.",
+      "dimensions_m": [
+        0.043253812938928604,
+        0.049841057509183884,
+        0.10841811448335648
+      ],
+      "triangles": 722,
+      "instances": 133,
+      "materials": [
+        "кора",
+        "лист"
+      ],
+      "material_keys": [
+        "bark-ffffff",
+        "leaf-ffffff"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "leaf-ffffff",
+          "baseColorTexture": "pereliv-leaf"
+        },
+        {
+          "name": "bark-ffffff",
+          "baseColorTexture": "pereliv-bark"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "bark",
+          "name": "кора"
+        },
+        {
+          "key": "leaf",
+          "name": "лист"
+        }
+      ],
+      "preview": "catalog/windleaf.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "5cdcc161e81fc8ebe545100ebd2f150b654e062620bac5481b0df4da5bc1ea41",
+        "sha256": "7571eb8001413cbc69b64a9ac72fcec731562b1d2fc7d979bff34cc85c3c7c20",
+        "bytes": 18620
+      }
+    },
+    {
+      "number": 59,
+      "key": "twist",
+      "name": "Сломанная веточка",
+      "scale": "малый",
+      "description": "Развилка, отдельные обломы и светлая обнажённая древесина.",
+      "dimensions_m": [
+        0.1777566522359848,
+        0.03174382075667381,
+        0.10753792896866798
+      ],
+      "triangles": 656,
+      "instances": 82,
+      "materials": [
+        "кора",
+        "матовое покрытие"
+      ],
+      "material_keys": [
+        "bark-ffffff",
+        "matte-ffffff"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "bark-ffffff",
+          "baseColorTexture": "pereliv-bark"
+        },
+        {
+          "name": "matte-ffffff",
+          "baseColorTexture": "pereliv-wash"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "bark",
+          "name": "кора"
+        },
+        {
+          "key": "wash",
+          "name": "матовая основа"
+        }
+      ],
+      "preview": "catalog/twist.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "660a22c197dd08a5780696f9677cea6e96bd2f36a6b8e8e50c7c842b626e6c54",
+        "sha256": "c7ec87ad43baadeb0f27242a1833b4973b3e862cb4f1cd37dce3990091a2e49b",
+        "bytes": 13332
+      }
+    },
+    {
+      "number": 60,
+      "key": "snail",
+      "name": "Садовая улитка",
+      "scale": "крошка",
+      "description": "Цельная раковина с рельефным спиральным швом и две пары рожек.",
+      "dimensions_m": [
+        0.07076830044388771,
+        0.03679029271006584,
+        0.030048354528844357
+      ],
+      "triangles": 11356,
+      "instances": 8,
+      "materials": [
+        "эмаль",
+        "матовое покрытие"
+      ],
+      "material_keys": [
+        "enamel-ffffff",
+        "matte-ffffff"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "matte-ffffff",
+          "baseColorTexture": "pereliv-wash"
+        },
+        {
+          "name": "enamel-ffffff",
+          "baseColorTexture": "pereliv-glaze"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "glaze",
+          "name": "глазурь"
+        },
+        {
+          "key": "wash",
+          "name": "матовая основа"
+        }
+      ],
+      "preview": "catalog/snail.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "1ad9707673889716154e9cb7f170ff914f9d73cd1b5318fdb361d5660cbafd1d",
+        "sha256": "0779d3da2b763682d783f4b248110c54871940a9974f221f7f402939bac20f07",
+        "bytes": 22300
+      }
+    },
+    {
+      "number": 61,
+      "key": "bee",
+      "name": "Луговой шмель",
+      "scale": "крошка",
+      "description": "Четыре жилкованных крыла, шесть лапок и пыльца на задних лапках.",
+      "dimensions_m": [
+        0.0284000001847744,
+        0.014125951565802097,
+        0.024382013827562332
+      ],
+      "triangles": 3046,
+      "instances": 12,
+      "materials": [
+        "кора",
+        "эмаль",
+        "матовое покрытие"
+      ],
+      "material_keys": [
+        "bark-ffffff",
+        "enamel-ffffff",
+        "matte-ffffff"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "matte-ffffff",
+          "baseColorTexture": "pereliv-wash"
+        },
+        {
+          "name": "bark-ffffff",
+          "baseColorTexture": "pereliv-bark"
+        },
+        {
+          "name": "enamel-ffffff",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "matte-ffffff",
+          "baseColorTexture": "pereliv-wash"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "bark",
+          "name": "кора"
+        },
+        {
+          "key": "glaze",
+          "name": "глазурь"
+        },
+        {
+          "key": "wash",
+          "name": "матовая основа"
+        }
+      ],
+      "preview": "catalog/bee.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "97571b57203d4b90c14843613af1083ef59f3bc016afdbae67016ce6f24452fa",
+        "sha256": "c5b243c0395e850066bd8884ca760edbaae7e4fc62a791fb9f13729226b53fd9",
+        "bytes": 25560
+      }
+    },
+    {
+      "number": 62,
+      "key": "juniper-bank",
+      "name": "Стелющийся можжевельник",
+      "scale": "средний",
+      "description": "Холодные многослойные ветви со светло-сизыми концами и мясистыми шишкоягодами.",
+      "dimensions_m": [
+        1.9768913388252258,
+        0.8006507158279419,
+        1.8313549160957336
+      ],
+      "triangles": 31180,
+      "instances": 25,
+      "materials": [
+        "кора",
+        "кожица плода",
+        "лист"
+      ],
+      "material_keys": [
+        "bark-ffffff",
+        "fruit-ffffff",
+        "leaf-ffffff"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "bark-ffffff",
+          "baseColorTexture": "pereliv-bark"
+        },
+        {
+          "name": "leaf-ffffff",
+          "baseColorTexture": "pereliv-leaf"
+        },
+        {
+          "name": "fruit-ffffff",
+          "baseColorTexture": "pereliv-fruit"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "bark",
+          "name": "кора"
+        },
+        {
+          "key": "fruit",
+          "name": "кожица плода"
+        },
+        {
+          "key": "leaf",
+          "name": "лист"
+        }
+      ],
+      "preview": "catalog/juniper-bank.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "af357264e413b9dbb1077200f562724f0d3c6907f55002e254b29bfeeb1da33c",
+        "sha256": "d12bedd334884101ea85d010d4529b25a2b794cd3b270062ac7c3217e78d12a9",
+        "bytes": 58698
+      }
+    },
+    {
+      "number": 63,
+      "key": "broom-flowers",
+      "name": "Цветущий дрок",
+      "scale": "средний",
+      "description": "Контрастные жёлтые мотыльковые цветы сидят на тёмных гнутых веточках.",
+      "dimensions_m": [
+        0.9937385022640228,
+        0.9081470966339111,
+        1.0166402459144592
+      ],
+      "triangles": 34460,
+      "instances": 13,
+      "materials": [
+        "кора",
+        "лист",
+        "матовое покрытие"
+      ],
+      "material_keys": [
+        "bark-ffffff",
+        "leaf-ffffff",
+        "matte-ffffff"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "bark-ffffff",
+          "baseColorTexture": "pereliv-bark"
+        },
+        {
+          "name": "leaf-ffffff",
+          "baseColorTexture": "pereliv-leaf"
+        },
+        {
+          "name": "matte-ffffff",
+          "baseColorTexture": "pereliv-wash"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "bark",
+          "name": "кора"
+        },
+        {
+          "key": "leaf",
+          "name": "лист"
+        },
+        {
+          "key": "wash",
+          "name": "матовая основа"
+        }
+      ],
+      "preview": "catalog/broom-flowers.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "ae1de6489d5cad38cd9e1b6750a935ad3cae7d06aa6243d66a0da7f46cfb9640",
+        "sha256": "50bd6dd8f058150a686ac88e61168a9c4488ae7855466989177035cd72133646",
+        "bytes": 92296
+      }
+    },
+    {
+      "number": 64,
+      "key": "wagtail",
+      "name": "Белая трясогузка",
+      "scale": "малый",
+      "description": "Смотрит в +Z, нулевая опора между лапами; два крыла с полосами и ступенчатый хвост.",
+      "dimensions_m": [
+        0.04899609088897705,
+        0.10939514636993408,
+        0.1986127272248268
+      ],
+      "triangles": 8162,
+      "instances": 2,
+      "materials": [
+        "кора",
+        "эмаль",
+        "лист",
+        "матовое покрытие"
+      ],
+      "material_keys": [
+        "bark-ffffff",
+        "enamel-ffffff",
+        "leaf-ffffff",
+        "matte-ffffff"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "matte-ffffff",
+          "baseColorTexture": "pereliv-wash"
+        },
+        {
+          "name": "leaf-ffffff",
+          "baseColorTexture": "pereliv-leaf"
+        },
+        {
+          "name": "enamel-ffffff",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "bark-ffffff",
+          "baseColorTexture": "pereliv-bark"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "bark",
+          "name": "кора"
+        },
+        {
+          "key": "glaze",
+          "name": "глазурь"
+        },
+        {
+          "key": "leaf",
+          "name": "лист"
+        },
+        {
+          "key": "wash",
+          "name": "матовая основа"
+        }
+      ],
+      "preview": "catalog/wagtail.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "08c93ccdb095a5e48cbe78ec0c540db104cefe8785840282dab3ce6c7f003821",
+        "sha256": "99dc6041dd35f87bc97e52c7b8507c1f2c23ef912dcf7de07d13b64f664a6e12",
+        "bytes": 25820
+      }
+    },
+    {
+      "number": 65,
+      "key": "fruit-gallery",
+      "name": "Полевой просвет для сушки урожая",
+      "scale": "крупный",
+      "description": "Три низкие кассеты, половинки абрикосов разной сушки и разнесённые натянутые льняные ламели.",
+      "dimensions_m": [
+        4.9039998054504395,
+        2.6846139434725047,
+        1.7241204380989075
+      ],
+      "triangles": 145260,
+      "instances": 1,
+      "materials": [
+        "глина",
+        "ткань",
+        "кожица плода",
+        "глазурь",
+        "металл",
+        "камень",
+        "дерево"
+      ],
+      "material_keys": [
+        "clay-bd744e",
+        "clay-c49365",
+        "fabric-5e9086",
+        "fabric-9d8164",
+        "fabric-af9869",
+        "fabric-c28651",
+        "fabric-ce9a66",
+        "fabric-cebd97",
+        "fabric-d8c6a5",
+        "fabric-dfc79a",
+        "fruit-ffffff",
+        "glaze-589188",
+        "glaze-aa5e49",
+        "glaze-b77a39",
+        "glaze-f3dcad",
+        "metal-66774e",
+        "stone-95836b",
+        "wood-4e4033",
+        "wood-6f5840",
+        "wood-745137",
+        "wood-89724e",
+        "wood-897456",
+        "wood-926f48",
+        "wood-ae8b59",
+        "wood-ba9c64",
+        "wood-c3905f",
+        "wood-d3aa72"
+      ],
+      "glb_material_summary": [
+        {
+          "name": "stone-95836b",
+          "baseColorTexture": "pereliv-stone"
+        },
+        {
+          "name": "wood-6f5840",
+          "baseColorTexture": "pereliv-wood"
+        },
+        {
+          "name": "metal-66774e",
+          "baseColorTexture": "pereliv-metal"
+        },
+        {
+          "name": "fabric-ce9a66",
+          "baseColorTexture": "pereliv-fabric"
+        },
+        {
+          "name": "fabric-9d8164",
+          "baseColorTexture": "pereliv-fabric"
+        },
+        {
+          "name": "fruit-ffffff",
+          "baseColorTexture": "pereliv-fruit"
+        },
+        {
+          "name": "glaze-589188",
+          "baseColorTexture": "pereliv-glaze"
+        },
+        {
+          "name": "clay-bd744e",
+          "baseColorTexture": "pereliv-clay"
+        }
+      ],
+      "texture_names": [
+        {
+          "key": "clay",
+          "name": "глина"
+        },
+        {
+          "key": "fabric",
+          "name": "ткань"
+        },
+        {
+          "key": "fruit",
+          "name": "кожица плода"
+        },
+        {
+          "key": "glaze",
+          "name": "глазурь"
+        },
+        {
+          "key": "metal",
+          "name": "металл"
+        },
+        {
+          "key": "stone",
+          "name": "камень"
+        },
+        {
+          "key": "wood",
+          "name": "дерево"
+        }
+      ],
+      "preview": "catalog/fruit-gallery.webp",
+      "preview_proof": {
+        "width": 840,
+        "height": 840,
+        "originalSha256": "beaab898dd09d8dbe754d43510a0e3d4ec056962162c91005f1cca02016b8373",
+        "sha256": "e9d743d93e0ac383cd96c72013b5df26e850aedac79332b4522e2f9b6e7dd315",
+        "bytes": 53938
+      }
+    }
+  ]
+}

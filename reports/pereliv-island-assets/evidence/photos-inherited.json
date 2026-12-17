@@ -1,0 +1,1456 @@
+{
+  "note": "Сохранены габариты подлинных кадров. Публикуемый WebP перекодирован из исходного PNG без ретуши, дорисовки или обрезки.",
+  "browser": "159.0.4402.55",
+  "figures": [
+    {
+      "file": "photos/hero.webp",
+      "key": "hero",
+      "group": "overview",
+      "title": "Двор мерных чаш",
+      "caption": "Мастерская на сухой полке, ручей, восточный мост и рабочий двор. Общий перспективный вид.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          13.15999999999999,
+          10.229999999999997,
+          21.20999999999998
+        ],
+        "target": [
+          -5.23,
+          2.0200000000000014,
+          -4.83
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.5586395007928808,
+          -0.24939805880965477,
+          -0.7910262425582713
+        ],
+        "zoom": 1,
+        "fov": 38
+      },
+      "preset": "hero",
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "0cf34ea828b7ca6a967f2983033c54ceda3729602b144b7fdb091096559d4d1f",
+        "sha256": "72d71c8ae13598b8249e948d215a24140af982ed220a95a1f0f42a26e499a88c",
+        "bytes": 590276
+      }
+    },
+    {
+      "file": "photos/whole.webp",
+      "key": "whole",
+      "group": "overview",
+      "title": "Вся терраса и её края",
+      "caption": "Полный срез с юго-востока. Светлая пустота за краями обозначает конец 3D-макета, а не море.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          40.39999999999998,
+          32.68000000000001,
+          49.799999999999976
+        ],
+        "target": [
+          0,
+          1.9899999999999998,
+          0
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.5682775202234721,
+          -0.43169398751629634,
+          -0.7005005076022008
+        ],
+        "zoom": 1,
+        "fov": 47
+      },
+      "preset": null,
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "b90a787f1ed302606916bb89110754b3fd2170c9e55287b6c2ea16a7df71dd40",
+        "sha256": "320585e2edbc4db357d6036bcec1f1d2c70a4ad399fce21a01bb69381cba6889",
+        "bytes": 238200
+      }
+    },
+    {
+      "file": "photos/top.webp",
+      "key": "top",
+      "group": "overview",
+      "title": "Север сверху, строго под 90°",
+      "caption": "Ортографическая камера. Оба моста, направление русла, сад и три выхода в одном кадре.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "OrthographicCamera",
+        "eye": [
+          0,
+          78,
+          -0.2
+        ],
+        "target": [
+          0,
+          0,
+          -0.2
+        ],
+        "up": [
+          0,
+          0,
+          -1
+        ],
+        "direction": [
+          0,
+          -1,
+          -2.220446049250313e-16
+        ],
+        "zoom": 1
+      },
+      "preset": "top",
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "d5d26d93f252bbad35db0ee3bdab2f61f552700ae58949c78684463db2c579ec",
+        "sha256": "ee9603c2c4908aef34880b6505a83375200fb85bda5d8301f12f499ce26c243b",
+        "bytes": 366518
+      }
+    },
+    {
+      "file": "photos/iso.webp",
+      "key": "iso",
+      "group": "overview",
+      "title": "Общая изометрия с юго-востока",
+      "caption": "Ортографическая камера. Открытый разрез показывает перепады земли и границы района.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "OrthographicCamera",
+        "eye": [
+          55.99999999999999,
+          57.849999999999994,
+          56.00000000000001
+        ],
+        "target": [
+          0,
+          1.8499999999999999,
+          0
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.5773502691896256,
+          -0.5773502691896257,
+          -0.5773502691896258
+        ],
+        "zoom": 1
+      },
+      "preset": "iso",
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "4546b887b6ba16d78b23a693bdd313b30ed94c84cee89a8c98729f56999a8c68",
+        "sha256": "1ca207fdab3454611898664bc8533a369f3da3e20387c6eebed824a794ce64b4",
+        "bytes": 288622
+      }
+    },
+    {
+      "file": "photos/ground.webp",
+      "key": "ground",
+      "group": "architecture",
+      "title": "С западного мостика к аркаде",
+      "caption": "Наземная точка: настил, перила, каменная опора, колесо и фасад мастерской.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          0.41999999999998927,
+          1.4099999999999997,
+          -0.49000000000000377
+        ],
+        "target": [
+          -8.74,
+          2.28,
+          -6.82
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.8201769789910783,
+          0.07789890520985142,
+          -0.5667816896302978
+        ],
+        "zoom": 1,
+        "fov": 57
+      },
+      "preset": "ground",
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "d6dab72070cdc83ad3a0e40029ea9fc1408a09c89c5716f9c581aa0c86395239",
+        "sha256": "4723526f24dd8d01eefb3c6cc62627bb122a988aa8df2df7ab8d3d5f30f3397b",
+        "bytes": 345656
+      }
+    },
+    {
+      "file": "photos/micro.webp",
+      "key": "micro",
+      "group": "first",
+      "title": "Капля у первых находок",
+      "caption": "Начальный набор: бусина глазури, ягоды и косточка рядом с половинкой плода. Ракурс на отметке полотна.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          -4.478999999999999,
+          0.08300000000000043,
+          8.073
+        ],
+        "target": [
+          -4.556,
+          0.037000000000000005,
+          7.867999999999999
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.3441136732126066,
+          -0.2055744021789596,
+          -0.9161467923192719
+        ],
+        "zoom": 1,
+        "fov": 37
+      },
+      "preset": "micro",
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "7c9b7fb62ad0f256cfbc7088af0a6e89267ba0914767d55a0c035ff2a86c6d3b",
+        "sha256": "c9623cbfabd4f697290414f0e0e504d1924f072cd86f5855cbdb173e1a30cd0d",
+        "bytes": 450330
+      }
+    },
+    {
+      "file": "photos/fruit.webp",
+      "key": "fruit",
+      "group": "first",
+      "title": "Как выглядит первый целый абрикос",
+      "caption": "Закруглённый шов, плодоножка, лист и поверхность настоящей модели. Размер можно проверить в каталоге.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          -4.536,
+          0.09900000000000005,
+          7.826
+        ],
+        "target": [
+          -4.607,
+          0.034,
+          7.756
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.596533352039943,
+          -0.5461220828534646,
+          -0.5881314738421871
+        ],
+        "zoom": 1,
+        "fov": 41
+      },
+      "preset": null,
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "f2f4e3e5507d26608e1304fa494f7f4ad7a2d52cc2650e74c699e254f56a7086",
+        "sha256": "20f192cb5efd51942bec1e8a91fe05d9a6cf5b3896c200f4e7ca6afd05053a41",
+        "bytes": 327526
+      }
+    },
+    {
+      "file": "photos/sherd.webp",
+      "key": "sherd",
+      "group": "first",
+      "title": "Черепок на льне",
+      "caption": "Тёплый глиняный край и заглублённая бирюзовая волна. Это одна из задуманных первых находок; поглощения в сцене нет.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          -4.533000000000002,
+          0.05700000000000075,
+          7.815000000000001
+        ],
+        "target": [
+          -4.529000000000001,
+          0.006,
+          7.775
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          0.06159680567250398,
+          -0.785359272324175,
+          -0.6159680567248484
+        ],
+        "zoom": 1,
+        "fov": 38
+      },
+      "preset": null,
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "37d09b644dc9bec7f4b3bfb5ad109ca4a80220e0b5536542f78bba36cf7cb915",
+        "sha256": "16872fcf036289cce68761fef0601e2d77bf5f1f0799d7fd6733c72ee9eb72b2",
+        "bytes": 209316
+      }
+    },
+    {
+      "file": "photos/round.webp",
+      "key": "round",
+      "group": "first",
+      "title": "Полотно и первые предметы",
+      "caption": "Льняной старт, ягоды и черепки в окружении подставок. В кадре видно, насколько шар меньше рабочего стола.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          -5.505,
+          0.8199999999999998,
+          8.919999999999998
+        ],
+        "target": [
+          -4.38,
+          0.333,
+          6.9799999999999995
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          0.4902254442992547,
+          -0.2122131478877662,
+          -0.8453665439471587
+        ],
+        "zoom": 1,
+        "fov": 50
+      },
+      "preset": null,
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "2a343c32af42994eb94520907c451b24ee788f75c433025ffe0e3fe966aa954a",
+        "sha256": "fae68de5f662a97251104c256f8f2ab1e3cae0bc5cb88b19990f027fd50013e2",
+        "bytes": 509470
+      }
+    },
+    {
+      "file": "photos/orchard.webp",
+      "key": "orchard",
+      "group": "land",
+      "title": "Абрикосовый сад с юга",
+      "caption": "Открытый подход между стволами, земляная поверхность, плодовые и прибрежные растения.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          11.720000000000002,
+          1.6299999999999988,
+          10.32
+        ],
+        "target": [
+          16.11,
+          2.01,
+          12.53
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          0.8905453121433994,
+          0.07708592679145623,
+          0.44831552160294175
+        ],
+        "zoom": 1,
+        "fov": 48
+      },
+      "preset": null,
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "97d80f7c290d82e69e82dfa852ec19b93e466b85dd6eae09d209a5fc659b78e7",
+        "sha256": "6f1008345fcc67c2dee70e5cf6c2fabf942a26cb66cf39d882ae75681d8de776",
+        "bytes": 448880
+      }
+    },
+    {
+      "file": "photos/garden.webp",
+      "key": "garden",
+      "group": "land",
+      "title": "Ряд взрослых деревьев",
+      "caption": "Граница плодового сада и воды. Под деревьями видны естественные группы объектов.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          6.440000000000001,
+          2.14,
+          12.760000000000002
+        ],
+        "target": [
+          13.16,
+          1.95,
+          9.98
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          0.9237351208474709,
+          -0.026117510857294593,
+          -0.3821404220172573
+        ],
+        "zoom": 1,
+        "fov": 52
+      },
+      "preset": "garden",
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "b3453b9d52c5e8ea638b87e3466120ee1eb1cb2767e2756d6b24f309b45c8abf",
+        "sha256": "2ac300fdf71ae993a12aa855f99f97bc71cdc046fd8a9ba0f8b98dd300b53941",
+        "bytes": 537000
+      }
+    },
+    {
+      "file": "photos/bird.webp",
+      "key": "bird",
+      "group": "land",
+      "title": "Птица на влажном краю",
+      "caption": "Мелкий план зелёной кромки, осоки и перьев. Трясогузка в просмотрщике не анимирована.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          7.141999999999998,
+          0.11899999999999986,
+          6.374999999999999
+        ],
+        "target": [
+          6.942999999999998,
+          0.063,
+          6.106
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.5865691092730948,
+          -0.16506467396629776,
+          -0.7928999517309658
+        ],
+        "zoom": 1,
+        "fov": 33
+      },
+      "preset": null,
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "f02e80c1c8f41811fe440aa9b3f1f28d0658ae02c1c67718bb383166bcacadc7",
+        "sha256": "eae806755e9818b343e4752aed676f5c763c05a293a740ed7a2716c73f10d1c0",
+        "bytes": 277926
+      }
+    },
+    {
+      "file": "photos/bird2.webp",
+      "key": "bird2",
+      "group": "land",
+      "title": "Вторая трясогузка у сухого подхода",
+      "caption": "Финальный вид после перемещения в просвет: клюв и ноги не закрыты стеблями.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          14.442000000000002,
+          0.18800000000000106,
+          -0.4139999999999988
+        ],
+        "target": [
+          14.222,
+          0.128,
+          -0.575
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.7881255774282684,
+          -0.21494333929862006,
+          -0.5767646271179578
+        ],
+        "zoom": 1,
+        "fov": 35
+      },
+      "preset": null,
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "8941f26b702ebf55e14cb59e679cc610a63ef0369c306a35f70869b4d80831a9",
+        "sha256": "c4c287089d68339b607344acf2cdeb24eb837a4fae3ddc6b852d50519002b565",
+        "bytes": 129028
+      }
+    },
+    {
+      "file": "photos/courtyard.webp",
+      "key": "courtyard",
+      "group": "architecture",
+      "title": "Аркада мастерской",
+      "caption": "Вид в открытую нишу с рабочим столом. Каменные столбы, своды и деревянные детали несущей части видны со двора.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          -10.080000000000002,
+          1.4499999999999993,
+          -1.8499999999999988
+        ],
+        "target": [
+          -10.276,
+          1.7800000000000005,
+          -5.580000000000001
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.052270911701700874,
+          0.08800714725286495,
+          -0.9947474522823798
+        ],
+        "zoom": 1,
+        "fov": 54
+      },
+      "preset": null,
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "128d4ead05eb55c38655ee697536ffc3065942ea87e136544b21d0bb89399b39",
+        "sha256": "14f2f610c8f3a109d6be3b4aca2b40d55181356436b345ee976ba45f4c5ffaf6",
+        "bytes": 181434
+      }
+    },
+    {
+      "file": "photos/measure.webp",
+      "key": "measure",
+      "group": "work",
+      "title": "Весы воды",
+      "caption": "Две открытые чаши, перекладина, цепи и шкала. На заднем плане работает колесо.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          6.23,
+          2.1199999999999997,
+          -0.9300000000000015
+        ],
+        "target": [
+          3.54,
+          1.8800000000000003,
+          -6.620000000000002
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.4270928240492047,
+          -0.03810493597465011,
+          -0.9034045237323327
+        ],
+        "zoom": 1,
+        "fov": 47
+      },
+      "preset": "measure",
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "fad3cb3cd88953fdaad1cbb265f55fb45dadee9c6ed70bc77a7521f521ca9894",
+        "sha256": "36b06559e58e73459409fcb328cb799f4b5c3147693722db9f0321c7fc321061",
+        "bytes": 543896
+      }
+    },
+    {
+      "file": "photos/bench.webp",
+      "key": "bench",
+      "group": "work",
+      "title": "Разметка на рабочем столе",
+      "caption": "Кувшин, пробные чаши и ремесленные предметы; видна толщина древесины и плетение сита.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          -2.8709999999999996,
+          1.2900000000000005,
+          7.247
+        ],
+        "target": [
+          -3.5879999999999996,
+          0.756,
+          6.32
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.5567391078170909,
+          -0.414642515445365,
+          -0.7198007711944812
+        ],
+        "zoom": 1,
+        "fov": 44
+      },
+      "preset": null,
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "42281db95b7112607d2a884b2fd0521388dd8441db583abcbb40a3419eea951b",
+        "sha256": "0e8b2622e65e71c3506eaed13df86e70695d9f2ecaff00bf0bda8b9e6c7005d5",
+        "bytes": 356504
+      }
+    },
+    {
+      "file": "photos/display.webp",
+      "key": "display",
+      "group": "work",
+      "title": "Сушка глиняных тарелок",
+      "caption": "Вместо плоских изображений в деревянных рамах стоят отдельные объёмные изделия.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          -15.673,
+          1.342999999999999,
+          -0.4959999999999998
+        ],
+        "target": [
+          -16.24,
+          0.98,
+          -2.115999999999999
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.3232011370243413,
+          -0.2069171300526207,
+          -0.923431820069549
+        ],
+        "zoom": 1,
+        "fov": 41
+      },
+      "preset": null,
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "74958202509ca6e22cbc1b5feb878d7c26075acab60d8c16d540ce274d28bdfc",
+        "sha256": "9a1f0b106c7d0219ab922fb2c25cb55b89e885d660afb317d82b495744c61788",
+        "bytes": 313908
+      }
+    },
+    {
+      "file": "photos/bunch.webp",
+      "key": "bunch",
+      "group": "work",
+      "title": "Корзина с урожаем",
+      "caption": "Вид в натуральной сцене: плоды внутри и отдельно на площадке.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          -4.418000000000001,
+          0.44199999999999984,
+          6.774000000000001
+        ],
+        "target": [
+          -4.951,
+          0.2799999999999999,
+          6.12
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.620418316540814,
+          -0.1885699198491784,
+          -0.7612637505022402
+        ],
+        "zoom": 1,
+        "fov": 42
+      },
+      "preset": null,
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "1bdffa07910bdb78dcc8a04cf763e550324a0da1adabc667836125cd6a406dab",
+        "sha256": "2dd352b34baf56ba28d58a2fa354e0b2451a0cdf5e58468cccad8eaef2e92d66",
+        "bytes": 393308
+      }
+    },
+    {
+      "file": "photos/textiles.webp",
+      "key": "textiles",
+      "group": "work",
+      "title": "Створ с льняными пробами",
+      "caption": "Ткани висят с промежутками; на заднем плане мастерская с отмосткой.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          -13.290000000000001,
+          1.5259999999999998,
+          10.649000000000001
+        ],
+        "target": [
+          -10.490000000000002,
+          1.6900000000000002,
+          6.420000000000001
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          0.5517700713640491,
+          0.03231796132275154,
+          -0.8333698684994877
+        ],
+        "zoom": 1,
+        "fov": 43
+      },
+      "preset": null,
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "b2f613c5eb755a03fd6d692ccb855aad10b18a695932bf41bd598c95b17bfbfe",
+        "sha256": "35ae2820987937fd895eb338c2cd20868b343631e0372fcd5bf31dc6c863ad10",
+        "bytes": 469180
+      }
+    },
+    {
+      "file": "photos/gallery2.webp",
+      "key": "gallery2",
+      "group": "architecture",
+      "title": "Садовая сушильня",
+      "caption": "В крытой галерее три плетёных подноса с 104 половинками. Части подносов относятся к одной модели.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          -18.648,
+          1.8699999999999979,
+          10.965000000000002
+        ],
+        "target": [
+          -20.774,
+          1.186,
+          11.579
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.9178873961864353,
+          -0.29531278409761036,
+          0.26509071554960983
+        ],
+        "zoom": 1,
+        "fov": 45
+      },
+      "preset": null,
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "dfb48b62cd868653e7e1839f09c471dff5a041caa53c3c9289ccf44855feecee",
+        "sha256": "baa219b7d6487c384b8c3819063a0df5ea1c56c2a7464b6b1e1938c9d40ac632",
+        "bytes": 238854
+      }
+    },
+    {
+      "file": "photos/craft.webp",
+      "key": "craft",
+      "group": "architecture",
+      "title": "Мастерская мерных чаш",
+      "caption": "Видно весь фасад: опоры, арку, боковой объём, черепичную крышу и окна.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          -5.929999999999999,
+          2.9199999999999986,
+          5.180000000000001
+        ],
+        "target": [
+          -10.739999999999998,
+          3.23,
+          -7.199999999999998
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.36205696333808807,
+          0.02333423256440911,
+          -0.931863868217366
+        ],
+        "zoom": 1,
+        "fov": 45
+      },
+      "preset": "craft",
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "01a699eec8f55dd7f50e1e279782b8513d5101212b95b3cf02e940361e5e20c0",
+        "sha256": "322278da2025ec0ba122661f84f59f1c6abf42aae59c931cc9a039cd3e1af72b",
+        "bytes": 448776
+      }
+    },
+    {
+      "file": "photos/indoors.webp",
+      "key": "indoors",
+      "group": "architecture",
+      "title": "Под крышей мастерской",
+      "caption": "Внутри можно разглядеть балки, опорные стойки и раму. У камеры нет коллизий.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          -11.338000000000003,
+          1.529999999999999,
+          -3.061000000000001
+        ],
+        "target": [
+          -12.720000000000002,
+          1.1190000000000002,
+          -6.186000000000001
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.4015597978179805,
+          -0.11942190803414582,
+          -0.9080132910138853
+        ],
+        "zoom": 1,
+        "fov": 55
+      },
+      "preset": null,
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "87f3d865c51ad5fe21ec15d8fcac8f616ce5545031be64232f53ab7668ee005a",
+        "sha256": "baca2674e1240d3c83245052a5ac6d69ae5574f2f6f395290b6957d803c531f9",
+        "bytes": 244184
+      }
+    },
+    {
+      "file": "photos/kiln.webp",
+      "key": "kiln",
+      "group": "architecture",
+      "title": "Печь рядом с мастерской",
+      "caption": "Отдельная кирпичная печь, открытая топка и рама изделий.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          -14.93,
+          1.849999999999999,
+          1.7200000000000006
+        ],
+        "target": [
+          -18.79,
+          1.62,
+          -3.16
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.6199501475205484,
+          -0.03694003469682007,
+          -0.783771170958621
+        ],
+        "zoom": 1,
+        "fov": 42
+      },
+      "preset": null,
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "47ed82256c7102d7adb4310e4a9c20a6ade7937479ef1766bcb11433c967428b",
+        "sha256": "0b131e2520c6e81ee0a2ac073107f7ee25344a5fa2985400a7f72ce4bcee57fc",
+        "bytes": 417528
+      }
+    },
+    {
+      "file": "photos/water.webp",
+      "key": "water",
+      "group": "water",
+      "title": "Нижняя часть рабочего колеса",
+      "caption": "Русло рядом с колесом. Отдельные лопатки и обод различимы в масштабе воды.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          2.6799999999999997,
+          1.6799999999999993,
+          -4.319999999999999
+        ],
+        "target": [
+          -3.9800000000000004,
+          1.8599999999999999,
+          -8.52
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.8456299186838098,
+          0.022854862667130063,
+          -0.5332801288996997
+        ],
+        "zoom": 1,
+        "fov": 44
+      },
+      "preset": "water",
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "56977a263091cc2bdff3fb53f664c6e219c6ad26d3e1c1b4120f9775529b596a",
+        "sha256": "b6e094aa048fdf552815c56ebefae4c2f885549bf6bbaac521aad1900e62c69f",
+        "bytes": 366172
+      }
+    },
+    {
+      "file": "photos/wheel.webp",
+      "key": "wheel",
+      "group": "water",
+      "title": "Объёмная сборка колеса",
+      "caption": "Привод под фасадом. Набор ковшей, ступица, спицы и неподвижные опоры.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          -1.0229999999999997,
+          2.414,
+          -6.071
+        ],
+        "target": [
+          -3.8899999999999992,
+          2.147,
+          -8.304
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.786816300328353,
+          -0.07327518388129421,
+          -0.6128220434716474
+        ],
+        "zoom": 1,
+        "fov": 55
+      },
+      "preset": null,
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "19af6dcedd1dd411b3f82fad8814a36ede7651a040fe8ab1a693eb8d19fa47a5",
+        "sha256": "0601f94e9d59f89009e6b789fc03e9a7af4aaa5ed82fb1be7e30903eed0e02eb",
+        "bytes": 236862
+      }
+    },
+    {
+      "file": "photos/channel.webp",
+      "key": "channel",
+      "group": "water",
+      "title": "Струя из лотка в ковши",
+      "caption": "Детальный вид стыка механизма; на записи видно движение потока.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          -1.1099999999999985,
+          4.84,
+          -7.070000000000001
+        ],
+        "target": [
+          -3.92,
+          4.01,
+          -8.664
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.8424419659255952,
+          -0.24883517142997996,
+          -0.47788344971010543
+        ],
+        "zoom": 1,
+        "fov": 44
+      },
+      "preset": null,
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "298f323b207eed7e9ab14c9f9328613475ac9dbb3df433bd3e7c908f800c77f6",
+        "sha256": "c38fc698f25dcc3c569c2de556b7ec379ca63920e3340663652c5aef61ea3de4",
+        "bytes": 199446
+      }
+    },
+    {
+      "file": "photos/stream.webp",
+      "key": "stream",
+      "group": "water",
+      "title": "Русло с уровня воды",
+      "caption": "Западный мост у мастерской. С уровня русла видны настил, колесо, весы и граница грунта и воды.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          2.245000000000002,
+          0.04000000000000137,
+          3.239
+        ],
+        "target": [
+          -3.8169999999999993,
+          1.667,
+          -6.6610000000000005
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.5171478297481853,
+          0.1387989968657698,
+          -0.8445667295458649
+        ],
+        "zoom": 1,
+        "fov": 50
+      },
+      "preset": null,
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "619a89eb51e1ff9607b84443d1f290971dedfc1064558d076ae6a7a4805d0a89",
+        "sha256": "d3a89f92216c758e69ac3f97eb3e99caeda269f0785160ddf7b6d5302bce93ca",
+        "bytes": 342018
+      }
+    },
+    {
+      "file": "photos/causeway.webp",
+      "key": "causeway",
+      "group": "routes",
+      "title": "Восточный мост",
+      "caption": "Переход между садом и весами, видны запас на поворот и высокий край русла.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          14.280000000000001,
+          1.1090000000000007,
+          4.300000000000001
+        ],
+        "target": [
+          6.702999999999999,
+          1.23,
+          1.4899999999999998
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.9374943253090662,
+          0.014971204086366152,
+          -0.34767837588999306
+        ],
+        "zoom": 1,
+        "fov": 44
+      },
+      "preset": null,
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "9b93dae128e856e42d2fc21366f6e4502962a6e063978666132ec905f28d4bcd",
+        "sha256": "7deb16d5f8f429f37601269c6335d7c27a44238f886c746ec9fe65ccbe2bc621",
+        "bytes": 377314
+      }
+    },
+    {
+      "file": "photos/ramp.webp",
+      "key": "ramp",
+      "group": "routes",
+      "title": "Южный выход",
+      "caption": "Ворота каменного спуска к будущему рынку. За границей среза новое место не построено.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          0.043999999999999595,
+          0.9400000000000006,
+          13.022999999999996
+        ],
+        "target": [
+          4.660999999999999,
+          1.012,
+          18.805999999999997
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          0.6238906530743737,
+          0.009729288936832258,
+          0.7814510822458531
+        ],
+        "zoom": 1,
+        "fov": 44
+      },
+      "preset": null,
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "bb56d7dec1a71d850022c2ca3328b3c9908b34e64ae5a77ee7a295a0986be3fa",
+        "sha256": "b5193672c1fd7c25b9a952e67f5d695405511ba369e9f4c053b452acc46005ab",
+        "bytes": 241694
+      }
+    },
+    {
+      "file": "photos/west.webp",
+      "key": "west",
+      "group": "routes",
+      "title": "Западный подход к выходу",
+      "caption": "Проход к будущей северо-западной дороге перед границей сцены.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          -18.101000000000003,
+          1.5000000000000004,
+          1.751999999999999
+        ],
+        "target": [
+          -24.376,
+          1.52,
+          2.283
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.9964336893844437,
+          0.003175884268954335,
+          0.08431972734073924
+        ],
+        "zoom": 1,
+        "fov": 47
+      },
+      "preset": null,
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "0cfd3d5ea56cc46645574b5203b2d7b748df87fd4da4dae183dcadc4269d3718",
+        "sha256": "8521dd66c21b8aa865ff6942a634096aedb323334a3f40e40eece000caa6e368",
+        "bytes": 237620
+      }
+    },
+    {
+      "file": "photos/upper.webp",
+      "key": "upper",
+      "group": "water",
+      "title": "Откуда подаётся вода",
+      "caption": "Каменный родниковый створ с бирюзовой решёткой и открытым желобом.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          -1.4199999999999986,
+          5.250000000000002,
+          -11.699999999999998
+        ],
+        "target": [
+          -3.98,
+          4.52,
+          -15.86
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.5183407698306259,
+          -0.14780811014701475,
+          -0.8423037509747668
+        ],
+        "zoom": 1,
+        "fov": 44
+      },
+      "preset": null,
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "59395d4005d9608db1e0be30dc6afb7a24364b7dece05331e72c49c2edc12b35",
+        "sha256": "7fe85f06ce1e3de50f4a52f100dfdb4bb72cab9eceaf015ed926ca13cd249ea0",
+        "bytes": 292894
+      }
+    },
+    {
+      "file": "photos/post.webp",
+      "key": "post",
+      "group": "routes",
+      "title": "Северо-восточный выход",
+      "caption": "Дорожка под воротами у садовой кромки, к будущей связи с озером. Внешний склон обрывается вместе с макетом.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          15.213999999999999,
+          2.4149999999999987,
+          -9.433999999999997
+        ],
+        "target": [
+          19.134,
+          2.746,
+          -14.351
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          0.6225136280601297,
+          0.05256428849181213,
+          -0.780841711523382
+        ],
+        "zoom": 1,
+        "fov": 44
+      },
+      "preset": null,
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "114c0a791c8bfe6fb895ff280459d567d416ad09f9abde26bcfa0f3532b0eedc",
+        "sha256": "f7071ec481577d62bd741af66dc9174b94e05504151013297aa2d25c7c8db839",
+        "bytes": 299404
+      }
+    },
+    {
+      "file": "photos/tip.webp",
+      "key": "tip",
+      "group": "first",
+      "title": "На уровне улитки",
+      "caption": "Раковина с объёмной спиралью. Низкая точка показывает толщину льняного полотна.",
+      "source": "Исходная проверенная сборка, запись кадров 16 декабря",
+      "time": "2026-12-16T20:55:17.982Z",
+      "viewer": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+      "provenance": "state log and original PNG digest",
+      "camera": {
+        "type": "PerspectiveCamera",
+        "eye": [
+          -4.394999999999999,
+          0.039999999999999244,
+          7.877
+        ],
+        "target": [
+          -4.405,
+          0.018,
+          7.774
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "direction": [
+          -0.0945206605754611,
+          -0.2079454532659748,
+          -0.9735628039270948
+        ],
+        "zoom": 1,
+        "fov": 42
+      },
+      "preset": null,
+      "fileProof": {
+        "width": 1920,
+        "height": 1080,
+        "originalSha256": "a40b1a2382b1efa804fa786ebe9ab951fa0724123898de88cd9cdeabda75429e",
+        "sha256": "c42ce3965bb33a5d3806c57a82d36e87862f716703b238a931d2b7e3e89eac06",
+        "bytes": 400012
+      }
+    }
+  ]
+}

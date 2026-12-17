@@ -1,0 +1,43 @@
+{
+  "note": "Публичная выборка проверенного журнала первой сдачи. Локальные пути, служебные ID и ненужные поля опущены. Версию привязывает SHA-256 исходного OPEN.html. Опубликованных моделей, исходников и архива нет.",
+  "sourceFormat": "Независимый подсчёт геометрии и отдельная проверка опоры",
+  "sourceSha256": "08eebfc676a927ede4e89ab994eacc06819f4615f83215d2e76013ae11f64aa8",
+  "viewerSha256": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+  "totals": {
+    "models": 65,
+    "modelErrors": 0,
+    "modelWarnings": 4,
+    "trianglesAcrossExports": 1870814,
+    "measuredModels": 65
+  },
+  "notes": [
+    "Geometric originality, composed preview content and editable Blender objects must be inspected separately.",
+    "GLB validation is independent of browser, which can load procedural equivalents. Compare model dimensions, shots and live/catalogue instance counts separately."
+  ],
+  "supportNotes": [
+    {
+      "key": "spring-arch",
+      "warnings": [
+        "lowest point differs from Y=0; check intentional support"
+      ]
+    },
+    {
+      "key": "lift-wheel",
+      "warnings": [
+        "lowest point differs from Y=0; check intentional support"
+      ]
+    },
+    {
+      "key": "feed",
+      "warnings": [
+        "lowest point differs from Y=0; check intentional support"
+      ]
+    },
+    {
+      "key": "arch-bridge",
+      "warnings": [
+        "lowest point differs from Y=0; check intentional support"
+      ]
+    }
+  ]
+}

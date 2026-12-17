@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ru" width="1090" height="608" viewBox="0 0 1090 608" role="img" aria-labelledby="name description">
+  <title id="name">Двор мерных чаш. Привязка стартовой зоны</title>
+  <desc id="description">Сухая полка на южной стороне озера Отметка. Участок 58 на 46 метров. Вода приходит самотёком из отдельного родника на северо-западе и уходит на восток. Будущие сухие выходы ведут на запад, юг и северо-восток.</desc>
+  <defs>
+    <clipPath id="frame"><rect x="34" y="130" width="718" height="420" rx="8"/></clipPath>
+    <pattern id="field" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M1 7L4 6M6 3L8 4M9 10L11 9" fill="none" stroke="#718363" stroke-width=".66" opacity=".39"/></pattern>
+    <pattern id="yard" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8L8 0" fill="none" stroke="#c4865a" stroke-width=".6" opacity=".3"/></pattern>
+    <marker id="waterArrow" markerWidth="12" markerHeight="11" refX="10" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L10 5.5L1 10" fill="none" stroke="#347d77" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="walkArrow" markerWidth="12" markerHeight="11" refX="10" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L10 5.5L1 10" fill="none" stroke="#a1583d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <style>
+      text {font-family:"Segoe UI",sans-serif;fill:#214c47}
+      .eyebrow {font-size:11px;letter-spacing:2px;font-weight:700;fill:#8a5239}
+      .heading {font-family:Georgia,"Times New Roman",serif;font-size:45px;letter-spacing:-.8px;fill:#145454}
+      .sidehead {font-family:Georgia,"Times New Roman",serif;font-size:26px;fill:#145454}
+      .sidebold {font-size:14px;font-weight:710;fill:#145454}
+      .detail {font-size:12.4px;fill:#49675b}
+      .mini {font-size:10px;fill:#4a665a}
+      .maplabel {font-size:12px;fill:#234f42;font-weight:680;paint-order:stroke;stroke:#e2dfb7;stroke-width:3;stroke-linejoin:round}
+      .hydrolabel {font-family:Georgia,"Times New Roman",serif;font-size:16px;font-style:italic;fill:#215d57}
+      .target {font-size:15px;fill:#874b32;font-weight:760;paint-order:stroke;stroke:#f3e8cb;stroke-width:3;stroke-linejoin:round}
+      .contour {fill:none;stroke:#79705a;stroke-width:1;opacity:.38}
+      .water {fill:none;stroke:#347d77;stroke-width:3.2;stroke-linecap:round;marker-end:url(#waterArrow)}
+      .walk {fill:none;stroke:#a1583d;stroke-width:3;stroke-dasharray:7 5;stroke-linecap:round;marker-end:url(#walkArrow)}
+      .callout {font-size:11px;font-weight:710;fill:#f7ecd5}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1090" height="608" fill="#f6f0df"/>
+  <text x="34" y="32" class="eyebrow">ПЕРЕЛИВ  /  ЮЖНАЯ ПОЛКА ОТМЕТКИ  /  ЛИСТ 02</text>
+  <path d="M34 43H1056" stroke="#9e9177" opacity=".44"/>
+  <text x="31" y="96" class="heading">Двор мерных чаш</text>
+  <text x="1056" y="91" class="eyebrow" text-anchor="end">РАЙОН 03 · ВОДОМЕРНЫЕ ТЕРРАСЫ</text>
+  <rect x="34" y="130" width="718" height="420" rx="8" fill="#dcd9ab"/>
+  <g clip-path="url(#frame)">
+    <path d="M34 130H375Q333 173 288 186Q261 206 222 243Q164 263 125 292L34 311Z" fill="#c5c6a0"/>
+    <path d="M34 130H325Q293 165 241 176Q190 219 153 222L34 254Z" fill="#b9bb9a"/>
+    <path d="M34 420Q114 405 170 432T304 445Q374 472 461 425T612 388Q681 376 752 391V550H34Z" fill="#cbc797"/>
+    <path d="M34 465Q106 468 180 480T328 490Q422 480 482 444T606 429Q686 414 752 431V550H34Z" fill="#c2be91"/>
+    <path d="M34 502Q166 486 209 514T355 513Q438 482 502 481T647 460Q713 457 752 474V550H34Z" fill="#b7b68d"/>
+    <path d="M34 420Q114 405 170 432T304 445Q374 472 461 425T612 388Q681 376 752 391V550H34Z" fill="url(#field)"/>
+    <path d="M34 310Q92 310 125 292Q164 263 222 243Q261 206 288 186Q333 173 375 130M34 254L153 222Q190 219 241 176Q293 165 325 130M34 420Q114 405 170 432T304 445Q374 472 461 425T612 388Q681 376 752 391M34 465Q106 468 180 480T328 490Q422 480 482 444T606 429Q686 414 752 431M34 502Q166 486 209 514T355 513Q438 482 502 481T647 460Q713 457 752 474" class="contour"/>
+    <path d="M340 130H752V200Q696 213 663 198Q632 188 591 201Q537 223 479 206Q455 204 426 202Q379 184 351 166Z" fill="#85afa1" stroke="#427d73" stroke-width="1.8"/>
+    <path d="M353 133Q380 179 427 194Q462 196 478 200Q539 215 587 195Q629 179 663 190Q700 203 752 193" fill="none" stroke="#c8e0cd" stroke-width="2.4" opacity=".75"/>
+    <path d="M419 171q18 5 31 1m16 13q20 4 35-2m59-18q17 4 32-2m44-11q24 5 41 2" fill="none" stroke="#c6decf" stroke-width="1.25" opacity=".72"/>
+    <text x="551" y="171" text-anchor="middle" class="hydrolabel">озеро Отметка · 118 м</text>
+    <text x="538" y="224" text-anchor="middle" class="mini">берег вне 3D-сцены</text>
+    <path d="M140 214L169 190L206 202" fill="none" stroke="#608d77" stroke-width="1.1" opacity=".6"/>
+    <circle cx="163" cy="210" r="13" fill="#f5ebcd" stroke="#347d77" stroke-width="1.4"/>
+    <path d="M157 211q4-8 9-9q0 5 4 9q0 5-6 5q-7 0-7-5Z" fill="#5f9a89"/>
+    <text x="76" y="185" class="maplabel">родник на верхней полке</text>
+    <path d="M176 215Q194 213 208 220T251 235Q279 243 299 255Q327 267 354 284" class="water"/>
+    <text x="227" y="256" class="maplabel">самотёчный отвод</text>
+    <path d="M501 350Q526 359 553 361Q582 363 608 373Q663 389 701 410" class="water"/>
+    <text x="599" y="416" class="maplabel">в оросительный канал</text>
+    <text x="611" y="434" class="maplabel">ниже — к стоку озера</text>
+    <rect x="358" y="277" width="139.2" height="110.4" rx="5" fill="#f3e8cb" stroke="#ab6849" stroke-width="1.7" stroke-dasharray="4.5 3.2"/>
+    <rect x="358" y="277" width="139.2" height="110.4" rx="5" fill="url(#yard)"/>
+    <text x="427.6" y="324" class="target" text-anchor="middle">Двор мерных чаш</text>
+    <text x="427.6" y="347" class="sidebold" text-anchor="middle">124 м</text>
+    <text x="427.6" y="366" class="detail" text-anchor="middle">около 58 × 46 м</text>
+    <path d="M354 330Q300 310 251 323T147 326Q119 323 89 308" class="walk"/>
+    <path d="M428 392Q419 421 425 446Q433 480 426 520" class="walk"/>
+    <path d="M502 281Q540 259 563 258Q586 257 602 244Q634 222 705 222" class="walk"/>
+    <circle cx="75" cy="305" r="10" fill="#914f38"/><text x="75" y="309" text-anchor="middle" class="callout">А</text>
+    <circle cx="425" cy="536" r="10" fill="#914f38"/><text x="425" y="540" text-anchor="middle" class="callout">Б</text>
+    <circle cx="721" cy="221" r="10" fill="#914f38"/><text x="721" y="225" text-anchor="middle" class="callout">В</text>
+    <g transform="translate(79 475)">
+      <text x="0" y="-19" class="eyebrow" text-anchor="middle">С</text>
+      <path d="M0-12L7 9L0 5L-7 9Z" fill="#26584f"/><path d="M0-9L5 7L0 4Z" fill="#f6eed8"/>
+    </g>
+    <g transform="translate(75 516)">
+      <path d="M0 0H120M0-4V4M48-4V4M96-4V4M120-4V4" stroke="#28594c" stroke-width="1.35"/>
+      <text x="0" y="17" class="mini">0</text><text x="44" y="17" class="mini">20</text><text x="95" y="17" class="mini">40</text><text x="117" y="17" class="mini">50 м</text>
+    </g>
+  </g>
+  <rect x="34" y="130" width="718" height="420" rx="8" fill="none" stroke="#a7a483"/>
+  <rect x="770" y="130" width="286" height="420" rx="8" fill="#eee7d0" stroke="#b3a78a"/>
+  <text x="791" y="166" class="eyebrow">ВАРИАНТЫ РАСШИРЕНИЯ</text>
+  <text x="790" y="201" class="sidehead">Три сухих выхода</text>
+  <path d="M790 214H1036M790 282H1036M790 351H1036M790 436H1036" stroke="#8e8266" opacity=".28"/>
+  <circle cx="800" cy="237" r="10" fill="#914f38"/><text x="800" y="241" text-anchor="middle" class="callout">А</text>
+  <text x="822" y="242" class="sidebold">Западная тропа</text>
+  <text x="822" y="259" class="detail">К Верхнему мосту и</text>
+  <text x="822" y="275" class="detail">Дождевым Склонам</text>
+  <circle cx="800" cy="306" r="10" fill="#914f38"/><text x="800" y="310" text-anchor="middle" class="callout">Б</text>
+  <text x="822" y="311" class="sidebold">Каменный спуск</text>
+  <text x="822" y="328" class="detail">К рынку Старого Уступа</text>
+  <circle cx="800" cy="374" r="10" fill="#914f38"/><text x="800" y="378" text-anchor="middle" class="callout">В</text>
+  <text x="822" y="379" class="sidebold">Садовая дорога на СВ</text>
+  <text x="822" y="396" class="detail">К дороге вдоль озера,</text>
+  <text x="822" y="412" class="detail">далее к Просвету</text>
+  <text x="790" y="465" class="sidebold">Вода идёт сверху</text>
+  <text x="790" y="486" class="detail">Двор расположен примерно</text>
+  <text x="790" y="503" class="detail">на 6 м выше воды в озере.</text>
+  <text x="790" y="524" class="detail">Отметка не питает мастерскую.</text>
+  <text x="34" y="577" class="mini">Окрестности схематичны. Фактическая расстановка внутри двора здесь не показана.</text>
+  <text x="1056" y="577" class="mini" text-anchor="end">СЕВЕР СВЕРХУ  ·  ЛИСТ 02</text>
+</svg>

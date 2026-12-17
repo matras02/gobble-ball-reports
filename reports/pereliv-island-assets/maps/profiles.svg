@@ -1,0 +1,255 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ru" width="1280" height="1118" viewBox="0 0 1280 1118" role="img" aria-labelledby="name description">
+  <title id="name">Камень и просвет. Перелив, лист 03</title>
+  <desc id="description">Две самостоятельные проектные проекции. Вверху массив Три Ребра: широкий Полог 640 метров, срезанный Зуб 780, двуглавая Вилка 710 и тропа через перевал Щель. Внизу город Просвет на уступе над морем: ступенчатая Полка 142 метра, два объёма Шва 236 метров, башня Фонарь с открытой короной 194 метра. Высота башен измерена от местной земли, деления обеих шкал отсчитаны от моря. Регионы не построены в 3D.</desc>
+  <defs>
+    <style>
+      text{font-family:"Segoe UI",sans-serif;fill:#214c47}
+      .eyebrow{font-size:11.5px;letter-spacing:2.2px;font-weight:730;fill:#8a5039}
+      .hero{font:normal 55px Georgia,"Times New Roman",serif;letter-spacing:-.9px;fill:#154f4f}
+      .subtitle{font-size:15px;fill:#456458}
+      .heading{font:normal 34px Georgia,"Times New Roman",serif;fill:#154f4f}
+      .rail-head{font:normal 24px Georgia,"Times New Roman",serif;fill:#154f4f}
+      .bold{font-size:14px;font-weight:720;fill:#214c47}
+      .place{font:normal 20px Georgia,"Times New Roman",serif;fill:#1e524d}
+      .small{font-size:13px;fill:#3e6156}
+      .tiny{font-size:11.4px;fill:#466257}
+      .axis{font-size:11.4px;font-variant-numeric:tabular-nums;fill:#49685e}
+      .value{font-size:12px;font-weight:730;fill:#8a5039}
+      .grid{fill:none;stroke:#748c7b;stroke-width:1;stroke-dasharray:3 5;opacity:.34}
+      .hair{fill:none;stroke:#aea184;stroke-width:1;opacity:.54}
+      .outline{fill:none;stroke:#7d7a60;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+      .leader{fill:none;stroke:#376459;stroke-width:1.12;stroke-linecap:round;stroke-linejoin:round}
+      .profile-label{paint-order:stroke;stroke:#f3ecdb;stroke-width:3px;stroke-linejoin:round}
+      .num{font-size:10px;font-weight:760;text-anchor:middle;fill:#f4ecd8}
+      .cliff-lines{fill:none;stroke:#6f6656;stroke-width:1.4;opacity:.46;stroke-linecap:round;stroke-linejoin:round}
+      .shore-lines{fill:none;stroke:#edf1dd;stroke-width:1.15;opacity:.74;stroke-linecap:round}
+      .floor{fill:none;stroke:#e6e1ba;stroke-width:1.15;stroke-opacity:.55;stroke-linecap:square}
+      .floor-dark{fill:none;stroke:#345f58;stroke-width:1.05;stroke-opacity:.54}
+    </style>
+    <linearGradient id="mount-sky" x1="0" x2="0" y1="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#e1e9dc"/><stop offset="1" stop-color="#f0ead4"/></linearGradient>
+    <linearGradient id="city-sky" x1="0" x2="0" y1="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#dce8dd"/><stop offset=".88" stop-color="#e9e9d4"/><stop offset="1" stop-color="#c5dacd"/></linearGradient>
+    <linearGradient id="rock" x1="0" x2="0.05" y1="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#d9c4a9"/><stop offset=".52" stop-color="#baa786"/><stop offset="1" stop-color="#adab81"/></linearGradient>
+    <linearGradient id="water" x1="0" x2="0" y1="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#9fbeaa"/><stop offset="1" stop-color="#6b9b8c"/></linearGradient>
+    <pattern id="strikes" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M1 7l4 1m3-5 3 1m-4 6 3 1" fill="none" stroke="#766a56" stroke-width=".7" opacity=".56"/></pattern>
+    <pattern id="city-ribs" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M1 1h5M1 5h5" fill="none" stroke="#d7ddc0" stroke-width="1" opacity=".63"/></pattern>
+    <marker id="walk-arrow" markerWidth="12" markerHeight="11" refX="10" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L10 5.5L1 10" fill="none" stroke="#884a35" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <clipPath id="frame-m"><rect x="83" y="261" width="829" height="258" rx="3"/></clipPath>
+    <clipPath id="frame-c"><rect x="83" y="721" width="829" height="269" rx="3"/></clipPath>
+    <path id="ridge" d="M83 459 112 453 139 442 156 424Q175 399 188 375Q209 341 228 332Q246 324 263 324Q286 324 302 336Q324 352 341 364L357 365 372 379 396 385 420 377 436 370 449 352 455 326 474 304 485 282 505 301 530 319 548 342 558 355 578 363 606 384 624 385 633 355 646 325 658 303 672 323 682 334 693 315 706 309 728 341 741 362 751 369 765 384 778 390 789 403 801 375 810 380 823 394 839 401 857 424 880 432 912 449V519H83Z"/>
+    <clipPath id="ridge-clip"><use href="#ridge"/></clipPath>
+    <path id="ledge" d="M83 931 115 922 143 922 162 915 181 917 199 910 224 911.4H354L374 907 402 903 420 901 438 894H579L611 902 634 904 651 909 675 913 696 912.56H759L785 919 801 929 824 938 835 947 849 951 851 962 865 971 873 981 901 990H83Z"/>
+    <clipPath id="ledge-clip"><use href="#ledge"/></clipPath>
+    <g id="tree"><path d="M0 0v-10" fill="none" stroke="#42624f" stroke-width="1.15"/><path d="M0-17q5-1 6 6 0 5-6 5-5 0-5-4 0-6 5-7Z" fill="#6a825b" stroke="#496a53" stroke-width=".65"/><path d="M0-14 3-10" fill="none" stroke="#a9ac7d" stroke-width=".7"/></g>
+    <g id="walk-tree"><path d="M0 0v-10" stroke="#4c6855" stroke-width="1"/><path d="M-5-8-3-15 0-18 4-15 6-7 0-5Z" fill="#4a755c"/><path d="M-4-10-2-14 0-16 0-8Z" fill="#8ca17b"/></g>
+  </defs>
+
+  <rect width="1280" height="1118" fill="#f6f0df"/>
+  <text x="36" y="36" class="eyebrow">ПЕРЕЛИВ  /  СИЛУЭТЫ ОСТРОВА  /  ЛИСТ 03</text>
+  <path d="M36 49H1244" class="hair"/>
+  <text x="34" y="108" class="hero">Камень и просвет</text>
+  <text x="38" y="133" class="subtitle">Два самостоятельных вида: горный гребень и город на уступе</text>
+  <text x="1243" y="109" class="eyebrow" text-anchor="end">ЭСКИЗЫ БУДУЩИХ РАЙОНОВ</text>
+
+  <g id="mountain">
+    <rect x="35" y="159" width="1210" height="405" rx="8" fill="#f0ebd8" stroke="#b6ae92"/>
+    <path d="M930 174V548" class="hair"/>
+    <circle cx="64" cy="197" r="13" fill="#23594f"/><text x="64" y="201" class="num">01</text>
+    <text x="89" y="209" class="heading">Три Ребра</text>
+    <text x="911" y="201" text-anchor="end" class="eyebrow">СЕВЕРО-ЗАПАДНЫЙ МАССИВ</text>
+    <path d="M54 226H912" class="hair"/>
+    <text x="88" y="250" class="axis">м над морем</text>
+    <text x="911" y="250" class="tiny" text-anchor="end">вид на южную сторону гребня</text>
+
+    <g clip-path="url(#frame-m)">
+      <rect x="83" y="261" width="829" height="258" fill="url(#mount-sky)"/>
+      <path d="M83 324Q200 280 342 311T631 301Q763 282 912 322V353Q768 332 632 345Q484 363 345 341T83 358Z" fill="#f4efdc" opacity=".56"/>
+      <path d="M83 435 149 427 199 433 263 411 324 423 391 416 473 430 552 425 613 442 664 420 732 419 798 435 853 418 912 435V519H83Z" fill="#aabca0" opacity=".57"/>
+      <path d="M83 276H912M83 336H912M83 396H912M83 456H912" class="grid"/>
+      <use href="#ridge" fill="url(#rock)"/>
+      <g clip-path="url(#ridge-clip)">
+        <path d="M84 316Q195 323 313 347T512 369Q680 380 911 439V465Q708 406 519 394T310 375Q194 346 84 346Z" fill="#d2b798"/>
+        <path d="M84 350Q202 348 309 380Q411 411 523 410Q669 417 912 474V488Q693 443 519 430Q401 431 308 399Q184 367 84 374Z" fill="#a98f73" opacity=".61"/>
+        <path d="M84 373Q213 368 308 404T527 433Q691 443 912 492V518H84Z" fill="#ab9d7a"/>
+        <path d="M84 394Q210 387 309 422T528 451Q686 458 912 503V520H84Z" fill="#b9ac84"/>
+        <path d="M84 414Q211 402 306 442Q408 474 527 474Q658 475 913 522H84Z" fill="#a4a17d"/>
+        <path d="M84 466Q203 459 288 473Q411 494 534 484T912 520H84Z" fill="#8c9a75"/>
+        <path d="M156 424 188 375Q220 331 246 326Q265 323 291 332L255 342 239 368 252 388 219 408 201 429 168 431ZM418 385 436 370 449 352 455 326 474 304 485 282 493 305 477 336 466 376 440 401ZM625 387 646 325 658 303 662 329 649 355 642 393ZM683 344 706 309 716 333 706 353 699 375 678 392ZM758 379 778 390 789 403 776 430 759 445 750 425Z" fill="#eee2c3" opacity=".63"/>
+        <path d="M485 282 505 301 530 319 548 342 561 359 577 363 606 384 624 385 610 399 594 409 569 397 550 394 527 370 515 353 492 325 477 337 484 311ZM657 303 672 323 682 334 678 355 678 386 692 407 669 405 655 373 650 356ZM706 309 726 338 752 371 765 384 760 408 746 408 725 382 716 354ZM801 375 822 393 848 414 850 434 837 432 810 417 801 403 789 403Z" fill="#8b8068" opacity=".45"/>
+        <path d="M430 385 451 350 458 323 481 289 489 299 477 339 472 352 478 371 453 409ZM648 341 659 317 675 347 679 375 672 395 655 380ZM777 394 789 403 801 379 815 387 812 409 815 433 796 449 776 432Z" fill="url(#strikes)"/>
+        <path d="M122 354Q230 347 309 378T527 408Q692 416 870 466M94 372Q206 361 311 397T527 429Q693 440 897 487M92 404Q204 393 307 431T530 461Q686 472 913 513M103 438Q206 432 308 458T532 476Q687 486 897 521M401 393 420 388 445 376M569 380 592 392 617 399M661 359 677 365 691 365 718 381M726 392 746 400 761 415 766 433 782 455" class="cliff-lines"/>
+        <path d="M769 411Q796 414 803 430Q795 444 771 454L734 473 712 497 685 519H664L698 495 727 468 762 448Q783 433 769 411Z" fill="#597d78" opacity=".34"/>
+      </g>
+      <use href="#ridge" class="outline"/>
+      <path d="M83 484Q166 467 256 474T437 500Q509 495 558 503T655 506Q758 477 806 478T912 494V519H83Z" fill="#aebb92"/>
+      <path d="M83 507Q148 480 233 491T401 514Q505 504 583 513Q661 527 729 504T912 509V520H83Z" fill="#9eaa82"/>
+      <g opacity=".82">
+        <use href="#tree" x="143" y="482"/><use href="#tree" x="161" y="480" transform="translate(-30 70) scale(1.13 .86)"/><use href="#tree" x="166" y="493"/><use href="#tree" x="201" y="491"/><use href="#tree" x="218" y="480"/><use href="#tree" x="298" y="489"/><use href="#tree" x="312" y="492"/><use href="#tree" x="715" y="507"/><use href="#tree" x="733" y="499"/><use href="#tree" x="825" y="488"/><use href="#tree" x="856" y="497"/>
+      </g>
+      <path d="M720 461Q745 440 770 434L746 430 783 411 807 404 834 413 863 430 897 423" fill="none" stroke="#f4e2c1" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M720 461Q745 440 770 434L746 430 783 411 807 404 834 413 863 430 897 423" fill="none" stroke="#884a35" stroke-width="2.1" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#walk-arrow)"/>
+    </g>
+    <rect x="83" y="261" width="829" height="258" rx="3" fill="none" stroke="#9eae9d"/>
+    <path d="M76 276h7m-7 60h7m-7 60h7m-7 60h7m-7 60h7" class="hair"/>
+    <text x="71" y="280" class="axis" text-anchor="end">800</text><text x="71" y="340" class="axis" text-anchor="end">600</text>
+    <text x="71" y="400" class="axis" text-anchor="end">400</text><text x="71" y="460" class="axis" text-anchor="end">200</text><text x="71" y="520" class="axis" text-anchor="end">0</text>
+    <path d="M263 324V311L251 300M485 282L492 272H541M658 303L674 289H707M789 402L817 372H877" class="leader"/>
+    <g fill="#29594f" stroke="#f7efd9" stroke-width=".8"><circle cx="263" cy="324" r="3.1"/><circle cx="485" cy="282" r="3.1"/><circle cx="658" cy="303" r="3.1"/><circle cx="789" cy="402" r="3.1"/></g>
+    <text x="249" y="290" text-anchor="middle" class="place profile-label">Полог</text><text x="249" y="306" text-anchor="end" class="value profile-label">640 м</text>
+    <text x="546" y="277" class="place profile-label">Зуб</text><text x="585" y="277" class="value profile-label">780 м</text>
+    <text x="713" y="289" class="place profile-label">Вилка</text><text x="714" y="306" class="value profile-label">710 м</text>
+    <text x="879" y="368" class="bold profile-label" text-anchor="end">перевал Щель</text>
+    <text x="357" y="408" class="tiny profile-label">седловина</text><text x="586" y="420" class="tiny profile-label">ущелье</text>
+    <text x="87" y="542" class="eyebrow">ЗАПАДНЫЙ СКЛОН</text><text x="910" y="542" text-anchor="end" class="eyebrow">К ВОДОМЕРНЫМ ТЕРРАСАМ</text>
+
+    <text x="953" y="198" class="eyebrow">ЧТЕНИЕ РЕЛЬЕФА</text>
+    <text x="952" y="232" class="rail-head">Гребень с разрывом</text>
+    <path d="M952 249H1221" class="hair"/>
+    <text x="952" y="278" class="bold">Три разные вершины</text>
+    <text x="952" y="300" class="small"><tspan x="952">Полог широкий и пологий.</tspan><tspan x="952" dy="18">Зуб срезан с запада. У Вилки</tspan><tspan x="952" dy="18">две скальные верхушки.</tspan></text>
+    <path d="M952 351H1221" class="hair"/>
+    <text x="952" y="377" class="bold">Слои, седло и ущелье</text>
+    <text x="952" y="399" class="small"><tspan x="952">Пласты наклонены к юго-востоку.</tspan><tspan x="952" dy="18">Вода прорезает мягкие слои;</tspan><tspan x="952" dy="18">ниже сухих полок растёт лес.</tspan></text>
+    <path d="M952 450H1221" class="hair"/>
+    <path d="M953 475h29" fill="none" stroke="#884a35" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#walk-arrow)"/>
+    <text x="997" y="479" class="bold">Тропа через Щель</text>
+    <text x="952" y="502" class="small"><tspan x="952">По сухому уступу к перевалу.</tspan><tspan x="952" dy="18">За ним открывается долина.</tspan></text>
+  </g>
+
+  <g id="city">
+    <rect x="35" y="584" width="1210" height="465" rx="8" fill="#f0ebd8" stroke="#b6ae92"/>
+    <path d="M930 600V1034" class="hair"/>
+    <circle cx="64" cy="622" r="13" fill="#23594f"/><text x="64" y="626" class="num">07</text>
+    <text x="89" y="634" class="heading">Просвет</text>
+    <text x="911" y="627" text-anchor="end" class="eyebrow">ГОРОД НА ВОСТОЧНОМ МЫСЕ</text>
+    <path d="M54 650H912" class="hair"/>
+    <text x="88" y="707" class="axis">м над морем</text>
+    <text x="912" y="707" class="tiny" text-anchor="end">вид из бухты · высоты зданий от местной земли</text>
+
+    <g clip-path="url(#frame-c)">
+      <rect x="83" y="721" width="829" height="269" fill="url(#city-sky)"/>
+      <path d="M83 762Q196 731 312 759T544 753Q706 718 912 761V781Q745 751 562 780T312 783Q204 757 83 788Z" fill="#f6efdb" opacity=".57"/>
+      <path d="M83 749H912M83 807H912M83 865H912M83 923H912M83 981H912" class="grid"/>
+      <path d="M690 982Q803 974 912 976V990H690Z" fill="url(#water)"/>
+      <path d="M856 985q19-3 42-1m-21 4 25-2m-5-7 11 1" class="shore-lines"/>
+      <!-- The low blocks sit behind the main ceramic and glass composition. -->
+      <g fill="#889781" stroke="#6b8876" stroke-width=".8" opacity=".72">
+        <path d="M100 934v-35h20v-7h25v42ZM133 929v-32h17v-6h23v38ZM165 917v-44h29v44Z"/>
+        <path d="M197 912v-28h29v28ZM356 917v-54h33v54ZM389 908v-28h17v-16h23v44Z"/>
+        <path d="M579 916v-37h22v-8h22v45ZM620 926v-68h24v-14h28v82ZM648 922v-29h29v29ZM757 927v-27h41v27Z"/>
+      </g>
+      <g fill="#bcc5a0" opacity=".9"><path d="M107 907h26v2h-26Zm65-22h17v2h-17Zm194-15h14v2h-14Zm278-13h18v2h-18Zm142 53h10v2h-10Z"/></g>
+      <use href="#ledge" fill="#b9ac86"/>
+      <g clip-path="url(#ledge-clip)">
+        <path d="M83 930 190 917 303 921 407 910 539 909 642 915 742 925 837 947 877 982H83Z" fill="#c6bb93"/>
+        <path d="M83 952 189 931 316 943 407 925 535 926 630 932 727 945 804 954 859 970 883 991H83Z" fill="#a29675"/>
+        <path d="M83 956 190 938 311 947 408 934 534 933 638 941 728 954 827 970 882 991H83Z" fill="#a89d7a"/>
+        <path d="M83 977 187 952 305 963 417 950 536 952 619 955 733 971 882 992H83Z" fill="#8f9b7d" opacity=".8"/>
+        <path d="M83 956 186 935 314 945 404 928 540 928 642 940 738 950 848 969M92 971 193 952 308 961 420 947 536 949 647 963 761 980M785 943 805 958 824 963 832 975M805 943 833 950 851 968 864 975" class="cliff-lines"/>
+        <path d="M792 920 839 944 860 960 883 989 832 990 824 960 803 951Z" fill="url(#strikes)"/>
+      </g>
+      <use href="#ledge" class="outline"/>
+
+      <g id="podiums" stroke="#6a755a" stroke-width="1">
+        <path d="M113 923v-11h29v-7h58v15Z" fill="#b6b495"/>
+        <path d="M209 912v-12h29v-6h119v7h16v6l-19 5Z" fill="#c5a77c"/>
+        <path d="M392 905v-12h11v-4h30v12Z" fill="#7e9481"/>
+        <path d="M429 895v-12h156v14Z" fill="#b79b75"/>
+        <path d="M651 910v-10h18v-6h91v8h22v14Z" fill="#baa57b"/>
+        <path d="M793 926v-4h21l18 13v6Z" fill="#b79c72"/>
+        <path d="M825 941l20 7 11 13-9 1-12-11-10-3Z" fill="#ccaf82"/>
+      </g>
+
+      <g id="shelf">
+        <path d="M223 910V887H235V869H251V850H272V829H323V851H335V870H346V894H354V911.4Z" fill="#b98663" stroke="#766d55" stroke-width="1.2" stroke-linejoin="round"/>
+        <path d="M273 830h50v20h-50Zm-21 21h82v17h-82Zm-16 19h108v17H236Zm-12 18h121v6h-121Zm1 8h127v14H225Z" fill="#a67456"/>
+        <path d="M273 833h31v13h-31Zm-20 21h43v11h-43Zm-16 20h70v10h-70Zm-12 26h113v8H225Z" fill="#567f6e"/>
+        <path d="M274 835h27m-27 4h27m-27 4h27m-44 13h36m-36 4h36m-53 16h65m-65 4h65m-78 22h105m-105 4h105" class="floor"/>
+        <path d="M305 830v18h18m-24 3v15h35m-24 3v16h35m-6 10v14h13M273 846h33m-54 21h50m-67 18h79" fill="none" stroke="#e1be94" stroke-width="1.6"/>
+        <path d="M272 829h52m-72 21h82m-98 19h108m-121 18h121m-121 7h130" fill="none" stroke="#e3c399" stroke-width="1.65"/>
+        <use href="#walk-tree" transform="translate(330 869) scale(.48)"/><use href="#walk-tree" transform="translate(340 893) scale(.54)"/>
+      </g>
+
+      <g id="seam">
+        <path d="M445 894V775l9-10 34-7.9V894Z" fill="#315e58" stroke="#496a60" stroke-width="1.15"/>
+        <path d="M486 758v134h-13V763Z" fill="#598276"/>
+        <path d="M451 778l18-6v111h-18Z" fill="url(#city-ribs)"/>
+        <path d="M472 777v109m-20-95 34-5m-35 22 35-5m-35 22 35-5m-35 22 35-5m-35 22 35-5m-35 21 35-4" class="floor"/>
+        <path d="M526 894V794l22-8 22-1v109Z" fill="#538379" stroke="#4a6c61" stroke-width="1.15"/>
+        <path d="M548 786v107h22V785Z" fill="#37675e"/>
+        <path d="M528 802l17-5v84h-17Zm22-5 16-1v84h-16Z" fill="url(#city-ribs)"/>
+        <path d="M526 810h44m-44 19h44m-44 19h44m-44 19h44" class="floor"/>
+        <path d="M498 894V793l8-5h11v106Z" fill="#b37c5f" stroke="#8a654d" stroke-width=".8"/>
+        <path d="M502 795v91m6-94v94m5-94v94" fill="none" stroke="#d7a480" stroke-width="1.1"/>
+        <path d="M483 802h48v5h-48Zm2 27h47v5h-47Zm2 26h44v5h-44Zm-3 25h48v4h-48Z" fill="#aa775d" stroke="#624e3f" stroke-width=".55"/>
+        <path d="M486 803h42m-42 27h42m-40 26h42m-43 25h41" fill="none" stroke="#e7b997" stroke-width=".8"/>
+        <path d="M438 894h143" fill="none" stroke="#e6c6a0" stroke-width="1.7"/>
+      </g>
+
+      <g id="lantern">
+        <path d="M696 912.56 700 850 710 822h32l14 26 3 64.56Z" fill="#587c70" stroke="#526f61" stroke-width="1.1"/>
+        <path d="M701 850l10-25h10l-4 86h-20Z" fill="#8ba897"/>
+        <path d="M730 825h12l12 24 4 62h-28Z" fill="#386c64"/>
+        <path d="M700 852h55m-56 12h57m-58 13h59m-60 13h60m-61 13h62" class="floor"/>
+        <path d="M707 849l-4 60m9-73-3 73m13-77v77m12-77 3 77m7-68 5 68" class="floor-dark"/>
+        <path d="M710 824v-15l8-9h22l8 9v15m-38-1h38m-31-22v21m13-22v22m9-22v22" fill="none" stroke="#707d62" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M711 820v-11l8-8h19l9 8v11m-35 3h34m-29-21v19m13-20v20m10-19v19" fill="none" stroke="#f0ddb1" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M708 825h42l-1 4h-42Z" fill="#c99f70"/>
+        <path d="M722 817l5-8h6l6 8Z" fill="#f1d594"/>
+      </g>
+
+      <g fill="#ded3ab" stroke="#8c8a67" stroke-width=".6">
+        <path d="M352 907h38l9-3h16v3l-32 6h-34Z"/>
+        <path d="M576 896h29l8 3h21l9 3v5l-20-2h-31l-16-3Z"/>
+        <path d="M758 913h19l18 8v5l-18-6-19-2Z"/>
+      </g>
+      <path d="M121 923 208 914 349 913 390 910 425 902 444 897 579 897 609 903 653 908 691 915 756 916 781 921 820 937" fill="none" stroke="#ebe0bd" stroke-width="2.6" stroke-linecap="round"/>
+      <g>
+        <use href="#walk-tree" transform="translate(161 914) scale(.72)"/><use href="#walk-tree" transform="translate(179 915) scale(.8)"/>
+        <use href="#walk-tree" transform="translate(249 900) scale(.67)"/><use href="#walk-tree" transform="translate(335 899) scale(.6)"/>
+        <use href="#walk-tree" transform="translate(378 910) scale(.68)"/><use href="#walk-tree" transform="translate(400 903) scale(.79)"/>
+        <use href="#walk-tree" transform="translate(431 896) scale(.61)"/><use href="#walk-tree" transform="translate(582 899) scale(.7)"/>
+        <use href="#walk-tree" transform="translate(610 902) scale(.84)"/><use href="#walk-tree" transform="translate(635 905) scale(.72)"/>
+        <use href="#walk-tree" transform="translate(666 909) scale(.73)"/><use href="#walk-tree" transform="translate(758 912) scale(.8)"/>
+        <use href="#walk-tree" transform="translate(787 922) scale(.7)"/><use href="#walk-tree" transform="translate(802 929) scale(.63)"/>
+      </g>
+      <path d="M368 919v16m243-23v23m183 0v12" fill="none" stroke="#607e70" stroke-width="1" stroke-dasharray="3 3"/>
+      <g fill="#315e54" stroke="#ecebd2" stroke-width="1"><circle cx="368" cy="939" r="6.8"/><circle cx="611" cy="939" r="6.8"/><circle cx="794" cy="951" r="6.8"/></g>
+      <text x="368" y="942.1" class="num">1</text><text x="611" y="942.1" class="num">2</text><text x="794" y="954.1" class="num">3</text>
+      <path d="M198 922h51m108 2h48m177-12h23m144 19h34" fill="none" stroke="#555f50" stroke-width=".8" stroke-opacity=".8" stroke-dasharray="2 2"/>
+    </g>
+    <rect x="83" y="721" width="829" height="269" rx="3" fill="none" stroke="#9eae9d"/>
+    <path d="M76 749h7m-7 58h7m-7 58h7m-7 58h7m-7 58h7" class="hair"/>
+    <text x="71" y="753" class="axis" text-anchor="end">400</text><text x="71" y="811" class="axis" text-anchor="end">300</text>
+    <text x="71" y="869" class="axis" text-anchor="end">200</text><text x="71" y="927" class="axis" text-anchor="end">100</text><text x="71" y="985" class="axis" text-anchor="end">0</text>
+    <path d="M295 829L284 816H225M488 757L474 740H388M729 800L740 782H796" class="leader"/>
+    <g fill="#29594f" stroke="#f7efd9" stroke-width=".9"><circle cx="295" cy="829" r="3.1"/><circle cx="488" cy="757" r="3.1"/><circle cx="729" cy="800" r="3.1"/></g>
+    <text x="157" y="812" class="place profile-label">Полка</text><text x="158" y="829" class="value profile-label">142 м от земли</text>
+    <text x="374" y="737" class="place profile-label" text-anchor="end">Шов</text><text x="374" y="753" class="value profile-label" text-anchor="end">236 м от земли</text>
+    <text x="803" y="780" class="place profile-label">Фонарь</text><text x="804" y="798" class="value profile-label">194 м от земли</text>
+    <text x="909" y="974" text-anchor="end" class="tiny profile-label">бухта</text>
+
+    <text x="87" y="1019" class="tiny"><tspan class="bold">1</tspan> Площадь станции</text>
+    <text x="377" y="1019" class="tiny"><tspan class="bold">2</tspan> Бульварный просвет</text>
+    <text x="911" y="1019" text-anchor="end" class="tiny"><tspan class="bold">3</tspan> Лестница и морская терраса</text>
+
+    <text x="953" y="623" class="eyebrow">ТРИ ДОМИНАНТЫ</text>
+    <text x="952" y="658" class="rail-head">Город держит вид</text>
+    <path d="M952 676H1221" class="hair"/>
+    <text x="952" y="702" class="bold">Полка · 142 м</text>
+    <text x="952" y="723" class="small"><tspan x="952">Ступени и сады на уступах,</tspan><tspan x="952" dy="17">широкий терракотовый подиум.</tspan></text>
+    <path d="M952 756H1221" class="hair"/>
+    <text x="952" y="781" class="bold">Шов · 236 м</text>
+    <text x="952" y="802" class="small"><tspan x="952">Разновысотные объёмы связаны</tspan><tspan x="952" dy="17">керамическим ядром и переходами.</tspan></text>
+    <path d="M952 835H1221" class="hair"/>
+    <text x="952" y="860" class="bold">Фонарь · 194 м</text>
+    <text x="952" y="881" class="small"><tspan x="952">Сужающийся силуэт и открытая</tspan><tspan x="952" dy="17">светлая корона у морского края.</tspan></text>
+    <path d="M952 915H1221" class="hair"/>
+    <text x="952" y="940" class="bold">Перерывы, а не стенка</text>
+    <text x="952" y="961" class="small"><tspan x="952">Бульвар идёт вдоль уступа.</tspan><tspan x="952" dy="17">Три площади открывают бухту;</tspan><tspan x="952" dy="17">высотки собраны ближе к станции.</tspan></text>
+    <text x="952" y="1024" class="tiny">Числа у башен: от местной земли.</text>
+  </g>
+
+  <path d="M36 1071H1244" class="hair"/>
+  <text x="36" y="1094" class="tiny">Концепция, не скриншот и не непрерывный разрез острова. Расстояния по горизонтали условны.</text>
+  <text x="1244" y="1094" text-anchor="end" class="eyebrow">ДВА САМОСТОЯТЕЛЬНЫХ ВИДА · ЛИСТ 03</text>
+</svg>

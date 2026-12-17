@@ -1,0 +1,129 @@
+{
+  "file": "Pereliv-Demo.mp4",
+  "viewerSha256": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+  "sha256": "df2596381d2eca76c03d15a6227d47a174c02ca2521fd6795fa0ecf142204e66",
+  "bytes": 23324877,
+  "durationSeconds": 222.166667,
+  "width": 1280,
+  "height": 720,
+  "codec": "H.264 / yuv420p",
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "Общий вид и настоящая орбита мышью"
+    },
+    {
+      "start": 21.186,
+      "title": "Строгий вид сверху"
+    },
+    {
+      "start": 34.525,
+      "title": "Свободный полёт · клавиши и мышь"
+    },
+    {
+      "start": 47.863,
+      "title": "Штатный вид с земли"
+    },
+    {
+      "start": 51.476,
+      "title": "С земли · западный мост и мастерская"
+    },
+    {
+      "start": 71.484,
+      "title": "Обжиг, навес, рабочая часть двора"
+    },
+    {
+      "start": 85.496,
+      "title": "Вода, поток и вращающееся колесо"
+    },
+    {
+      "start": 99.507,
+      "title": "Весы воды и мерные предметы"
+    },
+    {
+      "start": 107.223,
+      "title": "Восточный мост и плодовый сад"
+    },
+    {
+      "start": 125.728,
+      "title": "Сад и плодовые галереи"
+    },
+    {
+      "start": 130.343,
+      "title": "Шмель над цветами"
+    },
+    {
+      "start": 139.375,
+      "title": "Западный выход"
+    },
+    {
+      "start": 148.485,
+      "title": "Южный выход"
+    },
+    {
+      "start": 157.602,
+      "title": "Северо-восточный выход"
+    },
+    {
+      "start": 166.724,
+      "title": "Граница макета, задний откос и выход русла"
+    },
+    {
+      "start": 181.736,
+      "title": "Взгляд из стартовой точки"
+    },
+    {
+      "start": 187.748,
+      "title": "Капля, первые предметы и круговой крупный план"
+    },
+    {
+      "start": 216.085,
+      "title": "Полный вид стартового участка"
+    }
+  ],
+  "chapterCount": 18,
+  "measuredSourceFrames": 6665,
+  "measuredUniqueFrames": 6504,
+  "containerFPS": "24/1",
+  "sourceCaptureFPS": 30,
+  "captureMethod": "Одна непрерывная запись Chromium Page.screencastFrame из точного OPEN.html. Скрытый Edge, только окно приложения: живые мышь и клавиатура и плавные движения камеры внутри просмотрщика. Исходные 1280×720, без масштабирования, склейки статичных кадров, звука или записи рабочего стола.",
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 (0x00002488) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "browser": "Microsoft Edge 159.0.4402.55",
+  "technique": null,
+  "scope": "Один последовательный проход с живой камерой. Нет захвата рабочего стола, ускоренного фото-слайдшоу, новой геометрии или игровых механик.",
+  "caption": "3:42 · 1280 × 720 · без постороннего звука. Реальная запись неизменённого просмотрщика в Edge на RTX 3070; частота этого ролика не заменяет независимый FPS-замер.",
+  "previousCloudAttempt": {
+    "renderer": "Chrome for Testing 151.0.7922.34, WebGL 2, ANGLE/SwiftShader (программный GPU)",
+    "recordingAttempts": [
+      {
+        "method": "CDP screencast",
+        "size": "1920 × 1080",
+        "seconds": 13.1501,
+        "receivedFrames": 0
+      },
+      {
+        "method": "CDP screencast, штатный efficient и прогрев",
+        "size": "1280 × 720",
+        "seconds": 51.466,
+        "receivedFrames": 0
+      },
+      {
+        "method": "MediaRecorder с canvas.captureStream, efficient и прогрев",
+        "size": "1920 × 1080",
+        "seconds": 50.5453,
+        "receivedBytes": 0
+      },
+      {
+        "method": "Прямое чтение фактически нарисованных кадров",
+        "size": "960 × 540",
+        "wallSecondsPerFrame": [
+          118.4,
+          46.48,
+          42.09
+        ],
+        "receivedFrames": 3
+      }
+    ],
+    "outcome": "Облачный SwiftShader не обеспечил поток. Вместо него выполнена успешная запись в аппаратном Edge под Windows."
+  }
+}

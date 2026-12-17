@@ -1,0 +1,162 @@
+{
+  "note": "Публичная выборка проверенного журнала первой сдачи. Локальные пути, служебные ID и ненужные поля опущены. Версию привязывает SHA-256 исходного OPEN.html. Опубликованных моделей, исходников и архива нет.",
+  "sourceFormat": "Независимый прогон D, 27 проверок",
+  "sourceSha256": "db6ba76bbd53593d09a0fac20d54a9da5fdf3e22b849461e23607810713c0e34",
+  "viewerSha256": "40e8ce69852c1fafc2145253e801c1aa0df5163169e3a6e7fe0b5c1a21fdda3e",
+  "time": "2026-12-16T20:50:57.109Z",
+  "version": "159.0.4402.55",
+  "platform": "win32",
+  "edge": "msedge",
+  "gpu": {
+    "webgl": {
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 (0x00002488) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "vendor": "Google Inc. (NVIDIA)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "drawingWidth": 1920,
+      "drawingHeight": 1080
+    },
+    "fallback": false,
+    "actualRTX3070": true
+  },
+  "checks": [
+    {
+      "name": "opens-file-in-clean-folder",
+      "passed": true,
+      "elapsedMs": 3404
+    },
+    {
+      "name": "scene-inventory-and-lighting-wiring",
+      "passed": true,
+      "elapsedMs": 6
+    },
+    {
+      "name": "public-controls-and-legend",
+      "passed": true,
+      "elapsedMs": 56
+    },
+    {
+      "name": "preset-and-image-hero",
+      "passed": true,
+      "elapsedMs": 1395
+    },
+    {
+      "name": "preset-and-image-top",
+      "passed": true,
+      "elapsedMs": 1094
+    },
+    {
+      "name": "preset-and-image-iso",
+      "passed": true,
+      "elapsedMs": 1144
+    },
+    {
+      "name": "preset-and-image-ground",
+      "passed": true,
+      "elapsedMs": 1280
+    },
+    {
+      "name": "preset-and-image-micro",
+      "passed": true,
+      "elapsedMs": 1293
+    },
+    {
+      "name": "preset-and-image-craft",
+      "passed": true,
+      "elapsedMs": 1307
+    },
+    {
+      "name": "preset-and-image-water",
+      "passed": true,
+      "elapsedMs": 1308
+    },
+    {
+      "name": "preset-and-image-garden",
+      "passed": true,
+      "elapsedMs": 1279
+    },
+    {
+      "name": "preset-and-image-measure",
+      "passed": true,
+      "elapsedMs": 1327
+    },
+    {
+      "name": "views-are-distinct",
+      "passed": true,
+      "elapsedMs": 1
+    },
+    {
+      "name": "left-drag-orbit-horizontal",
+      "passed": true,
+      "elapsedMs": 1273
+    },
+    {
+      "name": "left-drag-orbit-vertical",
+      "passed": true,
+      "elapsedMs": 1264
+    },
+    {
+      "name": "right-drag-orbit-pan",
+      "passed": true,
+      "elapsedMs": 1254
+    },
+    {
+      "name": "wheel-zoom-in-out",
+      "passed": true,
+      "elapsedMs": 3195
+    },
+    {
+      "name": "top-view-pan-and-zoom",
+      "passed": true,
+      "elapsedMs": 1697
+    },
+    {
+      "name": "free-flight-wasd-qe-and-view",
+      "passed": true,
+      "elapsedMs": 12517
+    },
+    {
+      "name": "flight-speed-and-shift",
+      "passed": true,
+      "elapsedMs": 4175
+    },
+    {
+      "name": "flight-keyboard-after-adjusting-slider-by-mouse",
+      "passed": true,
+      "elapsedMs": 1795
+    },
+    {
+      "name": "actual-model-click-focus-and-clear",
+      "passed": true,
+      "elapsedMs": 2941
+    },
+    {
+      "name": "reset-and-return-to-orbit",
+      "passed": true,
+      "elapsedMs": 2870
+    },
+    {
+      "name": "photo-download-decodes",
+      "passed": true,
+      "elapsedMs": 1089
+    },
+    {
+      "name": "frame-time-sampling",
+      "passed": true,
+      "elapsedMs": 29588
+    },
+    {
+      "name": "resize-and-repeat-render",
+      "passed": true,
+      "elapsedMs": 3161
+    },
+    {
+      "name": "no-errors-and-no-external-resources",
+      "passed": true,
+      "elapsedMs": 2
+    }
+  ],
+  "console": [],
+  "pageErrors": [],
+  "remoteRequestCount": 0,
+  "message": "Проверялся локальный автономный HTML, не публичный URL."
+}

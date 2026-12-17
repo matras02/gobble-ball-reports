@@ -1,0 +1,101 @@
+{
+  "fileName": "Pereliv-Atlas.pdf",
+  "bytes": 26060412,
+  "sha256": "b1c16dfa28a1af19da99c5f502700d0ee443a94ec433810265ac5a43ebd86f5e",
+  "pageCount": 42,
+  "textChapters": [
+    {
+      "file": "atlas-read/cover.txt",
+      "title": "Главное и запуск",
+      "range": [
+        1,
+        3
+      ],
+      "bytes": 8371,
+      "sha256": "a96b713b1d969263d72b2a38336e01cf23912891883dc5c3f5fbb52600953b8d"
+    },
+    {
+      "file": "atlas-read/world.txt",
+      "title": "Мастер-план и география",
+      "range": [
+        4,
+        6
+      ],
+      "bytes": 20031,
+      "sha256": "184137f4f10af9a0af4b43e0e027f1d1ee70a09c3a615b4ab70ad035cc67348c"
+    },
+    {
+      "file": "atlas-read/districts.txt",
+      "title": "Семь районов",
+      "range": [
+        7,
+        8
+      ],
+      "bytes": 9268,
+      "sha256": "ff92f2e89bef5312ac39980a6b0e15562af70281a44af0cfaf8de1763e080551"
+    },
+    {
+      "file": "atlas-read/profiles.txt",
+      "title": "Профили гор и города",
+      "range": [
+        9,
+        10
+      ],
+      "bytes": 15461,
+      "sha256": "3b05fceb1a435c3e9caed9bee99d054038db6931a89621a0c4ad9d4250bb3f17"
+    },
+    {
+      "file": "atlas-read/start.txt",
+      "title": "Положение старта и компоновка",
+      "range": [
+        11,
+        14
+      ],
+      "bytes": 19655,
+      "sha256": "dc0ef98b685956432aa42cb0044f97988de80cba1f5c2ceb3f53c61466e1b800"
+    },
+    {
+      "file": "atlas-read/scene.txt",
+      "title": "Кадры сцены и стиль",
+      "range": [
+        15,
+        24
+      ],
+      "bytes": 12052,
+      "sha256": "12e6a4fe813a7a3d3eaa34d81d506c161acc8aea845ae6d333c05c4593fe5729"
+    },
+    {
+      "file": "atlas-read/models.txt",
+      "title": "Каталог 65 моделей",
+      "range": [
+        25,
+        34
+      ],
+      "bytes": 39269,
+      "sha256": "4ab51b19c2d7e97328b5e625cb9bc8f1c85af968111f5a06a36e53dc0ac6766d"
+    },
+    {
+      "file": "atlas-read/methods.txt",
+      "title": "Исходники, испытания и приёмка",
+      "range": [
+        35,
+        42
+      ],
+      "bytes": 29355,
+      "sha256": "add12b6bfb917cb272abf2b33831f3dc2c90f9d616d11953bf62c43d7ea6857e"
+    }
+  ],
+  "pdfChapters": [
+    {
+      "file": "atlas-read/districts.pdf",
+      "title": "Семь районов",
+      "range": [
+        7,
+        8
+      ],
+      "bytes": 95251,
+      "sha256": "8dbf35e59a8cd42cf4bd2029ce1276c699a4d8abece3d6fbca24410b2063b9d9"
+    }
+  ],
+  "access": "Прямая загрузка того же проверенного PDF и прямые текстовые главы. Собираемые части не публикуются."
+}

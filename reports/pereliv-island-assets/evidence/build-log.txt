@@ -1,0 +1,8 @@
+UTC: 2026-12-16T20:48:59.6883005Z
+Node: v26.13.0  npm: 11.20.0
+
+> pereliv-island@1.0.0 build
+> node scripts/build.mjs
+
+Автономная сцена: .\OPEN.html · 1.05 МиБ
+Exit code: 0. SHA-256 OPEN.html: 40E8CE69852C1FAFC2145253E801C1AA0DF5163169E3A6E7FE0B5C1A21FDDA3E
